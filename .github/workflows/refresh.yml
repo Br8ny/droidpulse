@@ -39,7 +39,23 @@ jobs:
           git add README.md data docs
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh trending leaderboard"
-            git push
+          fi
+          # A re-run checks out an older commit, so sync with main before pushing.
+          # -X theirs keeps the freshly generated data if both sides touched it.
+          pushed=false
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if git rebase -X theirs origin/main && git push origin main; then
+              pushed=true
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed, retrying..."
+            sleep 5
+          done
+          if [ "$pushed" != "true" ]; then
+            echo "Failed to push after 3 attempts"
+            exit 1
           fi
 
       - uses: actions/upload-pages-artifact@v3
