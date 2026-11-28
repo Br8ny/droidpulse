@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:51:59Z",
+  "generated_at": "2026-11-28T14:59:16Z",
   "methodology": "Pulse score = 10*log2(stars+1) + GitHub push recency bonus + catalog update recency bonus. It is an activity-weighted popularity proxy, not an exact star-delta count.",
   "sources": [
     {
@@ -55,7 +55,7 @@
       "slug": "immich-app/immich",
       "repo_url": "https://github.com/immich-app/immich",
       "release_url": "https://github.com/immich-app/immich/releases/latest",
-      "stars": 120322,
+      "stars": 120324,
       "pushed_at": "2026-11-28T12:33:10Z",
       "last_updated": "2026-11-23",
       "license": "AGPL-3.0-only",
@@ -76,7 +76,7 @@
       "slug": "godotengine/godot",
       "repo_url": "https://github.com/godotengine/godot",
       "release_url": "https://github.com/godotengine/godot/releases/latest",
-      "stars": 121001,
+      "stars": 121002,
       "pushed_at": "2026-11-26T23:52:18Z",
       "last_updated": "2026-09-16",
       "license": "MIT",
@@ -97,7 +97,7 @@
       "slug": "2dust/v2rayng",
       "repo_url": "https://github.com/2dust/v2rayNG",
       "release_url": "https://github.com/2dust/v2rayng/releases/latest",
-      "stars": 66715,
+      "stars": 66716,
       "pushed_at": "2026-11-28T06:29:20Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -139,7 +139,7 @@
       "slug": "laurent22/joplin",
       "repo_url": "https://github.com/laurent22/joplin",
       "release_url": "https://github.com/laurent22/joplin/releases/latest",
-      "stars": 57395,
+      "stars": 57397,
       "pushed_at": "2026-11-28T11:10:33Z",
       "last_updated": "2026-11-23",
       "license": "MIT",
@@ -182,7 +182,7 @@
       "slug": "localsend/localsend",
       "repo_url": "https://github.com/localsend/localsend",
       "release_url": "https://github.com/localsend/localsend/releases/latest",
-      "stars": 101283,
+      "stars": 101282,
       "pushed_at": "2026-11-24T15:18:45Z",
       "last_updated": "2026-08-27",
       "license": "Apache-2.0",
@@ -204,7 +204,7 @@
       "slug": "metacubex/clashmetaforandroid",
       "repo_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "release_url": "https://github.com/metacubex/clashmetaforandroid/releases/latest",
-      "stars": 50411,
+      "stars": 50412,
       "pushed_at": "2026-11-27T15:22:53Z",
       "last_updated": "2026-11-17",
       "license": "GPL-3.0-only",
@@ -225,7 +225,7 @@
       "slug": "teamnewpipe/newpipe",
       "repo_url": "https://github.com/TeamNewPipe/NewPipe",
       "release_url": "https://github.com/teamnewpipe/newpipe/releases/latest",
-      "stars": 41000,
+      "stars": 41001,
       "pushed_at": "2026-11-27T19:37:11Z",
       "last_updated": "2026-11-13",
       "license": "GPL-3.0-or-later",
@@ -248,7 +248,7 @@
       "slug": "yuliskov/smarttube",
       "repo_url": "https://github.com/yuliskov/SmartTube",
       "release_url": "https://github.com/yuliskov/smarttube/releases/latest",
-      "stars": 36732,
+      "stars": 36733,
       "pushed_at": "2026-11-28T12:23:28Z",
       "last_updated": "2026-11-23",
       "license": "MIT",
@@ -270,7 +270,7 @@
       "slug": "hiddify/hiddify-app",
       "repo_url": "https://github.com/hiddify/hiddify-app",
       "release_url": "https://github.com/hiddify/hiddify-app/releases/latest",
-      "stars": 34530,
+      "stars": 34531,
       "pushed_at": "2026-11-26T11:26:30Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -438,8 +438,8 @@
       "slug": "logseq/logseq",
       "repo_url": "https://github.com/logseq/logseq",
       "release_url": "https://github.com/logseq/logseq/releases/latest",
-      "stars": 45739,
-      "pushed_at": "2026-11-28T12:54:06Z",
+      "stars": 45738,
+      "pushed_at": "2026-11-28T14:53:52Z",
       "last_updated": "2025-12-18",
       "license": "AGPL-3.0-only",
       "website": "https://logseq.com",
@@ -459,7 +459,7 @@
       "slug": "predidit/kazumi",
       "repo_url": "https://github.com/Predidit/Kazumi",
       "release_url": "https://github.com/predidit/kazumi/releases/latest",
-      "stars": 44428,
+      "stars": 44429,
       "pushed_at": "2026-11-26T04:38:30Z",
       "last_updated": "2026-05-11",
       "license": "GPL-3.0-only",
@@ -480,7 +480,7 @@
       "slug": "open-ani/animeko",
       "repo_url": "https://github.com/open-ani/animeko",
       "release_url": "https://github.com/open-ani/animeko/releases/latest",
-      "stars": 22141,
+      "stars": 22142,
       "pushed_at": "2026-11-23T23:53:36Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -501,7 +501,7 @@
       "slug": "termux/termux-app",
       "repo_url": "https://github.com/termux/termux-app",
       "release_url": "https://github.com/termux/termux-app/releases/latest",
-      "stars": 65910,
+      "stars": 65911,
       "pushed_at": "2026-11-05T09:38:22Z",
       "last_updated": "2025-05-29",
       "license": "GPL-3.0-only",
@@ -543,7 +543,7 @@
       "slug": "imranr98/obtainium",
       "repo_url": "https://github.com/ImranR98/Obtainium",
       "release_url": "https://github.com/imranr98/obtainium/releases/latest",
-      "stars": 22008,
+      "stars": 22009,
       "pushed_at": "2026-11-23T20:00:26Z",
       "last_updated": "2026-11-04",
       "license": "GPL-3.0-only",
@@ -650,7 +650,7 @@
       "slug": "tiann/kernelsu",
       "repo_url": "https://github.com/tiann/KernelSU",
       "release_url": "https://github.com/tiann/kernelsu/releases/latest",
-      "stars": 21148,
+      "stars": 21149,
       "pushed_at": "2026-11-28T13:50:58Z",
       "last_updated": "2026-10-13",
       "license": "GPL-3.0-only",
@@ -756,7 +756,7 @@
       "slug": "pengchujin/aerial-tv",
       "repo_url": "https://github.com/pengchujin/aerial-tv",
       "release_url": "https://github.com/pengchujin/aerial-tv/releases/latest",
-      "stars": 13516,
+      "stars": 13517,
       "pushed_at": "2026-11-27T02:09:28Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -883,7 +883,7 @@
       "slug": "cybertimon/rapidraw",
       "repo_url": "https://github.com/CyberTimon/RapidRAW",
       "release_url": "https://github.com/cybertimon/rapidraw/releases/latest",
-      "stars": 11292,
+      "stars": 11293,
       "pushed_at": "2026-11-28T13:16:56Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -989,7 +989,7 @@
       "slug": "karingx/clashmi",
       "repo_url": "https://github.com/KaringX/clashmi",
       "release_url": "https://github.com/karingx/clashmi/releases/latest",
-      "stars": 10820,
+      "stars": 10821,
       "pushed_at": "2026-11-27T05:16:35Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -1309,7 +1309,7 @@
       "repo_url": "https://github.com/spesmilo/electrum",
       "release_url": "https://github.com/spesmilo/electrum/releases/latest",
       "stars": 8679,
-      "pushed_at": "2026-11-28T11:29:02Z",
+      "pushed_at": "2026-11-28T14:57:52Z",
       "last_updated": "2026-11-13",
       "license": "MIT",
       "website": "https://electrum.org",
@@ -1350,7 +1350,7 @@
       "slug": "beemdevelopment/aegis",
       "repo_url": "https://github.com/beemdevelopment/Aegis",
       "release_url": "https://github.com/beemdevelopment/aegis/releases/latest",
-      "stars": 13660,
+      "stars": 13661,
       "pushed_at": "2026-11-27T12:25:54Z",
       "last_updated": "2026-09-09",
       "license": "GPL-3.0-only",
@@ -1393,7 +1393,7 @@
       "slug": "mornyeapp/mornye",
       "repo_url": "https://github.com/mornyeapp/Mornye",
       "release_url": "https://github.com/mornyeapp/mornye/releases/latest",
-      "stars": 8261,
+      "stars": 8262,
       "pushed_at": "2026-11-24T16:54:43Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -1670,7 +1670,7 @@
       "slug": "breezy-weather/breezy-weather",
       "repo_url": "https://github.com/breezy-weather/breezy-weather",
       "release_url": "https://github.com/breezy-weather/breezy-weather/releases/latest",
-      "stars": 12157,
+      "stars": 12158,
       "pushed_at": "2026-11-28T01:42:19Z",
       "last_updated": "2026-08-26",
       "license": "LGPL-3.0-only",
@@ -1735,7 +1735,7 @@
       "slug": "tasks/tasks",
       "repo_url": "https://github.com/tasks/tasks",
       "release_url": "https://github.com/tasks/tasks/releases/latest",
-      "stars": 5816,
+      "stars": 5817,
       "pushed_at": "2026-11-28T08:28:44Z",
       "last_updated": "2026-11-23",
       "license": "GPL-3.0-only",
@@ -1842,7 +1842,7 @@
       "slug": "appshubcc/bettbox",
       "repo_url": "https://github.com/appshubcc/Bettbox",
       "release_url": "https://github.com/appshubcc/bettbox/releases/latest",
-      "stars": 5285,
+      "stars": 5286,
       "pushed_at": "2026-11-26T13:07:36Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -1929,7 +1929,7 @@
       "repo_url": "https://github.com/TNTcraftHIM/Piik",
       "release_url": "https://github.com/tntcrafthim/piik/releases/latest",
       "stars": 4946,
-      "pushed_at": "2026-11-28T14:49:11Z",
+      "pushed_at": "2026-11-28T14:56:48Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -2016,7 +2016,7 @@
       "slug": "qiin2333/moonlight-vplus",
       "repo_url": "https://github.com/qiin2333/moonlight-vplus",
       "release_url": "https://github.com/qiin2333/moonlight-vplus/releases/latest",
-      "stars": 4800,
+      "stars": 4799,
       "pushed_at": "2026-11-28T14:22:49Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -2339,7 +2339,7 @@
       "slug": "rookieenough/orion-store",
       "repo_url": "https://github.com/RookieEnough/Orion-Store",
       "release_url": "https://github.com/rookieenough/orion-store/releases/latest",
-      "stars": 4433,
+      "stars": 4434,
       "pushed_at": "2026-11-27T13:24:47Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -2638,7 +2638,7 @@
       "slug": "nuviomedia/nuviotv",
       "repo_url": "https://github.com/NuvioMedia/NuvioTV",
       "release_url": "https://github.com/nuviomedia/nuviotv/releases/latest",
-      "stars": 3721,
+      "stars": 3722,
       "pushed_at": "2026-11-27T23:41:09Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -3167,28 +3167,6 @@
       "score": 146.2
     },
     {
-      "name": "TIC-80",
-      "summary": "TIC-80 is a fantasy computer for making, playing and sharing tiny games.",
-      "category": "Tools & System",
-      "raw_category": "Development",
-      "owner": "nesbox",
-      "repo": "tic-80",
-      "slug": "nesbox/tic-80",
-      "repo_url": "https://github.com/nesbox/TIC-80",
-      "release_url": "https://github.com/nesbox/tic-80/releases/latest",
-      "stars": 6207,
-      "pushed_at": "2026-11-27T14:58:57Z",
-      "last_updated": "2023-09-06",
-      "license": "MIT",
-      "website": "https://tic80.com/",
-      "sources": [
-        "F-Droid",
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 146.0
-    },
-    {
       "name": "Unexpected Keyboard",
       "summary": "Lightweight and privacy-conscious virtual keyboard for Android.",
       "category": "Tools & System",
@@ -3208,6 +3186,28 @@
       ],
       "tv": false,
       "score": 145.8
+    },
+    {
+      "name": "TIC-80",
+      "summary": "TIC-80 is a fantasy computer for making, playing and sharing tiny games.",
+      "category": "Tools & System",
+      "raw_category": "Development",
+      "owner": "nesbox",
+      "repo": "tic-80",
+      "slug": "nesbox/tic-80",
+      "repo_url": "https://github.com/nesbox/TIC-80",
+      "release_url": "https://github.com/nesbox/tic-80/releases/latest",
+      "stars": 6207,
+      "pushed_at": "2026-11-27T14:58:57Z",
+      "last_updated": "2023-09-06",
+      "license": "MIT",
+      "website": "https://tic80.com/",
+      "sources": [
+        "F-Droid",
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 145.7
     },
     {
       "name": "Kiosk Satellite",
@@ -3487,28 +3487,6 @@
       "score": 144.5
     },
     {
-      "name": "Key Mapper",
-      "summary": "Make shortcuts for ANYTHING! Remap volume, power, keyboard, or floating buttons!",
-      "category": "Tools & System",
-      "raw_category": "Keyboard & IME",
-      "owner": "keymapperorg",
-      "repo": "keymapper",
-      "slug": "keymapperorg/keymapper",
-      "repo_url": "https://github.com/keymapperorg/KeyMapper",
-      "release_url": "https://github.com/keymapperorg/keymapper/releases/latest",
-      "stars": 2877,
-      "pushed_at": "2026-11-27T14:57:06Z",
-      "last_updated": "2026-11-23",
-      "license": "GPL-3.0-only",
-      "website": "https://keymapper.app",
-      "sources": [
-        "F-Droid",
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 144.4
-    },
-    {
       "name": "Syncthing-Fork",
       "summary": "Wrapper for Syncthing - Open and decentralized file synchronization",
       "category": "Internet & Network",
@@ -3553,6 +3531,28 @@
       "score": 144.1
     },
     {
+      "name": "Key Mapper",
+      "summary": "Make shortcuts for ANYTHING! Remap volume, power, keyboard, or floating buttons!",
+      "category": "Tools & System",
+      "raw_category": "Keyboard & IME",
+      "owner": "keymapperorg",
+      "repo": "keymapper",
+      "slug": "keymapperorg/keymapper",
+      "repo_url": "https://github.com/keymapperorg/KeyMapper",
+      "release_url": "https://github.com/keymapperorg/keymapper/releases/latest",
+      "stars": 2877,
+      "pushed_at": "2026-11-27T14:57:06Z",
+      "last_updated": "2026-11-23",
+      "license": "GPL-3.0-only",
+      "website": "https://keymapper.app",
+      "sources": [
+        "F-Droid",
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 144.1
+    },
+    {
       "name": "mochy",
       "summary": "A modern, cool, sleek music player. made with <3",
       "category": "Media & Music",
@@ -3562,7 +3562,7 @@
       "slug": "realidkroo/mochy-music",
       "repo_url": "https://github.com/realidkroo/Mochy-Music",
       "release_url": "https://github.com/realidkroo/mochy-music/releases/latest",
-      "stars": 2797,
+      "stars": 2801,
       "pushed_at": "2026-11-27T07:40:58Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -3583,7 +3583,7 @@
       "slug": "schwabe/ics-openvpn",
       "repo_url": "https://github.com/schwabe/ics-openvpn",
       "release_url": "https://github.com/schwabe/ics-openvpn/releases/latest",
-      "stars": 4040,
+      "stars": 4041,
       "pushed_at": "2026-11-18T15:40:38Z",
       "last_updated": "2026-10-29",
       "license": "GPL-2.0-only",
@@ -4117,7 +4117,7 @@
       "repo_url": "https://github.com/dongdongbh/Mindwtr",
       "release_url": "https://github.com/dongdongbh/mindwtr/releases/latest",
       "stars": 2488,
-      "pushed_at": "2026-11-28T09:19:56Z",
+      "pushed_at": "2026-11-28T14:58:37Z",
       "last_updated": "2026-11-23",
       "license": "AGPL-3.0-only",
       "website": "https://github.com/dongdongbh/Mindwtr/wiki",
@@ -4243,7 +4243,7 @@
       "slug": "bitfireat/davx5-ose",
       "repo_url": "https://github.com/bitfireAT/davx5-ose",
       "release_url": "https://github.com/bitfireat/davx5-ose/releases/latest",
-      "stars": 3065,
+      "stars": 3066,
       "pushed_at": "2026-11-28T12:53:56Z",
       "last_updated": "2026-10-18",
       "license": "GPL-3.0-only",
@@ -4371,7 +4371,7 @@
       "slug": "zhanghai/materialfiles",
       "repo_url": "https://github.com/zhanghai/MaterialFiles",
       "release_url": "https://github.com/zhanghai/materialfiles/releases/latest",
-      "stars": 9576,
+      "stars": 9579,
       "pushed_at": "2026-10-15T07:33:48Z",
       "last_updated": "2026-09-22",
       "license": "GPL-3.0-or-later",
@@ -4734,7 +4734,7 @@
       "slug": "inlitx/gymmane",
       "repo_url": "https://github.com/InlitX/GymMane",
       "release_url": "https://github.com/inlitx/gymmane/releases/latest",
-      "stars": 2014,
+      "stars": 2015,
       "pushed_at": "2026-11-28T10:44:40Z",
       "last_updated": "2026-11-25",
       "license": "GPL-3.0-only",
@@ -4865,8 +4865,8 @@
       "slug": "luc4n3x/levyra-deepsound",
       "repo_url": "https://github.com/LUC4N3X/Levyra-deepsound",
       "release_url": "https://github.com/luc4n3x/levyra-deepsound/releases/latest",
-      "stars": 1941,
-      "pushed_at": "2026-11-28T14:37:19Z",
+      "stars": 1943,
+      "pushed_at": "2026-11-28T14:58:49Z",
       "last_updated": "2026-11-25",
       "license": "GPL-3.0-only",
       "website": "",
@@ -5013,7 +5013,7 @@
       "slug": "fossifyorg/calendar",
       "repo_url": "https://github.com/FossifyOrg/Calendar",
       "release_url": "https://github.com/fossifyorg/calendar/releases/latest",
-      "stars": 2304,
+      "stars": 2305,
       "pushed_at": "2026-11-23T23:40:34Z",
       "last_updated": "2026-11-11",
       "license": "GPL-3.0-only",
@@ -5036,7 +5036,7 @@
       "repo_url": "https://github.com/chadyi/StudyOnTV",
       "release_url": "https://github.com/chadyi/studyontv/releases/latest",
       "stars": 1869,
-      "pushed_at": "2026-11-28T14:51:27Z",
+      "pushed_at": "2026-11-28T15:00:34Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -5142,7 +5142,7 @@
       "slug": "bk138/droidvnc-ng",
       "repo_url": "https://github.com/bk138/droidVNC-NG",
       "release_url": "https://github.com/bk138/droidvnc-ng/releases/latest",
-      "stars": 2464,
+      "stars": 2465,
       "pushed_at": "2026-11-17T16:58:25Z",
       "last_updated": "2026-11-17",
       "license": "GPL-2.0-only",
@@ -5949,7 +5949,7 @@
       "slug": "crawl/crawl",
       "repo_url": "https://github.com/crawl/crawl",
       "release_url": "https://github.com/crawl/crawl/releases/latest",
-      "stars": 3087,
+      "stars": 3088,
       "pushed_at": "2026-11-28T03:34:38Z",
       "last_updated": "2026-03-20",
       "license": "GPL-2.0-or-later",
@@ -7187,7 +7187,7 @@
       "repo_url": "https://github.com/LeanBitLab/LeanType",
       "release_url": "https://github.com/leanbitlab/leantype/releases/latest",
       "stars": 1240,
-      "pushed_at": "2026-11-28T14:51:14Z",
+      "pushed_at": "2026-11-28T14:59:54Z",
       "last_updated": "2026-11-23",
       "license": "GPL-3.0-only",
       "website": "",
@@ -7272,7 +7272,7 @@
       "slug": "blackyhawky/clock",
       "repo_url": "https://github.com/BlackyHawky/Clock",
       "release_url": "https://github.com/blackyhawky/clock/releases/latest",
-      "stars": 1213,
+      "stars": 1214,
       "pushed_at": "2026-11-27T16:52:29Z",
       "last_updated": "2026-11-25",
       "license": "Apache-2.0",
@@ -7549,7 +7549,7 @@
       "slug": "wasi-master/wmkeyboard",
       "repo_url": "https://github.com/wasi-master/wmkeyboard",
       "release_url": "https://github.com/wasi-master/wmkeyboard/releases/latest",
-      "stars": 1145,
+      "stars": 1146,
       "pushed_at": "2026-11-28T10:32:53Z",
       "last_updated": "2026-11-25",
       "license": "MIT",
@@ -7816,6 +7816,27 @@
       "score": 130.5
     },
     {
+      "name": "Open Shelf",
+      "summary": "An app store for Android TV that installs open-source TV apps from GitHub releases",
+      "category": "Tools & System",
+      "raw_category": "App stores",
+      "owner": "wingedpanther",
+      "repo": "openshelf",
+      "slug": "wingedpanther/openshelf",
+      "repo_url": "https://github.com/wingedpanther/openshelf",
+      "release_url": "https://github.com/wingedpanther/openshelf/releases/latest",
+      "stars": 1071,
+      "pushed_at": "2026-11-28T07:06:32Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 130.5
+    },
+    {
       "name": "Drawpile",
       "summary": "A collaborative drawing program",
       "category": "Media & Music",
@@ -7856,27 +7877,6 @@
         "IzzyOnDroid"
       ],
       "tv": false,
-      "score": 130.4
-    },
-    {
-      "name": "Open Shelf",
-      "summary": "An app store for Android TV that installs open-source TV apps from GitHub releases",
-      "category": "Tools & System",
-      "raw_category": "App stores",
-      "owner": "wingedpanther",
-      "repo": "openshelf",
-      "slug": "wingedpanther/openshelf",
-      "repo_url": "https://github.com/wingedpanther/openshelf",
-      "release_url": "https://github.com/wingedpanther/openshelf/releases/latest",
-      "stars": 1070,
-      "pushed_at": "2026-11-28T07:06:32Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
       "score": 130.4
     },
     {
@@ -8890,7 +8890,7 @@
       "slug": "avdept/jellyboxplayer",
       "repo_url": "https://github.com/avdept/JellyBoxPlayer",
       "release_url": "https://github.com/avdept/jellyboxplayer/releases/latest",
-      "stars": 880,
+      "stars": 881,
       "pushed_at": "2026-11-27T20:51:11Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -9588,7 +9588,7 @@
       "repo_url": "https://github.com/Delta-Icons/android",
       "release_url": "https://github.com/delta-icons/android/releases/latest",
       "stars": 895,
-      "pushed_at": "2026-11-28T13:54:37Z",
+      "pushed_at": "2026-11-28T14:53:30Z",
       "last_updated": "2026-11-04",
       "license": "Apache-2.0",
       "website": "",
@@ -9904,7 +9904,7 @@
       "slug": "satdump/satdump",
       "repo_url": "https://github.com/SatDump/SatDump",
       "release_url": "https://github.com/satdump/satdump/releases/latest",
-      "stars": 2602,
+      "stars": 2603,
       "pushed_at": "2026-11-03T10:18:41Z",
       "last_updated": "2024-12-04",
       "license": "GPL-3.0-or-later",
@@ -10456,7 +10456,7 @@
       "slug": "fossifyorg/phone",
       "repo_url": "https://github.com/FossifyOrg/Phone",
       "release_url": "https://github.com/fossifyorg/phone/releases/latest",
-      "stars": 1426,
+      "stars": 1427,
       "pushed_at": "2026-11-24T15:36:08Z",
       "last_updated": "2026-02-04",
       "license": "GPL-3.0-only",
@@ -10776,7 +10776,7 @@
       "repo_url": "https://github.com/meddouribadis/arclauncher",
       "release_url": "https://github.com/meddouribadis/arclauncher/releases/latest",
       "stars": 641,
-      "pushed_at": "2026-11-28T14:48:01Z",
+      "pushed_at": "2026-11-28T14:58:29Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -11345,7 +11345,7 @@
       "slug": "hyper-beast/bilitv",
       "repo_url": "https://github.com/Hyper-Beast/BiliTV",
       "release_url": "https://github.com/hyper-beast/bilitv/releases/latest",
-      "stars": 860,
+      "stars": 861,
       "pushed_at": "2026-11-12T02:21:53Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -11556,7 +11556,7 @@
       "slug": "egdels/makeacopy",
       "repo_url": "https://github.com/egdels/makeacopy",
       "release_url": "https://github.com/egdels/makeacopy/releases/latest",
-      "stars": 637,
+      "stars": 638,
       "pushed_at": "2026-11-28T11:37:32Z",
       "last_updated": "2026-11-13",
       "license": "Apache-2.0",
@@ -12031,27 +12031,6 @@
       "score": 120.7
     },
     {
-      "name": "Orgro",
-      "summary": "Live your life in Org Mode? Take it with you on your Android device.",
-      "category": "Tools & System",
-      "raw_category": "Calendar & Agenda",
-      "owner": "amake",
-      "repo": "orgro",
-      "slug": "amake/orgro",
-      "repo_url": "https://github.com/amake/orgro",
-      "release_url": "https://github.com/amake/orgro/releases/latest",
-      "stars": 743,
-      "pushed_at": "2026-11-22T14:54:09Z",
-      "last_updated": "2026-10-29",
-      "license": "GPL-3.0-only",
-      "website": "https://orgro.org",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 120.7
-    },
-    {
       "name": "tvOS Launcher",
       "summary": "A fast, lightweight tvOS 26 & macOS–inspired launcher for Android TV with a Liquid Glass dock, rotating depth scenes, universal Control Panel overlay, Recent Apps switcher, 1x/2x/3x button mapper, and one-tap local ADB setup.",
       "category": "Tools & System",
@@ -12173,6 +12152,27 @@
       "website": "",
       "sources": [
         "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 120.4
+    },
+    {
+      "name": "Orgro",
+      "summary": "Live your life in Org Mode? Take it with you on your Android device.",
+      "category": "Tools & System",
+      "raw_category": "Calendar & Agenda",
+      "owner": "amake",
+      "repo": "orgro",
+      "slug": "amake/orgro",
+      "repo_url": "https://github.com/amake/orgro",
+      "release_url": "https://github.com/amake/orgro/releases/latest",
+      "stars": 743,
+      "pushed_at": "2026-11-22T14:54:09Z",
+      "last_updated": "2026-10-29",
+      "license": "GPL-3.0-only",
+      "website": "https://orgro.org",
+      "sources": [
+        "F-Droid"
       ],
       "tv": false,
       "score": 120.4
@@ -13152,6 +13152,27 @@
       "score": 119.0
     },
     {
+      "name": "Password Store",
+      "summary": "Manage your passwords & passkeys",
+      "category": "Privacy & Security",
+      "raw_category": "Password & 2FA",
+      "owner": "agrahn",
+      "repo": "android-password-store",
+      "slug": "agrahn/android-password-store",
+      "repo_url": "https://github.com/agrahn/Android-Password-Store",
+      "release_url": "https://github.com/agrahn/android-password-store/releases/latest",
+      "stars": 503,
+      "pushed_at": "2026-11-28T05:33:30Z",
+      "last_updated": "2026-11-20",
+      "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 119.0
+    },
+    {
       "name": "LTvLauncher",
       "summary": "An open-source, Flutter-based alternative launcher for Android TV.",
       "category": "Tools & System",
@@ -13212,27 +13233,6 @@
       "sources": [
         "F-Droid",
         "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 118.9
-    },
-    {
-      "name": "Password Store",
-      "summary": "Manage your passwords & passkeys",
-      "category": "Privacy & Security",
-      "raw_category": "Password & 2FA",
-      "owner": "agrahn",
-      "repo": "android-password-store",
-      "slug": "agrahn/android-password-store",
-      "repo_url": "https://github.com/agrahn/Android-Password-Store",
-      "release_url": "https://github.com/agrahn/android-password-store/releases/latest",
-      "stars": 502,
-      "pushed_at": "2026-11-28T05:33:30Z",
-      "last_updated": "2026-11-20",
-      "license": "GPL-3.0-only",
-      "website": "",
-      "sources": [
-        "F-Droid"
       ],
       "tv": false,
       "score": 118.9
@@ -14377,7 +14377,7 @@
       "repo_url": "https://github.com/leon-cleaning-services/leon",
       "release_url": "https://github.com/leon-cleaning-services/leon/releases/latest",
       "stars": 413,
-      "pushed_at": "2026-11-28T12:04:49Z",
+      "pushed_at": "2026-11-28T14:57:53Z",
       "last_updated": "2026-11-25",
       "license": "GPL-3.0-or-later",
       "website": "",
@@ -14854,6 +14854,27 @@
       "score": 115.5
     },
     {
+      "name": "Grace Launcher",
+      "summary": "A simple launcher with an app list, calendar agenda and music controls",
+      "category": "Tools & System",
+      "raw_category": "Launcher",
+      "owner": "galaxy-rio",
+      "repo": "gracelauncher",
+      "slug": "galaxy-rio/gracelauncher",
+      "repo_url": "https://github.com/Galaxy-rio/GraceLauncher",
+      "release_url": "https://github.com/galaxy-rio/gracelauncher/releases/latest",
+      "stars": 412,
+      "pushed_at": "2026-11-27T06:14:00Z",
+      "last_updated": "2026-11-17",
+      "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 115.5
+    },
+    {
       "name": "NeoStumbler",
       "summary": "Application for collecting wireless networks to geolocation services",
       "category": "Internet & Network",
@@ -14871,27 +14892,6 @@
       "sources": [
         "F-Droid",
         "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 115.4
-    },
-    {
-      "name": "Grace Launcher",
-      "summary": "A simple launcher with an app list, calendar agenda and music controls",
-      "category": "Tools & System",
-      "raw_category": "Launcher",
-      "owner": "galaxy-rio",
-      "repo": "gracelauncher",
-      "slug": "galaxy-rio/gracelauncher",
-      "repo_url": "https://github.com/Galaxy-rio/GraceLauncher",
-      "release_url": "https://github.com/galaxy-rio/gracelauncher/releases/latest",
-      "stars": 411,
-      "pushed_at": "2026-11-27T06:14:00Z",
-      "last_updated": "2026-11-17",
-      "license": "GPL-3.0-only",
-      "website": "",
-      "sources": [
-        "F-Droid"
       ],
       "tv": false,
       "score": 115.4
@@ -15476,7 +15476,7 @@
       "slug": "jherkenhoff/qalculate-android",
       "repo_url": "https://github.com/jherkenhoff/qalculate-android",
       "release_url": "https://github.com/jherkenhoff/qalculate-android/releases/latest",
-      "stars": 525,
+      "stars": 526,
       "pushed_at": "2026-11-28T12:45:59Z",
       "last_updated": "2026-09-28",
       "license": "GPL-2.0-only",
@@ -15771,7 +15771,7 @@
       "slug": "own716/ownboxforandroid",
       "repo_url": "https://github.com/Own716/OwnBoxForAndroid",
       "release_url": "https://github.com/own716/ownboxforandroid/releases/latest",
-      "stars": 341,
+      "stars": 342,
       "pushed_at": "2026-11-28T14:16:47Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -15792,7 +15792,7 @@
       "slug": "horsemail/yourtv",
       "repo_url": "https://github.com/horsemail/yourtv",
       "release_url": "https://github.com/horsemail/yourtv/releases/latest",
-      "stars": 1358,
+      "stars": 1359,
       "pushed_at": "2026-08-25T11:18:07Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -17531,7 +17531,7 @@
       "slug": "luantak/fokuslauncher",
       "repo_url": "https://github.com/luantak/FokusLauncher",
       "release_url": "https://github.com/luantak/fokuslauncher/releases/latest",
-      "stars": 307,
+      "stars": 306,
       "pushed_at": "2026-11-27T08:26:40Z",
       "last_updated": "2026-11-20",
       "license": "GPL-3.0-only",
@@ -17681,7 +17681,7 @@
       "repo_url": "https://github.com/yorulmazsinan/couchsubs",
       "release_url": "https://github.com/yorulmazsinan/couchsubs/releases/latest",
       "stars": 286,
-      "pushed_at": "2026-11-28T14:50:16Z",
+      "pushed_at": "2026-11-28T15:01:43Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -17915,7 +17915,7 @@
       "repo_url": "https://github.com/outlmd/outl",
       "release_url": "https://github.com/outlmd/outl/releases/latest",
       "stars": 280,
-      "pushed_at": "2026-11-28T14:54:57Z",
+      "pushed_at": "2026-11-28T14:55:16Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -18316,7 +18316,7 @@
       "repo_url": "https://github.com/tshi-dev/UrTV",
       "release_url": "https://github.com/tshi-dev/urtv/releases/latest",
       "stars": 266,
-      "pushed_at": "2026-11-28T14:52:57Z",
+      "pushed_at": "2026-11-28T15:00:12Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -18887,7 +18887,7 @@
       "repo_url": "https://github.com/zmz125000/LocalViewer",
       "release_url": "https://github.com/zmz125000/localviewer/releases/latest",
       "stars": 250,
-      "pushed_at": "2026-11-28T14:49:09Z",
+      "pushed_at": "2026-11-28T14:58:21Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -18908,7 +18908,7 @@
       "repo_url": "https://github.com/wobuhui666/TV",
       "release_url": "https://github.com/wobuhui666/tv/releases/latest",
       "stars": 249,
-      "pushed_at": "2026-11-28T14:54:47Z",
+      "pushed_at": "2026-11-28T15:00:40Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -20577,6 +20577,27 @@
       "score": 107.3
     },
     {
+      "name": "Fread",
+      "summary": "A fediverse microblogging client supporting Mastodon, Bluesky, and RSS.",
+      "category": "Internet & Network",
+      "raw_category": "Connectivity",
+      "owner": "0xzhangke",
+      "repo": "fread",
+      "slug": "0xzhangke/fread",
+      "repo_url": "https://github.com/0xZhangKe/Fread",
+      "release_url": "https://github.com/0xzhangke/fread/releases/latest",
+      "stars": 405,
+      "pushed_at": "2026-11-10T07:22:19Z",
+      "last_updated": "2026-10-25",
+      "license": "Apache-2.0",
+      "website": "https://fread.xyz",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 107.3
+    },
+    {
       "name": "Nightjar",
       "summary": "Play your PC games on your phone, handheld, Android TV, Fire TV, Windows, Linux or Mac. Free and open source, no accounts, no ads: low latency, HDR, any controller, and your Steam, Epic, GOG, Xbox and other games in one console-style library. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
       "category": "Games",
@@ -20587,7 +20608,7 @@
       "repo_url": "https://github.com/RamazanKara/nightjar",
       "release_url": "https://github.com/ramazankara/nightjar/releases/latest",
       "stars": 215,
-      "pushed_at": "2026-11-28T13:55:34Z",
+      "pushed_at": "2026-11-28T14:59:34Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -20654,27 +20675,6 @@
       "last_updated": "2026-10-27",
       "license": "GPL-3.0-only",
       "website": "http://aarddict.org",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 107.2
-    },
-    {
-      "name": "Fread",
-      "summary": "A fediverse microblogging client supporting Mastodon, Bluesky, and RSS.",
-      "category": "Internet & Network",
-      "raw_category": "Connectivity",
-      "owner": "0xzhangke",
-      "repo": "fread",
-      "slug": "0xzhangke/fread",
-      "repo_url": "https://github.com/0xZhangKe/Fread",
-      "release_url": "https://github.com/0xzhangke/fread/releases/latest",
-      "stars": 404,
-      "pushed_at": "2026-11-10T07:22:19Z",
-      "last_updated": "2026-10-25",
-      "license": "Apache-2.0",
-      "website": "https://fread.xyz",
       "sources": [
         "F-Droid"
       ],
@@ -22166,6 +22166,28 @@
       "score": 105.9
     },
     {
+      "name": "Blazify",
+      "summary": "Stream millions of songs with synced lyrics, an equalizer and offline downloads",
+      "category": "Media & Music",
+      "raw_category": "Online Media Player",
+      "owner": "rajendra7169",
+      "repo": "blazify",
+      "slug": "rajendra7169/blazify",
+      "repo_url": "https://github.com/rajendra7169/blazify",
+      "release_url": "https://github.com/rajendra7169/blazify/releases/latest",
+      "stars": 212,
+      "pushed_at": "2026-11-26T11:23:04Z",
+      "last_updated": "2026-11-20",
+      "license": "GPL-3.0-or-later",
+      "website": "https://rajendra7169.github.io/blazify/",
+      "sources": [
+        "F-Droid",
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 105.9
+    },
+    {
       "name": "Orion Viewer - Pdf & Djvu",
       "summary": "Fast PDF, DjVu, XPS, TIFF and comic book (CBZ, CBR, CB7, CBT) viewer",
       "category": "Reading & Writing",
@@ -22202,28 +22224,6 @@
       "license": "",
       "website": "",
       "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 105.8
-    },
-    {
-      "name": "Blazify",
-      "summary": "Stream millions of songs with synced lyrics, an equalizer and offline downloads",
-      "category": "Media & Music",
-      "raw_category": "Online Media Player",
-      "owner": "rajendra7169",
-      "repo": "blazify",
-      "slug": "rajendra7169/blazify",
-      "repo_url": "https://github.com/rajendra7169/blazify",
-      "release_url": "https://github.com/rajendra7169/blazify/releases/latest",
-      "stars": 211,
-      "pushed_at": "2026-11-26T11:23:04Z",
-      "last_updated": "2026-11-20",
-      "license": "GPL-3.0-or-later",
-      "website": "https://rajendra7169.github.io/blazify/",
-      "sources": [
-        "F-Droid",
         "OpenShelf TV"
       ],
       "tv": true,
@@ -23439,7 +23439,7 @@
       "repo_url": "https://github.com/mafik/echo",
       "release_url": "https://github.com/mafik/echo/releases/latest",
       "stars": 337,
-      "pushed_at": "2026-11-28T14:01:06Z",
+      "pushed_at": "2026-11-28T14:57:14Z",
       "last_updated": "2025-06-11",
       "license": "GPL-3.0-only",
       "website": "",
@@ -24261,7 +24261,7 @@
       "repo_url": "https://github.com/lydavid/MusicSearch",
       "release_url": "https://github.com/lydavid/musicsearch/releases/latest",
       "stars": 161,
-      "pushed_at": "2026-11-28T06:42:00Z",
+      "pushed_at": "2026-11-28T14:56:00Z",
       "last_updated": "2026-11-25",
       "license": "Apache-2.0",
       "website": "https://lydavid.github.io/MusicSearch",
@@ -26706,27 +26706,6 @@
       "score": 100.1
     },
     {
-      "name": "Launch Chat",
-      "summary": "Start a WhatsApp, Signal or Telegram chat without saving a number as a contact",
-      "category": "Internet & Network",
-      "raw_category": "Internet",
-      "owner": "vinaygopinath",
-      "repo": "launch-chat",
-      "slug": "vinaygopinath/launch-chat",
-      "repo_url": "https://github.com/vinaygopinath/launch-chat",
-      "release_url": "https://github.com/vinaygopinath/launch-chat/releases/latest",
-      "stars": 256,
-      "pushed_at": "2026-11-27T14:54:44Z",
-      "last_updated": "2026-02-10",
-      "license": "GPL-3.0-only",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 100.1
-    },
-    {
       "name": "Odyssey Music Player",
       "summary": "Music player optimized for speed and simplicity? - Indeed.",
       "category": "Media & Music",
@@ -27058,6 +27037,27 @@
       "last_updated": "2024-08-21",
       "license": "GPL-3.0-only",
       "website": "https://adrien.poupa.net",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 99.7
+    },
+    {
+      "name": "Launch Chat",
+      "summary": "Start a WhatsApp, Signal or Telegram chat without saving a number as a contact",
+      "category": "Internet & Network",
+      "raw_category": "Internet",
+      "owner": "vinaygopinath",
+      "repo": "launch-chat",
+      "slug": "vinaygopinath/launch-chat",
+      "repo_url": "https://github.com/vinaygopinath/launch-chat",
+      "release_url": "https://github.com/vinaygopinath/launch-chat/releases/latest",
+      "stars": 256,
+      "pushed_at": "2026-11-27T14:54:44Z",
+      "last_updated": "2026-02-10",
+      "license": "GPL-3.0-only",
+      "website": "",
       "sources": [
         "F-Droid"
       ],
@@ -30827,27 +30827,6 @@
       "score": 95.9
     },
     {
-      "name": "Olvid",
-      "summary": "Private messaging for everyone",
-      "category": "Other",
-      "raw_category": "Messaging",
-      "owner": "olvid-io",
-      "repo": "olvid-android",
-      "slug": "olvid-io/olvid-android",
-      "repo_url": "https://github.com/olvid-io/olvid-android",
-      "release_url": "https://github.com/olvid-io/olvid-android/releases/latest",
-      "stars": 247,
-      "pushed_at": "2026-10-26T14:54:21Z",
-      "last_updated": "2026-10-29",
-      "license": "AGPL-3.0-only",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 95.9
-    },
-    {
       "name": "Raccoon",
       "summary": "Unlimited social: write as much as you want and enrich posts with formatting",
       "category": "Internet & Network",
@@ -31271,6 +31250,27 @@
       "score": 95.5
     },
     {
+      "name": "Olvid",
+      "summary": "Private messaging for everyone",
+      "category": "Other",
+      "raw_category": "Messaging",
+      "owner": "olvid-io",
+      "repo": "olvid-android",
+      "slug": "olvid-io/olvid-android",
+      "repo_url": "https://github.com/olvid-io/olvid-android",
+      "release_url": "https://github.com/olvid-io/olvid-android/releases/latest",
+      "stars": 247,
+      "pushed_at": "2026-10-26T14:54:21Z",
+      "last_updated": "2026-10-29",
+      "license": "AGPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 95.5
+    },
+    {
       "name": "Broccoli: The Green Recipe App",
       "summary": "Recipe manager, cooking assistant, seasonal calendar: the eco-friendly cookbook.",
       "category": "Other",
@@ -31386,7 +31386,7 @@
       "repo_url": "https://github.com/Shahdullah/NomaTune",
       "release_url": "https://github.com/shahdullah/nomatune/releases/latest",
       "stars": 94,
-      "pushed_at": "2026-11-28T14:50:14Z",
+      "pushed_at": "2026-11-28T14:56:39Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -32817,27 +32817,6 @@
       "score": 94.1
     },
     {
-      "name": "Irregular Expressions",
-      "summary": "Virtual keyboard for writing expressive messages in various text styles",
-      "category": "Tools & System",
-      "raw_category": "Keyboard & IME",
-      "owner": "mobilefirstllc",
-      "repo": "irregular-expressions",
-      "slug": "mobilefirstllc/irregular-expressions",
-      "repo_url": "https://github.com/MobileFirstLLC/irregular-expressions",
-      "release_url": "https://github.com/mobilefirstllc/irregular-expressions/releases/latest",
-      "stars": 169,
-      "pushed_at": "2026-11-27T14:56:40Z",
-      "last_updated": "2024-02-15",
-      "license": "MIT",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 94.1
-    },
-    {
       "name": "AppVaultX",
       "summary": "App Control Made Easy",
       "category": "Tools & System",
@@ -33059,7 +33038,7 @@
       "repo_url": "https://github.com/mangeshghodke/DreamPlayer",
       "release_url": "https://github.com/mangeshghodke/dreamplayer/releases/latest",
       "stars": 84,
-      "pushed_at": "2026-11-28T14:09:05Z",
+      "pushed_at": "2026-11-28T15:01:36Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -33110,6 +33089,27 @@
         "OpenShelf TV"
       ],
       "tv": true,
+      "score": 93.8
+    },
+    {
+      "name": "Irregular Expressions",
+      "summary": "Virtual keyboard for writing expressive messages in various text styles",
+      "category": "Tools & System",
+      "raw_category": "Keyboard & IME",
+      "owner": "mobilefirstllc",
+      "repo": "irregular-expressions",
+      "slug": "mobilefirstllc/irregular-expressions",
+      "repo_url": "https://github.com/MobileFirstLLC/irregular-expressions",
+      "release_url": "https://github.com/mobilefirstllc/irregular-expressions/releases/latest",
+      "stars": 169,
+      "pushed_at": "2026-11-27T14:56:40Z",
+      "last_updated": "2024-02-15",
+      "license": "MIT",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
       "score": 93.8
     },
     {
@@ -35999,7 +35999,7 @@
       "repo_url": "https://github.com/MiguelMedeiros/ghostly",
       "release_url": "https://github.com/miguelmedeiros/ghostly/releases/latest",
       "stars": 70,
-      "pushed_at": "2026-11-28T14:52:11Z",
+      "pushed_at": "2026-11-28T14:58:53Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -37612,6 +37612,27 @@
       "score": 89.8
     },
     {
+      "name": "BiliTVNative",
+      "summary": "BiliTVNative",
+      "category": "Other",
+      "raw_category": "Other",
+      "owner": "hyper-beast",
+      "repo": "bilitvnative",
+      "slug": "hyper-beast/bilitvnative",
+      "repo_url": "https://github.com/Hyper-Beast/BiliTVNative",
+      "release_url": "https://github.com/hyper-beast/bilitvnative/releases/latest",
+      "stars": 255,
+      "pushed_at": "2026-07-22T02:17:49Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 89.8
+    },
+    {
       "name": "Nitterium",
       "summary": "Client for Nitter & Teapot with local subscriptions, no Twitter/X account needed",
       "category": "Internet & Network",
@@ -37735,27 +37756,6 @@
         "F-Droid"
       ],
       "tv": false,
-      "score": 89.7
-    },
-    {
-      "name": "BiliTVNative",
-      "summary": "BiliTVNative",
-      "category": "Other",
-      "raw_category": "Other",
-      "owner": "hyper-beast",
-      "repo": "bilitvnative",
-      "slug": "hyper-beast/bilitvnative",
-      "repo_url": "https://github.com/Hyper-Beast/BiliTVNative",
-      "release_url": "https://github.com/hyper-beast/bilitvnative/releases/latest",
-      "stars": 254,
-      "pushed_at": "2026-07-22T02:17:49Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
       "score": 89.7
     },
     {
@@ -38763,7 +38763,7 @@
       "repo_url": "https://github.com/xueshi86/RadioDroid",
       "release_url": "https://github.com/xueshi86/radiodroid/releases/latest",
       "stars": 59,
-      "pushed_at": "2026-11-28T14:54:42Z",
+      "pushed_at": "2026-11-28T15:00:24Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -39093,27 +39093,6 @@
       "score": 88.5
     },
     {
-      "name": "Sage",
-      "summary": "The sagest wallet for the Chia blockchain.",
-      "category": "Tools & System",
-      "raw_category": "Tools",
-      "owner": "xch-dev",
-      "repo": "sage",
-      "slug": "xch-dev/sage",
-      "repo_url": "https://github.com/xch-dev/sage",
-      "release_url": "https://github.com/xch-dev/sage/releases/latest",
-      "stars": 59,
-      "pushed_at": "2026-11-26T14:57:54Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 88.5
-    },
-    {
       "name": "ArrowLoop",
       "summary": "Two-way sync between your phone and your own storage. No account, no ads.",
       "category": "Internet & Network",
@@ -39430,28 +39409,6 @@
       "score": 88.2
     },
     {
-      "name": "Home Medkit",
-      "summary": "Home Medkit — medicine storage and intake reminders.",
-      "category": "Health & Fitness",
-      "raw_category": "Sports & Health",
-      "owner": "pewaru-333",
-      "repo": "homemedkit-app",
-      "slug": "pewaru-333/homemedkit-app",
-      "repo_url": "https://github.com/pewaru-333/HomeMedkit-App",
-      "release_url": "https://github.com/pewaru-333/homemedkit-app/releases/latest",
-      "stars": 132,
-      "pushed_at": "2026-10-29T14:56:17Z",
-      "last_updated": "2026-11-01",
-      "license": "GPL-3.0-only",
-      "website": "",
-      "sources": [
-        "F-Droid",
-        "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 88.2
-    },
-    {
       "name": "AsteroidOS Sync",
       "summary": "Synchronize with your AsteroidOS smartwatch",
       "category": "Internet & Network",
@@ -39512,6 +39469,27 @@
         "F-Droid"
       ],
       "tv": false,
+      "score": 88.2
+    },
+    {
+      "name": "Sage",
+      "summary": "The sagest wallet for the Chia blockchain.",
+      "category": "Tools & System",
+      "raw_category": "Tools",
+      "owner": "xch-dev",
+      "repo": "sage",
+      "slug": "xch-dev/sage",
+      "repo_url": "https://github.com/xch-dev/sage",
+      "release_url": "https://github.com/xch-dev/sage/releases/latest",
+      "stars": 59,
+      "pushed_at": "2026-11-26T14:57:54Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
       "score": 88.2
     },
     {
@@ -39939,6 +39917,28 @@
       "score": 87.9
     },
     {
+      "name": "Home Medkit",
+      "summary": "Home Medkit — medicine storage and intake reminders.",
+      "category": "Health & Fitness",
+      "raw_category": "Sports & Health",
+      "owner": "pewaru-333",
+      "repo": "homemedkit-app",
+      "slug": "pewaru-333/homemedkit-app",
+      "repo_url": "https://github.com/pewaru-333/HomeMedkit-App",
+      "release_url": "https://github.com/pewaru-333/homemedkit-app/releases/latest",
+      "stars": 132,
+      "pushed_at": "2026-10-29T14:56:17Z",
+      "last_updated": "2026-11-01",
+      "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid",
+        "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 87.9
+    },
+    {
       "name": "Lx music tv",
       "summary": "使用AI基于lx-music开发的Android TV版本,适配遥控器操作逻辑，在电视上播放音乐有良好体验。",
       "category": "Media & Music",
@@ -40041,6 +40041,27 @@
         "OpenShelf TV"
       ],
       "tv": true,
+      "score": 87.8
+    },
+    {
+      "name": "Dawarich (Community)",
+      "summary": "Open Source Community Mobile Client for Dawarich By Sunstep",
+      "category": "Other",
+      "raw_category": "Location Tracker & Sharer",
+      "owner": "sunstep",
+      "repo": "dawarich-community",
+      "slug": "sunstep/dawarich-community",
+      "repo_url": "https://github.com/sunstep/dawarich-community",
+      "release_url": "https://github.com/sunstep/dawarich-community/releases/latest",
+      "stars": 114,
+      "pushed_at": "2026-11-25T22:21:47Z",
+      "last_updated": "2026-05-20",
+      "license": "GPL-3.0-or-later",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
       "score": 87.8
     },
     {
@@ -40226,27 +40247,6 @@
       "last_updated": "2026-11-17",
       "license": "Apache-2.0",
       "website": "https://atalk.sytes.net/atalk/",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 87.7
-    },
-    {
-      "name": "Dawarich (Community)",
-      "summary": "Open Source Community Mobile Client for Dawarich By Sunstep",
-      "category": "Other",
-      "raw_category": "Location Tracker & Sharer",
-      "owner": "sunstep",
-      "repo": "dawarich-community",
-      "slug": "sunstep/dawarich-community",
-      "repo_url": "https://github.com/sunstep/dawarich-community",
-      "release_url": "https://github.com/sunstep/dawarich-community/releases/latest",
-      "stars": 113,
-      "pushed_at": "2026-11-25T22:21:47Z",
-      "last_updated": "2026-05-20",
-      "license": "GPL-3.0-or-later",
-      "website": "",
       "sources": [
         "F-Droid"
       ],
@@ -40803,27 +40803,6 @@
       "score": 87.1
     },
     {
-      "name": "Knotwork: build your agent",
-      "summary": "An AI agent that runs on your phone and asks before it acts",
-      "category": "Other",
-      "raw_category": "AI Chat",
-      "owner": "alexeyw",
-      "repo": "knotwork",
-      "slug": "alexeyw/knotwork",
-      "repo_url": "https://github.com/alexeyw/knotwork",
-      "release_url": "https://github.com/alexeyw/knotwork/releases/latest",
-      "stars": 61,
-      "pushed_at": "2026-11-22T14:57:41Z",
-      "last_updated": "2026-11-20",
-      "license": "Apache-2.0",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 87.1
-    },
-    {
       "name": "Tideo Auto Brightness",
       "summary": "A glass-box replacement for Android's adaptive brightness",
       "category": "Tools & System",
@@ -41128,7 +41107,7 @@
       "repo_url": "https://github.com/aaron-gh/SandFly",
       "release_url": "https://github.com/aaron-gh/sandfly/releases/latest",
       "stars": 51,
-      "pushed_at": "2026-11-28T14:45:41Z",
+      "pushed_at": "2026-11-28T15:00:26Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -41215,6 +41194,27 @@
       "pushed_at": "2026-11-24T21:17:27Z",
       "last_updated": "2026-10-25",
       "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 86.7
+    },
+    {
+      "name": "Knotwork: build your agent",
+      "summary": "An AI agent that runs on your phone and asks before it acts",
+      "category": "Other",
+      "raw_category": "AI Chat",
+      "owner": "alexeyw",
+      "repo": "knotwork",
+      "slug": "alexeyw/knotwork",
+      "repo_url": "https://github.com/alexeyw/knotwork",
+      "release_url": "https://github.com/alexeyw/knotwork/releases/latest",
+      "stars": 61,
+      "pushed_at": "2026-11-22T14:57:41Z",
+      "last_updated": "2026-11-20",
+      "license": "Apache-2.0",
       "website": "",
       "sources": [
         "F-Droid"
@@ -43887,7 +43887,7 @@
       "repo_url": "https://github.com/trevarj/motd",
       "release_url": "https://github.com/trevarj/motd/releases/latest",
       "stars": 44,
-      "pushed_at": "2026-11-28T14:14:52Z",
+      "pushed_at": "2026-11-28T14:56:24Z",
       "last_updated": "2026-11-25",
       "license": "GPL-3.0-or-later",
       "website": "",
@@ -49954,27 +49954,6 @@
       "score": 80.0
     },
     {
-      "name": "Blue Square Speedometer",
-      "summary": "Simple speedometer & GPS viewer",
-      "category": "Navigation & Travel",
-      "raw_category": "Navigation",
-      "owner": "nhirokinet",
-      "repo": "bluesquarespeedometer",
-      "slug": "nhirokinet/bluesquarespeedometer",
-      "repo_url": "https://github.com/nhirokinet/bluesquarespeedometer",
-      "release_url": "https://github.com/nhirokinet/bluesquarespeedometer/releases/latest",
-      "stars": 68,
-      "pushed_at": "2026-11-01T14:52:27Z",
-      "last_updated": "2026-11-04",
-      "license": "Apache-2.0",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 80.0
-    },
-    {
       "name": "Auride",
       "summary": "💛 Auride, a safe place for everyone. Auride is a privacy-first, safe, and customizable social media site.",
       "category": "Media & Music",
@@ -50430,6 +50409,27 @@
       "pushed_at": "2026-07-08T10:18:48Z",
       "last_updated": "2023-10-30",
       "license": "MIT",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 79.7
+    },
+    {
+      "name": "Blue Square Speedometer",
+      "summary": "Simple speedometer & GPS viewer",
+      "category": "Navigation & Travel",
+      "raw_category": "Navigation",
+      "owner": "nhirokinet",
+      "repo": "bluesquarespeedometer",
+      "slug": "nhirokinet/bluesquarespeedometer",
+      "repo_url": "https://github.com/nhirokinet/bluesquarespeedometer",
+      "release_url": "https://github.com/nhirokinet/bluesquarespeedometer/releases/latest",
+      "stars": 68,
+      "pushed_at": "2026-11-01T14:52:27Z",
+      "last_updated": "2026-11-04",
+      "license": "Apache-2.0",
       "website": "",
       "sources": [
         "F-Droid"
@@ -56310,7 +56310,7 @@
       "repo_url": "https://github.com/OpenH1/goath1",
       "release_url": "https://github.com/openh1/goath1/releases/latest",
       "stars": 23,
-      "pushed_at": "2026-11-28T14:53:18Z",
+      "pushed_at": "2026-11-28T14:55:49Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -58585,7 +58585,7 @@
       "repo_url": "https://github.com/tn3w/Shelf",
       "release_url": "https://github.com/tn3w/shelf/releases/latest",
       "stars": 21,
-      "pushed_at": "2026-11-28T14:53:06Z",
+      "pushed_at": "2026-11-28T15:00:11Z",
       "last_updated": "2026-11-23",
       "license": "MIT",
       "website": "https://shelf.tn3w.dev",
@@ -59132,7 +59132,7 @@
       "repo_url": "https://github.com/jfolcini/agaric",
       "release_url": "https://github.com/jfolcini/agaric/releases/latest",
       "stars": 20,
-      "pushed_at": "2026-11-27T19:31:24Z",
+      "pushed_at": "2026-11-28T14:57:19Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -60993,27 +60993,6 @@
       "score": 72.3
     },
     {
-      "name": "Swap",
-      "summary": "Share files on LAN from Android to any browser",
-      "category": "Internet & Network",
-      "raw_category": "File Transfer",
-      "owner": "mobinshahidi",
-      "repo": "swap",
-      "slug": "mobinshahidi/swap",
-      "repo_url": "https://github.com/Mobinshahidi/swap",
-      "release_url": "https://github.com/mobinshahidi/swap/releases/latest",
-      "stars": 44,
-      "pushed_at": "2026-11-19T14:56:07Z",
-      "last_updated": "2026-07-20",
-      "license": "MIT",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 72.3
-    },
-    {
       "name": "AYN Thor WoW Launcher",
       "summary": "Play any flavor of World of Warcraft on your AYN Thor!",
       "category": "Tools & System",
@@ -61571,7 +61550,7 @@
       "repo_url": "https://github.com/RealNoitasinagro/epoch",
       "release_url": "https://github.com/realnoitasinagro/epoch/releases/latest",
       "stars": 18,
-      "pushed_at": "2026-11-27T17:59:56Z",
+      "pushed_at": "2026-11-28T14:58:24Z",
       "last_updated": "2026-11-23",
       "license": "GPL-3.0-or-later",
       "website": "https://realnoitasinagro.github.io/epoch/",
@@ -61616,6 +61595,27 @@
       "pushed_at": "2026-11-17T02:27:50Z",
       "last_updated": "2025-02-23",
       "license": "Apache-2.0",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 71.9
+    },
+    {
+      "name": "Swap",
+      "summary": "Share files on LAN from Android to any browser",
+      "category": "Internet & Network",
+      "raw_category": "File Transfer",
+      "owner": "mobinshahidi",
+      "repo": "swap",
+      "slug": "mobinshahidi/swap",
+      "repo_url": "https://github.com/Mobinshahidi/swap",
+      "release_url": "https://github.com/mobinshahidi/swap/releases/latest",
+      "stars": 44,
+      "pushed_at": "2026-11-19T14:56:07Z",
+      "last_updated": "2026-07-20",
+      "license": "MIT",
       "website": "",
       "sources": [
         "F-Droid"
@@ -64637,28 +64637,6 @@
       "score": 70.2
     },
     {
-      "name": "SeekPrivacy",
-      "summary": "Activist-Grade Defense Against System-Level Data Surveillance",
-      "category": "Privacy & Security",
-      "raw_category": "File Encryption & Vault",
-      "owner": "duckniii",
-      "repo": "seekprivacy",
-      "slug": "duckniii/seekprivacy",
-      "repo_url": "https://github.com/duckniii/SeekPrivacy",
-      "release_url": "https://github.com/duckniii/seekprivacy/releases/latest",
-      "stars": 91,
-      "pushed_at": "2026-10-13T14:58:37Z",
-      "last_updated": "2026-07-10",
-      "license": "GPL-3.0-only",
-      "website": "",
-      "sources": [
-        "F-Droid",
-        "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 70.2
-    },
-    {
       "name": "Syncthing-Lite",
       "summary": "Browse Syncthing shares",
       "category": "Internet & Network",
@@ -65060,6 +65038,27 @@
       "score": 70.0
     },
     {
+      "name": "Colorful",
+      "summary": "Simple 2D side-view shooter",
+      "category": "Games",
+      "raw_category": "Shooter Game",
+      "owner": "suve",
+      "repo": "ld25",
+      "slug": "suve/ld25",
+      "repo_url": "https://github.com/suve/LD25",
+      "release_url": "https://github.com/suve/ld25/releases/latest",
+      "stars": 31,
+      "pushed_at": "2026-11-28T14:57:26Z",
+      "last_updated": "2025-01-17",
+      "license": "GPL-3.0-only",
+      "website": "https://suve.itch.io/colorful",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 70.0
+    },
+    {
       "name": "Crystalpad",
       "summary": "A simple notepad, no tracking or ads, just your notes",
       "category": "Reading & Writing",
@@ -65203,6 +65202,28 @@
       "website": "",
       "sources": [
         "F-Droid"
+      ],
+      "tv": false,
+      "score": 69.9
+    },
+    {
+      "name": "SeekPrivacy",
+      "summary": "Activist-Grade Defense Against System-Level Data Surveillance",
+      "category": "Privacy & Security",
+      "raw_category": "File Encryption & Vault",
+      "owner": "duckniii",
+      "repo": "seekprivacy",
+      "slug": "duckniii/seekprivacy",
+      "repo_url": "https://github.com/duckniii/SeekPrivacy",
+      "release_url": "https://github.com/duckniii/seekprivacy/releases/latest",
+      "stars": 91,
+      "pushed_at": "2026-10-13T14:58:37Z",
+      "last_updated": "2026-07-10",
+      "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid",
+        "IzzyOnDroid"
       ],
       "tv": false,
       "score": 69.9
@@ -65576,7 +65597,7 @@
       "repo_url": "https://github.com/aqiyoung/Skyward",
       "release_url": "https://github.com/aqiyoung/skyward/releases/latest",
       "stars": 15,
-      "pushed_at": "2026-11-28T14:49:20Z",
+      "pushed_at": "2026-11-28T14:57:10Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -66449,27 +66470,6 @@
       "score": 69.3
     },
     {
-      "name": "Sonance",
-      "summary": "A Navidrome & Jellyfin compatible music app for Samsung Tizen TV's",
-      "category": "Media & Music",
-      "raw_category": "Music",
-      "owner": "mrsimmo",
-      "repo": "sonance3",
-      "slug": "mrsimmo/sonance3",
-      "repo_url": "https://github.com/MrSimmo/sonance3",
-      "release_url": "https://github.com/mrsimmo/sonance3/releases/latest",
-      "stars": 30,
-      "pushed_at": "2026-10-28T14:54:12Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 69.3
-    },
-    {
       "name": "TVBox Web",
       "summary": "TVBox Web 跨平台双引擎影视聚合项目 (Windows 原生轻量后端 + Android APK 后端服务双形态)",
       "category": "Media & Music",
@@ -66999,6 +66999,27 @@
       "score": 69.0
     },
     {
+      "name": "Sonance",
+      "summary": "A Navidrome & Jellyfin compatible music app for Samsung Tizen TV's",
+      "category": "Media & Music",
+      "raw_category": "Music",
+      "owner": "mrsimmo",
+      "repo": "sonance3",
+      "slug": "mrsimmo/sonance3",
+      "repo_url": "https://github.com/MrSimmo/sonance3",
+      "release_url": "https://github.com/mrsimmo/sonance3/releases/latest",
+      "stars": 30,
+      "pushed_at": "2026-10-28T14:54:12Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 69.0
+    },
+    {
       "name": "Haven",
       "summary": "Haven is a fast, minimal home screen for Google TV and Android TV, in the spirit of Apple TV: a clean row layout, a dock of your favourite apps and full-screen nature photos that rotate in the background.  No ads, no tracking, no account, no root. Written in plain Java with no libraries; the APK is mostly wallpapers.",
       "category": "Tools & System",
@@ -67240,7 +67261,7 @@
       "repo_url": "https://github.com/Mafarricos/badbox-tv-audit",
       "release_url": "https://github.com/mafarricos/badbox-tv-audit/releases/latest",
       "stars": 14,
-      "pushed_at": "2026-11-28T14:37:29Z",
+      "pushed_at": "2026-11-28T14:55:38Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -73787,7 +73808,7 @@
       "repo_url": "https://github.com/rockcutto/librespan",
       "release_url": "https://github.com/rockcutto/librespan/releases/latest",
       "stars": 12,
-      "pushed_at": "2026-11-28T13:11:18Z",
+      "pushed_at": "2026-11-28T14:56:22Z",
       "last_updated": "2026-11-09",
       "license": "GPL-3.0-only",
       "website": "",
@@ -74747,27 +74768,6 @@
       "score": 64.4
     },
     {
-      "name": "Denpa tv",
-      "summary": "denpa を Android TV で観るアプリ (Compose for TV)",
-      "category": "Media & Music",
-      "raw_category": "Streaming",
-      "owner": "danything",
-      "repo": "denpa-tv",
-      "slug": "danything/denpa-tv",
-      "repo_url": "https://github.com/danything/denpa-tv",
-      "release_url": "https://github.com/danything/denpa-tv/releases/latest",
-      "stars": 10,
-      "pushed_at": "2026-11-27T14:52:57Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 64.4
-    },
-    {
       "name": "Didascalie",
       "summary": "Desktop annotation tool for medical images: segmentation, keypoints, registration, gigapixel slides, volumes and multi-annotator review. Runs locally, one file per project.",
       "category": "Media & Music",
@@ -74883,7 +74883,7 @@
       "repo_url": "https://github.com/carlosglcn/OwnTV-Fanart",
       "release_url": "https://github.com/carlosglcn/owntv-fanart/releases/latest",
       "stars": 10,
-      "pushed_at": "2026-11-28T14:52:59Z",
+      "pushed_at": "2026-11-28T14:57:50Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -74925,7 +74925,7 @@
       "repo_url": "https://github.com/narrrl/proton-stream",
       "release_url": "https://github.com/narrrl/proton-stream/releases/latest",
       "stars": 10,
-      "pushed_at": "2026-11-28T14:07:26Z",
+      "pushed_at": "2026-11-28T14:59:39Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -75431,6 +75431,27 @@
       "release_url": "https://github.com/le5inioo/aerial-mitv/releases/latest",
       "stars": 10,
       "pushed_at": "2026-11-27T07:28:39Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 64.1
+    },
+    {
+      "name": "Denpa tv",
+      "summary": "denpa を Android TV で観るアプリ (Compose for TV)",
+      "category": "Media & Music",
+      "raw_category": "Streaming",
+      "owner": "danything",
+      "repo": "denpa-tv",
+      "slug": "danything/denpa-tv",
+      "repo_url": "https://github.com/danything/denpa-tv",
+      "release_url": "https://github.com/danything/denpa-tv/releases/latest",
+      "stars": 10,
+      "pushed_at": "2026-11-27T14:52:57Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -90431,27 +90452,6 @@
       "score": 52.3
     },
     {
-      "name": "BikeTrackd",
-      "summary": "A cycling speedometer and GPS tracker with offline maps and bike maintenance",
-      "category": "Navigation & Travel",
-      "raw_category": "Navigation",
-      "owner": "higorslva",
-      "repo": "biketrackd",
-      "slug": "higorslva/biketrackd",
-      "repo_url": "https://github.com/higorslva/biketrackd",
-      "release_url": "https://github.com/higorslva/biketrackd/releases/latest",
-      "stars": 12,
-      "pushed_at": "2026-11-13T14:57:30Z",
-      "last_updated": "2026-08-11",
-      "license": "MIT",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 52.3
-    },
-    {
       "name": "ETH & UZH mensa Zürich",
       "summary": "Menus of the mensas at ETH and UZH",
       "category": "Internet & Network",
@@ -90847,6 +90847,27 @@
       "pushed_at": "2026-10-20T16:20:20Z",
       "last_updated": "2026-10-25",
       "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 52.0
+    },
+    {
+      "name": "BikeTrackd",
+      "summary": "A cycling speedometer and GPS tracker with offline maps and bike maintenance",
+      "category": "Navigation & Travel",
+      "raw_category": "Navigation",
+      "owner": "higorslva",
+      "repo": "biketrackd",
+      "slug": "higorslva/biketrackd",
+      "repo_url": "https://github.com/higorslva/biketrackd",
+      "release_url": "https://github.com/higorslva/biketrackd/releases/latest",
+      "stars": 12,
+      "pushed_at": "2026-11-13T14:57:30Z",
+      "last_updated": "2026-08-11",
+      "license": "MIT",
       "website": "",
       "sources": [
         "F-Droid"
@@ -92910,27 +92931,6 @@
       "sources": [
         "F-Droid",
         "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 50.0
-    },
-    {
-      "name": "Colorful",
-      "summary": "Simple 2D side-view shooter",
-      "category": "Games",
-      "raw_category": "Shooter Game",
-      "owner": "suve",
-      "repo": "ld25",
-      "slug": "suve/ld25",
-      "repo_url": "https://github.com/suve/LD25",
-      "release_url": "https://github.com/suve/ld25/releases/latest",
-      "stars": 31,
-      "pushed_at": "2026-08-18T14:11:00Z",
-      "last_updated": "2025-01-17",
-      "license": "GPL-3.0-only",
-      "website": "https://suve.itch.io/colorful",
-      "sources": [
-        "F-Droid"
       ],
       "tv": false,
       "score": 50.0
