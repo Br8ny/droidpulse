@@ -6,7 +6,7 @@
 
 Auto-generated daily by merging three open app catalogs with GitHub metadata. No APKs are hosted here: every entry redirects to the project's own latest release page.
 
-_Last updated 2026-11-28 15:09 UTC · 5037 ranked apps_
+_Last updated 2026-11-28 15:26 UTC · 5037 ranked apps_
 
 ## Sources
 
@@ -21,17 +21,17 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | # | App | Category | Stars | Pulse | Stores | Release |
 |---:|---|---|---:|---:|---|---|
 | 1 | [RustDesk](https://github.com/rustdesk/rustdesk) | Other | 131,910 | 198.6 | FD | [Download](https://github.com/rustdesk/rustdesk/releases/latest) |
-| 2 | [Immich](https://github.com/immich-app/immich) | Internet &amp; Network | 120,325 | 198.3 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
+| 2 | [Immich](https://github.com/immich-app/immich) | Internet &amp; Network | 120,326 | 198.3 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
 | 3 | [Godot Editor 3](https://github.com/godotengine/godot) | Tools &amp; System | 121,004 | 191.2 | FD | [Download](https://github.com/godotengine/godot/releases/latest) |
-| 4 | [v2rayNG](https://github.com/2dust/v2rayNG) | Internet &amp; Network | 66,716 | 190.1 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
-| 5 | [FlClash](https://github.com/Vialibrex/FlClash) | Internet &amp; Network | 66,050 | 189.2 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
+| 4 | [v2rayNG](https://github.com/2dust/v2rayNG) | Internet &amp; Network | 66,718 | 190.1 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
+| 5 | [FlClash](https://github.com/Vialibrex/FlClash) | Internet &amp; Network | 66,053 | 189.2 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
 | 6 | [Joplin](https://github.com/laurent22/joplin) | Reading &amp; Writing | 57,397 | 187.6 | FD | [Download](https://github.com/laurent22/joplin/releases/latest) |
 | 7 | [Magisk](https://github.com/topjohnwu/Magisk) | Tools &amp; System | 64,375 | 186.9 | FD/IZ | [Download](https://github.com/topjohnwu/magisk/releases/latest) |
-| 8 | [LocalSend](https://github.com/localsend/localsend) | Internet &amp; Network | 101,280 | 186.0 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
-| 9 | [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | Internet &amp; Network | 50,413 | 185.1 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
-| 10 | [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Internet &amp; Network | 41,001 | 181.7 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
+| 8 | [LocalSend](https://github.com/localsend/localsend) | Internet &amp; Network | 101,281 | 185.6 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
+| 9 | [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | Internet &amp; Network | 50,413 | 184.8 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
+| 10 | [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Internet &amp; Network | 41,002 | 181.7 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
 | 11 | [SmartTube F-Droid](https://github.com/yuliskov/SmartTube) | Media &amp; Music | 36,733 | 181.1 | FD/OS | [Download](https://github.com/yuliskov/smarttube/releases/latest) |
-| 12 | [Hiddify](https://github.com/hiddify/hiddify-app) | Internet &amp; Network | 34,531 | 179.9 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
+| 12 | [Hiddify](https://github.com/hiddify/hiddify-app) | Internet &amp; Network | 34,532 | 179.9 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
 | 13 | [sing-box](https://github.com/SagerNet/sing-box) | Internet &amp; Network | 40,404 | 179.8 | FD | [Download](https://github.com/sagernet/sing-box/releases/latest) |
 | 14 | [Readest](https://github.com/readest/readest) | Reading &amp; Writing | 26,756 | 176.9 | OS | [Download](https://github.com/readest/readest/releases/latest) |
 | 15 | [Spotube](https://github.com/team-spotube/spotube) | Internet &amp; Network | 51,018 | 175.7 | FD | [Download](https://github.com/krtirtho/spotube/releases/latest) |
@@ -44,7 +44,7 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | 22 | [Animeko](https://github.com/open-ani/animeko) | Media &amp; Music | 22,142 | 172.8 | OS | [Download](https://github.com/open-ani/animeko/releases/latest) |
 | 23 | [Termux](https://github.com/termux/termux-app) | Tools &amp; System | 65,911 | 172.4 | FD | [Download](https://github.com/termux/termux-app/releases/latest) |
 | 24 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | Internet &amp; Network | 19,790 | 171.9 | FD | [Download](https://github.com/simplex-chat/simplex-chat/releases/latest) |
-| 25 | [Obtainium](https://github.com/ImranR98/Obtainium) | Tools &amp; System | 22,009 | 170.5 | FD/IZ/OS | [Download](https://github.com/imranr98/obtainium/releases/latest) |
+| 25 | [Obtainium](https://github.com/ImranR98/Obtainium) | Tools &amp; System | 22,010 | 170.5 | FD/IZ/OS | [Download](https://github.com/imranr98/obtainium/releases/latest) |
 
 ## By category
 
@@ -59,8 +59,8 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | [Azahar](https://github.com/azahar-emu/azahar) | 8,822 | 160.9 | OS | [Download](https://github.com/azahar-emu/azahar/releases/latest) |
 | [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) | 15,910 | 158.9 | FD | [Download](https://github.com/dolphin-emu/dolphin/releases/latest) |
 | [PPSSPP](https://github.com/hrydgard/ppsspp) | 15,015 | 158.7 | FD | [Download](https://github.com/hrydgard/ppsspp/releases/latest) |
-| [RetroArch](https://github.com/libretro/RetroArch) | 14,734 | 158.5 | FD | [Download](https://github.com/libretro/retroarch/releases/latest) |
-| [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) | 6,886 | 152.1 | FD | [Download](https://github.com/00-evan/shattered-pixel-dungeon/releases/latest) |
+| [RetroArch](https://github.com/libretro/RetroArch) | 14,735 | 158.5 | FD | [Download](https://github.com/libretro/retroarch/releases/latest) |
+| [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) | 6,887 | 152.1 | FD | [Download](https://github.com/00-evan/shattered-pixel-dungeon/releases/latest) |
 | [Moonlight V+](https://github.com/qiin2333/moonlight-vplus) | 4,799 | 152.1 | OS | [Download](https://github.com/qiin2333/moonlight-vplus/releases/latest) |
 
 ### Tools & System
@@ -71,10 +71,10 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | [Magisk](https://github.com/topjohnwu/Magisk) | 64,375 | 186.9 | FD/IZ | [Download](https://github.com/topjohnwu/magisk/releases/latest) |
 | [Slint Viewer](https://github.com/slint-ui/slint) | 24,759 | 175.2 | FD | [Download](https://github.com/slint-ui/slint/releases/latest) |
 | [Termux](https://github.com/termux/termux-app) | 65,911 | 172.4 | FD | [Download](https://github.com/termux/termux-app/releases/latest) |
-| [Obtainium](https://github.com/ImranR98/Obtainium) | 22,009 | 170.5 | FD/IZ/OS | [Download](https://github.com/imranr98/obtainium/releases/latest) |
+| [Obtainium](https://github.com/ImranR98/Obtainium) | 22,010 | 170.5 | FD/IZ/OS | [Download](https://github.com/imranr98/obtainium/releases/latest) |
 | [KernelSU](https://github.com/tiann/KernelSU) | 21,150 | 169.1 | IZ | [Download](https://github.com/tiann/kernelsu/releases/latest) |
-| [Aerial tv](https://github.com/pengchujin/aerial-tv) | 13,518 | 166.7 | OS | [Download](https://github.com/pengchujin/aerial-tv/releases/latest) |
-| [Komi Store](https://github.com/komi-store/komi-store) | 22,676 | 164.0 | FD | [Download](https://github.com/komi-store/komi-store/releases/latest) |
+| [Aerial tv](https://github.com/pengchujin/aerial-tv) | 13,520 | 166.7 | OS | [Download](https://github.com/pengchujin/aerial-tv/releases/latest) |
+| [Komi Store](https://github.com/komi-store/komi-store) | 22,680 | 164.0 | FD | [Download](https://github.com/komi-store/komi-store/releases/latest) |
 | [SD Maid 2/SE - System Cleaner](https://github.com/d4rken-org/sdmaid-se) | 8,296 | 159.7 | FD/IZ/OS | [Download](https://github.com/d4rken-org/sdmaid-se/releases/latest) |
 | [Tuta Calendar](https://github.com/tutao/tutanota) | 8,213 | 159.5 | FD | [Download](https://github.com/tutao/tutanota/releases/latest) |
 
@@ -97,13 +97,13 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Immich](https://github.com/immich-app/immich) | 120,325 | 198.3 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
-| [v2rayNG](https://github.com/2dust/v2rayNG) | 66,716 | 190.1 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
-| [FlClash](https://github.com/Vialibrex/FlClash) | 66,050 | 189.2 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
-| [LocalSend](https://github.com/localsend/localsend) | 101,280 | 186.0 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
-| [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | 50,413 | 185.1 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
-| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,001 | 181.7 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
-| [Hiddify](https://github.com/hiddify/hiddify-app) | 34,531 | 179.9 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
+| [Immich](https://github.com/immich-app/immich) | 120,326 | 198.3 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
+| [v2rayNG](https://github.com/2dust/v2rayNG) | 66,718 | 190.1 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
+| [FlClash](https://github.com/Vialibrex/FlClash) | 66,053 | 189.2 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
+| [LocalSend](https://github.com/localsend/localsend) | 101,281 | 185.6 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
+| [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | 50,413 | 184.8 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
+| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,002 | 181.7 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
+| [Hiddify](https://github.com/hiddify/hiddify-app) | 34,532 | 179.9 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
 | [sing-box](https://github.com/SagerNet/sing-box) | 40,404 | 179.8 | FD | [Download](https://github.com/sagernet/sing-box/releases/latest) |
 | [Spotube](https://github.com/team-spotube/spotube) | 51,018 | 175.7 | FD | [Download](https://github.com/krtirtho/spotube/releases/latest) |
 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | 19,790 | 171.9 | FD | [Download](https://github.com/simplex-chat/simplex-chat/releases/latest) |
@@ -116,8 +116,8 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | [Kazumi](https://github.com/Predidit/Kazumi) | 44,432 | 173.7 | FD | [Download](https://github.com/predidit/kazumi/releases/latest) |
 | [Animeko](https://github.com/open-ani/animeko) | 22,142 | 172.8 | OS | [Download](https://github.com/open-ani/animeko/releases/latest) |
 | [Metrolist](https://github.com/MetrolistGroup/Metrolist) | 15,361 | 168.2 | IZ/OS | [Download](https://github.com/metrolistgroup/metrolist/releases/latest) |
-| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | 14,008 | 166.6 | FD/IZ | [Download](https://github.com/maxrave-dev/simpmusic/releases/latest) |
-| [CloudStream](https://github.com/recloudstream/cloudstream) | 11,447 | 164.6 | OS | [Download](https://github.com/recloudstream/cloudstream/releases/latest) |
+| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | 14,009 | 166.6 | FD/IZ | [Download](https://github.com/maxrave-dev/simpmusic/releases/latest) |
+| [CloudStream](https://github.com/recloudstream/cloudstream) | 11,448 | 164.6 | OS | [Download](https://github.com/recloudstream/cloudstream/releases/latest) |
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | 11,293 | 164.4 | OS | [Download](https://github.com/cybertimon/rapidraw/releases/latest) |
 | [Kodi](https://github.com/xbmc/xbmc) | 21,559 | 164.0 | FD | [Download](https://github.com/xbmc/xbmc/releases/latest) |
 | [AntennaPod - Podcast Player](https://github.com/AntennaPod/AntennaPod) | 8,375 | 160.0 | FD | [Download](https://github.com/antennapod/antennapod/releases/latest) |
@@ -136,7 +136,7 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | [floccus bookmark sync](https://github.com/floccusaddon/floccus) | 8,732 | 160.6 | FD/IZ | [Download](https://github.com/floccusaddon/floccus/releases/latest) |
 | [Standard Notes](https://github.com/standardnotes/app) | 6,739 | 156.1 | FD | [Download](https://github.com/standardnotes/app/releases/latest) |
 | [Librera Reader](https://github.com/foobnix/LibreraReader) | 5,088 | 152.8 | FD | [Download](https://github.com/foobnix/librerareader/releases/latest) |
-| [Markor](https://github.com/gsantner/markor) | 6,488 | 150.3 | FD/OS | [Download](https://github.com/gsantner/markor/releases/latest) |
+| [Markor](https://github.com/gsantner/markor) | 6,489 | 150.3 | FD/OS | [Download](https://github.com/gsantner/markor/releases/latest) |
 
 ### Health & Fitness
 
@@ -146,7 +146,7 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | [openScale](https://github.com/oliexdev/openScale) | 2,692 | 137.9 | FD | [Download](https://github.com/oliexdev/openscale/releases/latest) |
 | [Table Habit](https://github.com/FriesI23/mhabit) | 1,722 | 136.7 | FD/IZ | [Download](https://github.com/friesi23/mhabit/releases/latest) |
 | [App Blocker: Curbox Detox](https://github.com/curbox-app/curbox-android) | 1,608 | 135.7 | FD | [Download](https://github.com/nethical6/curbox/releases/latest) |
-| [Daily You](https://github.com/Demizo/Daily_You) | 1,444 | 134.5 | FD/IZ | [Download](https://github.com/demizo/daily_you/releases/latest) |
+| [Daily You](https://github.com/Demizo/Daily_You) | 1,445 | 134.5 | FD/IZ | [Download](https://github.com/demizo/daily_you/releases/latest) |
 | [wger Workout Manager](https://github.com/wger-project/flutter) | 1,002 | 127.0 | FD | [Download](https://github.com/wger-project/flutter/releases/latest) |
 | [Habo](https://github.com/xpavle00/Habo) | 1,580 | 126.6 | IZ | [Download](https://github.com/xpavle00/habo/releases/latest) |
 | [OpenFoodFacts](https://github.com/openfoodfacts/smooth-app) | 1,466 | 125.2 | FD | [Download](https://github.com/openfoodfacts/smooth-app/releases/latest) |
@@ -172,7 +172,7 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [AnkiDroid: Flashcards](https://github.com/ankidroid/Anki-Android) | 12,357 | 162.9 | FD | [Download](https://github.com/ankidroid/anki-android/releases/latest) |
+| [AnkiDroid: Flashcards](https://github.com/ankidroid/Anki-Android) | 12,358 | 162.9 | FD | [Download](https://github.com/ankidroid/anki-android/releases/latest) |
 | [Gptme](https://github.com/gptme/gptme) | 4,498 | 151.2 | OS | [Download](https://github.com/gptme/gptme/releases/latest) |
 | [Agentero](https://github.com/poco-ai/Agentero) | 2,959 | 145.1 | OS | [Download](https://github.com/poco-ai/agentero/releases/latest) |
 | [TauriTavern](https://github.com/Darkatse/TauriTavern) | 2,460 | 142.5 | OS | [Download](https://github.com/darkatse/tauritavern/releases/latest) |
@@ -187,7 +187,7 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Organic Maps・Offline Map &amp; GPS](https://github.com/organicmaps/organicmaps) | 16,176 | 168.7 | FD | [Download](https://github.com/organicmaps/organicmaps/releases/latest) |
+| [Organic Maps・Offline Map &amp; GPS](https://github.com/organicmaps/organicmaps) | 16,174 | 168.7 | FD | [Download](https://github.com/organicmaps/organicmaps/releases/latest) |
 | [OsmAnd~](https://github.com/osmandapp/OsmAnd) | 6,167 | 152.5 | FD | [Download](https://github.com/osmandapp/osmand/releases/latest) |
 | [Street­Complete](https://github.com/streetcomplete/StreetComplete) | 5,172 | 151.0 | FD | [Download](https://github.com/streetcomplete/streetcomplete/releases/latest) |
 | [Trail Sense](https://github.com/kylecorry31/Trail-Sense) | 3,060 | 137.6 | FD | [Download](https://github.com/kylecorry31/trail-sense/releases/latest) |
@@ -195,7 +195,7 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 | [GPSTest](https://github.com/barbeau/gpstest) | 2,467 | 133.8 | FD/IZ | [Download](https://github.com/barbeau/gpstest/releases/latest) |
 | [OwnTracks](https://github.com/owntracks/android) | 1,789 | 128.1 | FD/IZ | [Download](https://github.com/owntracks/android/releases/latest) |
 | [c:geo](https://github.com/cgeo/cgeo) | 1,554 | 126.0 | IZ | [Download](https://github.com/cgeo/cgeo/releases/latest) |
-| [SatDump](https://github.com/SatDump/SatDump) | 2,603 | 125.1 | FD | [Download](https://github.com/satdump/satdump/releases/latest) |
+| [SatDump](https://github.com/SatDump/SatDump) | 2,602 | 125.1 | FD | [Download](https://github.com/satdump/satdump/releases/latest) |
 | [Colota - GPS Location Tracker](https://github.com/dietrichmax/colota) | 722 | 124.5 | FD/IZ | [Download](https://github.com/dietrichmax/colota/releases/latest) |
 
 ### Other
