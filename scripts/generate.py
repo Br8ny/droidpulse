@@ -471,7 +471,7 @@ def write_site(apps: list[dict], payload: dict, now: dt.datetime) -> None:
 <title>droidpulse — trending open-source Android apps</title>
 <meta name="description" content="Trending open-source Android apps from F-Droid, IzzyOnDroid and Open Shelf TV, ranked by momentum.">
 <style>
-:root{{--bg:#0d0f14;--panel:#161a22;--line:#2a3040;--text:#eef1f7;--muted:#9aa3b5;--accent:#7c5cff;--accent2:#00d4b1}}
+:root{{--bg:#0d0f14;--panel:#161a22;--line:#2a3040;--text:#eef1f7;--muted:#9aa3b5;--accent:#ff6b6b;--accent2:#00d4b1}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}}
 a{{color:inherit;text-decoration:none}}.wrap{{max-width:960px;margin:auto;padding:28px 18px 60px}}
 header h1{{font-size:40px;margin:0 0 4px;letter-spacing:-1px}}header h1 b{{color:var(--accent)}}
@@ -493,7 +493,7 @@ input{{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--lin
 .badges{{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}}
 .pill{{background:#22283a;border-radius:999px;padding:2px 8px}}
 .pill.hot{{background:rgba(0,212,177,.15);color:var(--accent2)}}
-.pill.src{{background:rgba(124,92,255,.18);color:#b9a9ff}}
+.pill.src{{background:rgba(255,107,107,.18);color:#ffb3b3}}
 .release{{display:inline-block;text-align:center;background:var(--accent);color:#fff;border-radius:9px;padding:9px;font-weight:600;font-size:13px}}
 .release:hover{{filter:brightness(1.15)}}
 footer{{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}}

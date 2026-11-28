@@ -35,7 +35,7 @@ def main() -> None:
         color = (int(13 + 12 * t), int(15 + 10 * t), int(28 + 30 * t))
         draw.line((0, y, W, y), fill=color)
 
-    accent, mint, white, muted = (124, 92, 255), (0, 212, 177), (238, 241, 247), (154, 163, 181)
+    accent, mint, white, muted = (255, 107, 107), (0, 212, 177), (238, 241, 247), (154, 163, 181)
 
     draw.rounded_rectangle((54, 46, 156, 78), radius=16, fill=accent)
     draw.text((70, 50), "DP", font=font(20, True), fill=white)
