@@ -5,7 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import unittest
 
-from scripts.generate import categorize, normalize_slug, pulse_score
+from scripts.generate import categorize, categorize_openshelf, normalize_slug, pulse_score, source_codes
 
 
 class GeneratorHelpers(unittest.TestCase):
@@ -14,6 +14,18 @@ class GeneratorHelpers(unittest.TestCase):
         self.assertEqual(normalize_slug("https://github.com/Owner/Repo.git"), "owner/repo")
         self.assertEqual(normalize_slug("git@github.com:Owner/Repo.git"), "owner/repo")
         self.assertEqual(normalize_slug("https://example.com/no"), "")
+        self.assertEqual(normalize_slug("localsend/localsend"), "localsend/localsend")
+        self.assertEqual(normalize_slug("Owner/Repo.git"), "owner/repo")
+
+    def test_categorize_openshelf(self):
+        self.assertEqual(categorize_openshelf("Streaming"), "Media & Music")
+        self.assertEqual(categorize_openshelf("VPN & network"), "Internet & Network")
+        self.assertEqual(categorize_openshelf("Launchers"), "Tools & System")
+        self.assertEqual(categorize_openshelf("Mystery"), "Other")
+
+    def test_source_codes(self):
+        self.assertEqual(source_codes(["F-Droid", "OpenShelf TV"]), "FD/OS")
+        self.assertEqual(source_codes([]), "")
 
     def test_categorize(self):
         self.assertEqual(categorize("Puzzle Game"), "Games")

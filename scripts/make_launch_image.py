@@ -42,8 +42,8 @@ def main() -> None:
 
     draw.text((54, 100), "droid", font=font(66, True), fill=white)
     draw.text((212, 100), "pulse", font=font(66, True), fill=accent)
-    draw.text((56, 184), "Trending open-source Android apps, ranked by momentum.",
-              font=font(25), fill=muted)
+    draw.text((56, 184), "F-Droid · IzzyOnDroid · Open Shelf TV — ranked by momentum.",
+              font=font(23), fill=muted)
 
     draw.text((56, 248), "TOP 5 RIGHT NOW", font=font(18, True), fill=mint)
 

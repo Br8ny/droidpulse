@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the droidpulse leaderboard from F-Droid + GitHub metadata.
+"""Generate the droidpulse leaderboard from multiple open app catalogs.
 
-No third-party dependencies. Reads F-Droid's public index, discovers GitHub
-star counts via the Search API, scores momentum, and writes a README, a JSON
+Sources: F-Droid, IzzyOnDroid and Open Shelf TV. GitHub metadata is fetched in
+batches through GraphQL. No third-party dependencies. Writes a README, a JSON
 dataset and a self-contained static site into docs/ for GitHub Pages.
 """
 
@@ -16,7 +16,6 @@ import os
 import re
 import time
 import urllib.error
-import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -25,17 +24,22 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 DOCS_DIR = ROOT / "docs"
 
-FDROID_INDEX = "https://f-droid.org/repo/index.xml"
-SEARCH_QUERIES = (
-    "topic:android stars:>100",
-    "topic:android-app stars:>20",
-    "topic:fdroid stars:>10",
-    "android in:name,description stars:>300 language:Kotlin",
-    "android in:name,description stars:>300 language:Java",
-)
-SEARCH_PAGES = 5
+STORE_URLS = {
+    "F-Droid": "https://f-droid.org/repo/index.xml",
+    "IzzyOnDroid": "https://apt.izzysoft.de/fdroid/repo/index.xml",
+    "OpenShelf TV": "https://wingedpanther.github.io/openshelf/catalog.json",
+}
+STORE_CODES = {"F-Droid": "FD", "IzzyOnDroid": "IZ", "OpenShelf TV": "OS"}
+STORE_LINKS = {
+    "F-Droid": "https://f-droid.org/",
+    "IzzyOnDroid": "https://apt.izzysoft.de/fdroid/",
+    "OpenShelf TV": "https://wingedpanther.github.io/openshelf/",
+}
+GRAPHQL_URL = "https://api.github.com/graphql"
+BATCH_SIZE = 50
 
 GH_RE = re.compile(r"github\.com[/:]([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", re.I)
+BARE_RE = re.compile(r"^\s*([\w.-]+)/([\w.-]+)\s*$")
 
 CATEGORY_ORDER = (
     "Games", "Tools & System", "Privacy & Security", "Internet & Network",
@@ -81,6 +85,18 @@ CATEGORY_MAP = {
     "Travel": "Navigation & Travel", "Transport": "Navigation & Travel",
 }
 
+OPEN_SHELF_MAP = {
+    "Streaming": "Media & Music", "Video": "Media & Music",
+    "Video players": "Media & Music", "Music": "Media & Music",
+    "Photos": "Media & Music", "Screensavers": "Media & Music",
+    "VPN & network": "Internet & Network", "Browsers": "Internet & Network",
+    "Chat & social": "Internet & Network", "App stores": "Tools & System",
+    "Launchers": "Tools & System", "Tools": "Tools & System",
+    "Files & downloads": "Tools & System", "Smart home": "Tools & System",
+    "Games": "Games", "Reading": "Reading & Writing",
+    "Learning": "Education", "AI": "Education",
+}
+
 CATEGORY_RULES = (
     ("game", "Games"), ("security", "Privacy & Security"),
     ("password", "Privacy & Security"), ("encrypt", "Privacy & Security"),
@@ -106,11 +122,14 @@ CATEGORY_RULES = (
 
 
 def normalize_slug(text: str) -> str:
-    """Return a lowercase owner/repo slug from a source-code URL."""
+    """Return a lowercase owner/repo slug from a URL or a bare owner/repo string."""
     match = GH_RE.search(text or "")
-    if not match:
-        return ""
-    return f"{match.group(1)}/{match.group(2).removesuffix('.git')}".lower()
+    if match:
+        return f"{match.group(1)}/{match.group(2).removesuffix('.git')}".lower()
+    bare = BARE_RE.match(text or "")
+    if bare:
+        return f"{bare.group(1)}/{bare.group(2).removesuffix('.git')}".lower()
+    return ""
 
 
 def categorize(raw: str) -> str:
@@ -124,6 +143,15 @@ def categorize(raw: str) -> str:
         if needle in lowered:
             return category
     return "Other"
+
+
+def categorize_openshelf(room: str) -> str:
+    """Map an Open Shelf TV 'room' into one of our buckets."""
+    if not room:
+        return "Other"
+    if room in OPEN_SHELF_MAP:
+        return OPEN_SHELF_MAP[room]
+    return categorize(room)
 
 
 def pulse_score(stars: int, pushed_at: str, last_updated: str, now: dt.datetime) -> float:
@@ -141,152 +169,198 @@ def pulse_score(stars: int, pushed_at: str, last_updated: str, now: dt.datetime)
     return round(10.0 * math.log2(stars + 1) + activity + freshness, 1)
 
 
-def api_get(url: str, token: str, attempts: int = 3):
-    """GET a GitHub API URL with a bearer token and simple backoff."""
-    request = urllib.request.Request(
-        url,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "droidpulse-generator",
-        },
-    )
-    for attempt in range(attempts):
-        try:
-            with urllib.request.urlopen(request, timeout=45) as response:
-                return json.load(response)
-        except urllib.error.HTTPError as exc:
-            if exc.code in (403, 429) and attempt < attempts - 1:
-                time.sleep(5 * (attempt + 1))
-                continue
-            raise RuntimeError(f"GitHub API {exc.code} for {url}") from exc
-        except urllib.error.URLError as exc:
-            if attempt < attempts - 1:
-                time.sleep(5 * (attempt + 1))
-                continue
-            raise RuntimeError(f"GitHub network error for {url}: {exc}") from exc
-    raise RuntimeError("unreachable")
+def new_meta() -> dict:
+    return {
+        "name": "", "summary": "", "category": "Other", "raw_category": "",
+        "license": "", "last_updated": "", "website": "", "sources": [], "tv": False,
+    }
 
 
-def fetch_fdroid() -> dict[str, dict]:
-    """Parse F-Droid's index into apps keyed by GitHub slug."""
-    with urllib.request.urlopen(FDROID_INDEX, timeout=90) as response:
+def add_source(meta: dict, source: str) -> None:
+    if source not in meta["sources"]:
+        meta["sources"].append(source)
+
+
+def fetch_fdroid_style(url: str, source: str, store_apps: dict) -> None:
+    """Parse an F-Droid-format index into the shared app dictionary."""
+    with urllib.request.urlopen(url, timeout=120) as response:
         root = ET.fromstring(response.read())
-    apps: dict[str, dict] = {}
     for entry in root.findall("application"):
         slug = normalize_slug(entry.findtext("source") or "")
         if not slug:
             continue
-        apps[slug] = {
-            "id": entry.findtext("id") or "",
-            "name": entry.findtext("name") or "",
-            "summary": entry.findtext("summary") or "",
-            "category": categorize(entry.findtext("category") or ""),
-            "raw_category": entry.findtext("category") or "",
-            "license": entry.findtext("license") or "",
-            "last_updated": entry.findtext("lastupdated") or "",
-            "website": entry.findtext("web") or "",
-        }
-    return apps
+        meta = store_apps.setdefault(slug, new_meta())
+        add_source(meta, source)
+        meta["name"] = meta["name"] or entry.findtext("name") or ""
+        meta["summary"] = meta["summary"] or entry.findtext("summary") or ""
+        meta["license"] = meta["license"] or entry.findtext("license") or ""
+        meta["last_updated"] = meta["last_updated"] or entry.findtext("lastupdated") or ""
+        meta["website"] = meta["website"] or entry.findtext("web") or ""
+        raw = entry.findtext("category") or ""
+        if meta["category"] == "Other" and raw:
+            meta["category"] = categorize(raw)
+            meta["raw_category"] = raw
 
 
-def fetch_github(token: str) -> dict[str, dict]:
-    """Discover popular Android repos through the GitHub Search API."""
-    found: dict[str, dict] = {}
-    for query in SEARCH_QUERIES:
-        for page in range(1, SEARCH_PAGES + 1):
-            params = urllib.parse.urlencode(
-                {"q": query, "sort": "stars", "order": "desc", "per_page": 100, "page": page}
+def fetch_openshelf(store_apps: dict) -> str:
+    """Parse Open Shelf's TV catalog. Returns the catalog's generated date."""
+    with urllib.request.urlopen(STORE_URLS["OpenShelf TV"], timeout=120) as response:
+        payload = json.load(response)
+    for item in payload.get("apps", []):
+        slug = normalize_slug(item.get("repo") or "")
+        if not slug or "/" not in slug:
+            continue
+        meta = store_apps.setdefault(slug, new_meta())
+        add_source(meta, "OpenShelf TV")
+        meta["tv"] = True
+        meta["name"] = meta["name"] or item.get("name") or ""
+        meta["summary"] = meta["summary"] or item.get("note") or item.get("desc") or ""
+        raw = item.get("room") or ""
+        if meta["category"] == "Other" and raw:
+            meta["category"] = categorize_openshelf(raw)
+            meta["raw_category"] = raw
+        meta["last_updated"] = meta["last_updated"] or payload.get("generated") or ""
+    return payload.get("generated") or ""
+
+
+def fetch_stores() -> dict[str, dict]:
+    """Merge all catalogs, deduplicating by GitHub owner/repo slug."""
+    store_apps: dict[str, dict] = {}
+    for source in ("F-Droid", "IzzyOnDroid"):
+        print(f"Fetching {source}...")
+        fetch_fdroid_style(STORE_URLS[source], source, store_apps)
+    print("Fetching OpenShelf TV...")
+    fetch_openshelf(store_apps)
+    print(f"Merged {len(store_apps)} unique GitHub-linked apps across 3 stores")
+    return store_apps
+
+
+def api_graphql(query: str, token: str, attempts: int = 3) -> dict:
+    """POST a GraphQL query with a bearer token and simple backoff."""
+    request = urllib.request.Request(
+        GRAPHQL_URL,
+        data=json.dumps({"query": query}).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "droidpulse-generator",
+        },
+        method="POST",
+    )
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                payload = json.load(response)
+            if payload.get("errors") and not payload.get("data"):
+                raise RuntimeError(str(payload["errors"])[:300])
+            return payload.get("data") or {}
+        except (urllib.error.HTTPError, urllib.error.URLError, RuntimeError) as exc:
+            if attempt < attempts - 1:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise RuntimeError(f"GraphQL request failed: {exc}") from exc
+    raise RuntimeError("unreachable")
+
+
+def fetch_github_meta(token: str, slugs) -> dict[str, dict]:
+    """Fetch stars and push dates for many repositories in GraphQL batches."""
+    slugs = list(dict.fromkeys(slugs))
+    result: dict[str, dict] = {}
+    for start in range(0, len(slugs), BATCH_SIZE):
+        batch = slugs[start:start + BATCH_SIZE]
+        parts = []
+        for index, slug in enumerate(batch):
+            owner, name = slug.split("/", 1)
+            parts.append(
+                f'r{index}: repository(owner:"{owner}", name:"{name}") '
+                "{ stargazerCount pushedAt description url }"
             )
-            result = api_get(f"https://api.github.com/search/repositories?{params}", token)
-            items = result.get("items", [])
-            for item in items:
-                found[item["full_name"].lower()] = {
-                    "slug": item["full_name"],
-                    "stars": int(item["stargazers_count"]),
-                    "pushed_at": item.get("pushed_at") or "",
-                    "description": item.get("description") or "",
-                    "topics": item.get("topics") or [],
-                }
-            print(f"  {query} page {page}: {len(items)} repos ({len(found)} total)")
-            if len(items) < 100:
-                break
-            time.sleep(1)
-    return found
+        data = api_graphql("query { " + " ".join(parts) + " }", token)
+        for index, slug in enumerate(batch):
+            node = data.get(f"r{index}")
+            if not node:
+                continue
+            result[slug] = {
+                "stars": int(node["stargazerCount"]),
+                "pushed_at": node.get("pushedAt") or "",
+                "description": node.get("description") or "",
+                "repo_url": node.get("url") or f"https://github.com/{slug}",
+            }
+        print(f"  GitHub metadata: {min(start + BATCH_SIZE, len(slugs))}/{len(slugs)}")
+        time.sleep(0.2)
+    return result
 
 
 def load_extra() -> list[str]:
-    """Optional manually curated slugs for apps the automation misses."""
+    """Optional manually curated slugs for apps every store missed."""
     path = DATA_DIR / "extra-apps.json"
     if not path.exists():
         return []
     payload = json.loads(path.read_text(encoding="utf-8"))
-    return [normalize_slug(item) if "/" in item else item.lower() for item in payload.get("repos", [])]
+    return [normalize_slug(item) for item in payload.get("repos", [])]
 
 
-def build_apps(now: dt.datetime) -> tuple[list[dict], int]:
+def build_apps(now: dt.datetime) -> tuple[list[dict], dict[str, int]]:
     token = os.environ.get("GITHUB_TOKEN", "")
     if not token:
         raise RuntimeError("GITHUB_TOKEN is required to query GitHub")
-    fdroid = fetch_fdroid()
-    print(f"F-Droid: {len(fdroid)} GitHub-linked apps")
-    github = fetch_github(token)
-    print(f"GitHub: {len(github)} candidate repos")
-
-    # Optional extra slugs get looked up directly so they can appear too.
+    store_apps = fetch_stores()
     for slug in load_extra():
-        if slug not in github:
-            try:
-                item = api_get(f"https://api.github.com/repos/{slug}", token)
-                github[slug] = {
-                    "slug": item["full_name"], "stars": int(item["stargazers_count"]),
-                    "pushed_at": item.get("pushed_at") or "",
-                    "description": item.get("description") or "", "topics": item.get("topics") or [],
-                }
-            except RuntimeError as exc:
-                print(f"  warning: extra repo {slug} skipped ({exc})")
+        if slug and slug not in store_apps:
+            store_apps[slug] = new_meta()
+    github = fetch_github_meta(token, store_apps.keys())
 
     apps: list[dict] = []
-    for slug, info in github.items():
-        meta = fdroid.get(slug)
-        if not meta or info["stars"] < 10:
+    for slug, meta in store_apps.items():
+        info = github.get(slug)
+        if not info or info["stars"] < 10:
             continue
         owner, repo = slug.split("/", 1)
         apps.append({
-            "name": meta["name"],
+            "name": meta["name"] or repo,
             "summary": meta["summary"] or info["description"],
             "category": meta["category"],
             "raw_category": meta["raw_category"],
             "owner": owner,
             "repo": repo,
             "slug": slug,
-            "repo_url": f"https://github.com/{owner}/{repo}",
+            "repo_url": info["repo_url"],
             "release_url": f"https://github.com/{owner}/{repo}/releases/latest",
             "stars": info["stars"],
             "pushed_at": info["pushed_at"],
             "last_updated": meta["last_updated"],
             "license": meta["license"],
             "website": meta["website"],
+            "sources": meta["sources"],
+            "tv": meta["tv"],
             "score": pulse_score(info["stars"], info["pushed_at"], meta["last_updated"], now),
         })
     apps.sort(key=lambda a: (-a["score"], -a["stars"], a["name"].lower()))
-    return apps, len(fdroid)
+    counts = {name: sum(1 for app in apps if name in app["sources"]) for name in STORE_URLS}
+    return apps, counts
 
 
 def esc(value: object) -> str:
     return html.escape(str(value), quote=True)
 
 
-def write_dataset(apps: list[dict], fdroid_count: int, now: dt.datetime) -> dict:
+def source_codes(sources: list[str]) -> str:
+    return "/".join(STORE_CODES.get(source, "?") for source in sources)
+
+
+def write_dataset(apps: list[dict], counts: dict[str, int], now: dt.datetime) -> dict:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     payload = {
         "generated_at": now.isoformat(timespec="seconds") + "Z",
         "methodology": (
-            "Pulse score = 10*log2(stars+1) + GitHub push recency bonus + F-Droid update recency "
-            "bonus. It is an activity-weighted popularity proxy, not an exact star-delta count."
+            "Pulse score = 10*log2(stars+1) + GitHub push recency bonus + catalog update "
+            "recency bonus. It is an activity-weighted popularity proxy, not an exact "
+            "star-delta count."
         ),
-        "sources": ["F-Droid public index", "GitHub Search API"],
-        "fdroid_github_apps": fdroid_count,
+        "sources": [
+            {"name": name, "url": STORE_LINKS[name], "apps": counts[name]} for name in STORE_URLS
+        ],
+        "legend": STORE_CODES,
         "apps": apps,
     }
     (DATA_DIR / "apps.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -295,6 +369,10 @@ def write_dataset(apps: list[dict], fdroid_count: int, now: dt.datetime) -> dict
 
 def write_readme(apps: list[dict], payload: dict, now: dt.datetime) -> None:
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
+    store_rows = "".join(
+        f"| **{STORE_CODES[item['name']]}** | [{item['name']}]({item['url']}) | {item['apps']:,} |"
+        for item in payload["sources"]
+    )
     lines = [
         "# droidpulse",
         "",
@@ -302,32 +380,45 @@ def write_readme(apps: list[dict], payload: dict, now: dt.datetime) -> None:
         "",
         "**Trending open-source Android apps, ranked by momentum — one click to the official release.**",
         "",
-        "Auto-generated daily from the [F-Droid index](https://f-droid.org) and GitHub. "
+        "Auto-generated daily by merging three open app catalogs with GitHub metadata. "
         "No APKs are hosted here: every entry redirects to the project's own latest release page.",
         "",
-        f"_Last updated {stamp} · {len(apps)} ranked apps · "
-        f"{payload['fdroid_github_apps']} F-Droid apps with GitHub source_",
+        f"_Last updated {stamp} · {len(apps)} ranked apps_",
+        "",
+        "## Sources",
+        "",
+        "| Code | Catalog | Ranked apps |",
+        "|---|---|---:|",
+        store_rows,
+        "",
+        "FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more than one "
+        "catalog carries multiple codes and keeps its highest-signal metadata.",
         "",
         "## Overall top 25",
         "",
-        "| # | App | Category | Stars | Pulse | Release |",
-        "|---:|---|---|---:|---:|---|",
+        "| # | App | Category | Stars | Pulse | Stores | Release |",
+        "|---:|---|---|---:|---:|---|---|",
     ]
     for rank, app in enumerate(apps[:25], 1):
         lines.append(
             f"| {rank} | [{esc(app['name'])}]({esc(app['repo_url'])}) | {esc(app['category'])} "
-            f"| {app['stars']:,} | {app['score']} | [Download]({esc(app['release_url'])}) |"
+            f"| {app['stars']:,} | {app['score']} | {source_codes(app['sources'])} "
+            f"| [Download]({esc(app['release_url'])}) |"
         )
     lines.extend(["", "## By category", ""])
     for category in CATEGORY_ORDER:
         group = [a for a in apps if a["category"] == category][:10]
         if not group:
             continue
-        lines.extend([f"### {category}", "", "| App | Stars | Pulse | Release |", "|---|---:|---:|---|"])
+        lines.extend([
+            f"### {category}", "",
+            "| App | Stars | Pulse | Stores | Release |", "|---|---:|---:|---|---|",
+        ])
         for app in group:
             lines.append(
                 f"| [{esc(app['name'])}]({esc(app['repo_url'])}) | {app['stars']:,} "
-                f"| {app['score']} | [Download]({esc(app['release_url'])}) |"
+                f"| {app['score']} | {source_codes(app['sources'])} "
+                f"| [Download]({esc(app['release_url'])}) |"
             )
         lines.append("")
     lines.extend([
@@ -335,17 +426,17 @@ def write_readme(apps: list[dict], payload: dict, now: dt.datetime) -> None:
         "",
         payload["methodology"],
         "",
-        "Apps must appear in F-Droid with a GitHub source URL and be discovered by the GitHub "
-        "Search API with at least 10 stars. Discovery is automated; `data/extra-apps.json` can "
-        "hold slugs that need a manual nudge.",
+        "Apps need a GitHub repository with at least 10 stars and must appear in at least one "
+        "of the three catalogs. `data/extra-apps.json` can hold slugs that need a manual nudge.",
         "",
         "## Limitations",
         "",
         "- The pulse score is a momentum proxy, not an exact count of stars gained this week.",
-        "- GitHub Search API results are capped and query-dependent, so coverage is not exhaustive.",
+        "- GitHub GraphQL results can omit renamed or deleted repositories.",
+        "- Open Shelf covers Android TV apps; F-Droid and IzzyOnDroid cover mostly phone/tablet apps.",
         "- Release links point to GitHub's `releases/latest`; projects without a tagged release "
-        "will land on their releases page instead.",
-        "- F-Droid metadata can lag behind upstream repositories.",
+        "land on their releases page instead.",
+        "- Catalog metadata can lag behind upstream repositories.",
         "",
         "## Site",
         "",
@@ -354,7 +445,7 @@ def write_readme(apps: list[dict], payload: dict, now: dt.datetime) -> None:
         "",
         "## License",
         "",
-        "MIT — see [LICENSE](LICENSE). App names and marks belong to their respective owners.",
+        "MIT — see [LICENSE](LICENSE). Catalog and app names belong to their respective owners.",
     ])
     (ROOT / "README.md").write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
@@ -366,14 +457,19 @@ def write_site(apps: list[dict], payload: dict, now: dt.datetime) -> None:
         f'<button class="chip" data-cat="{esc(c)}">{esc(c)} <span>{counts[c]}</span></button>'
         for c in CATEGORY_ORDER if counts[c]
     )
+    store_chips = "".join(
+        f'<button class="chip" data-store="{esc(item["name"])}">{esc(item["name"])} '
+        f'<span>{item["apps"]}</span></button>' for item in payload["sources"]
+    )
     data_json = json.dumps(apps, ensure_ascii=False).replace("</", "<\\/")
+    store_count = len(payload["sources"])
     html_doc = f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>droidpulse — trending open-source Android apps</title>
-<meta name="description" content="Trending open-source Android apps ranked by momentum, with one-click links to official releases.">
+<meta name="description" content="Trending open-source Android apps from F-Droid, IzzyOnDroid and Open Shelf TV, ranked by momentum.">
 <style>
 :root{{--bg:#0d0f14;--panel:#161a22;--line:#2a3040;--text:#eef1f7;--muted:#9aa3b5;--accent:#7c5cff;--accent2:#00d4b1}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}}
@@ -389,6 +485,7 @@ input{{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--lin
 .chip{{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer;font-size:13px}}
 .chip:hover{{border-color:var(--accent)}}.chip.active{{background:var(--accent);color:#fff;border-color:var(--accent)}}
 .chip span{{opacity:.7;margin-left:4px}}
+.label{{color:var(--muted);font-size:12px;margin:22px 0 -6px}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}}
 .card{{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}}
 .card:hover{{border-color:var(--accent)}}.card h3{{margin:0;font-size:16px;overflow-wrap:anywhere}}
@@ -396,6 +493,7 @@ input{{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--lin
 .badges{{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}}
 .pill{{background:#22283a;border-radius:999px;padding:2px 8px}}
 .pill.hot{{background:rgba(0,212,177,.15);color:var(--accent2)}}
+.pill.src{{background:rgba(124,92,255,.18);color:#b9a9ff}}
 .release{{display:inline-block;text-align:center;background:var(--accent);color:#fff;border-radius:9px;padding:9px;font-weight:600;font-size:13px}}
 .release:hover{{filter:brightness(1.15)}}
 footer{{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}}
@@ -404,15 +502,19 @@ footer{{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid v
 <body><div class="wrap">
 <header>
 <h1><b>droid</b>pulse</h1>
-<p class="tagline">Trending open-source Android apps, ranked by momentum. One click to the official release.</p>
-<p class="meta">Auto-generated from F-Droid + GitHub · updated {esc(now.strftime('%Y-%m-%d %H:%M UTC'))} · no APKs hosted here</p>
+<p class="tagline">Trending open-source Android apps from F-Droid, IzzyOnDroid and Open Shelf TV. One click to the official release.</p>
+<p class="meta">Auto-generated from {store_count} open catalogs + GitHub · updated {esc(now.strftime('%Y-%m-%d %H:%M UTC'))} · no APKs hosted here</p>
 </header>
 <div class="stats">
 <div class="stat"><b>{len(apps)}</b><span>ranked apps</span></div>
 <div class="stat"><b>{esc(f"{sum(a['stars'] for a in apps):,}")}</b><span>combined stars</span></div>
 <div class="stat"><b>{sum(1 for c in CATEGORY_ORDER if counts[c])}</b><span>categories</span></div>
+<div class="stat"><b>{store_count}</b><span>app catalogs</span></div>
 </div>
 <div class="tools"><input id="q" placeholder="Search apps, authors or categories..."></div>
+<div class="label">FILTER BY CATALOG</div>
+<div class="tools" id="stores"><button class="chip active" data-store="All">All catalogs</button>{store_chips}</div>
+<div class="label">FILTER BY CATEGORY</div>
 <div class="tools" id="chips"><button class="chip active" data-cat="All">All <span>{len(apps)}</span></button>{chips}</div>
 <div class="grid" id="grid"></div>
 <footer>Ranked by an activity-weighted pulse score (a momentum proxy, not an exact star delta).
@@ -422,25 +524,28 @@ App names belong to their owners. <a href="https://github.com/Br8ny/droidpulse">
 <script>
 const apps=JSON.parse(document.getElementById('app-data').textContent);
 const grid=document.getElementById('grid'),q=document.getElementById('q');
-let cat='All',term='';
+let cat='All',store='All',term='';
 function render(){{
-  const list=apps.filter(a=>(cat==='All'||a.category===cat)&&
+  const list=apps.filter(a=>(cat==='All'||a.category===cat)&&(store==='All'||a.sources.includes(store))&&
     (a.name+' '+a.summary+' '+a.slug+' '+a.category).toLowerCase().includes(term)).slice(0,120);
   grid.innerHTML=list.map(a=>`<article class="card">
     <h3><a href="${{a.repo_url}}" target="_blank" rel="noopener">${{escapeHtml(a.name)}}</a></h3>
     <p>${{escapeHtml(a.summary)}}</p>
     <div class="badges"><span class="pill">${{escapeHtml(a.category)}}</span>
       <span class="pill">★ ${{a.stars.toLocaleString()}}</span>
-      <span class="pill hot">pulse ${{a.score}}</span></div>
+      <span class="pill hot">pulse ${{a.score}}</span>
+      <span class="pill src">${{a.sources.map(escapeHtml).join(' · ')}}${{a.tv?' · TV':''}}</span></div>
     <a class="release" href="${{a.release_url}}" target="_blank" rel="noopener">Get latest release ↗</a>
   </article>`).join('')||'<p>No apps match that filter.</p>';
 }}
 function escapeHtml(s){{return String(s).replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]))}}
 document.getElementById('chips').addEventListener('click',e=>{{
-  const b=e.target.closest('.chip'); if(!b)return;
-  cat=b.dataset.cat;
-  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('active',c===b));
-  render();
+  const b=e.target.closest('.chip'); if(!b)return; cat=b.dataset.cat;
+  document.querySelectorAll('#chips .chip').forEach(c=>c.classList.toggle('active',c===b)); render();
+}});
+document.getElementById('stores').addEventListener('click',e=>{{
+  const b=e.target.closest('.chip'); if(!b)return; store=b.dataset.store;
+  document.querySelectorAll('#stores .chip').forEach(c=>c.classList.toggle('active',c===b)); render();
 }});
 q.addEventListener('input',()=>{{term=q.value.trim().toLowerCase();render();}});
 render();
@@ -455,13 +560,13 @@ render();
 
 def main() -> None:
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
-    apps, fdroid_count = build_apps(now)
+    apps, counts = build_apps(now)
     if not apps:
         raise RuntimeError("no apps matched — refusing to publish an empty leaderboard")
-    payload = write_dataset(apps, fdroid_count, now)
+    payload = write_dataset(apps, counts, now)
     write_readme(apps, payload, now)
     write_site(apps, payload, now)
-    print(f"Wrote {len(apps)} apps to README.md, data/apps.json and docs/")
+    print(f"Wrote {len(apps)} apps from {len(counts)} catalogs to README.md, data/apps.json and docs/")
 
 
 if __name__ == "__main__":
