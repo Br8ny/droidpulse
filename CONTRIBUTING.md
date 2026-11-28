@@ -2,7 +2,7 @@
 
 ## What this project is
 
-A daily-refreshed leaderboard of open-source Android apps, built from the F-Droid index and GitHub metadata. It hosts no APKs — every entry links to the developer's official release page.
+A daily-refreshed leaderboard of open-source Android apps, built from three catalogs — F-Droid, IzzyOnDroid and Open Shelf TV — plus GitHub metadata. It hosts no APKs — every entry links to the developer's official release page.
 
 ## Setup
 
@@ -20,7 +20,7 @@ GITHUB_TOKEN=<your token> python scripts/generate.py
 python scripts/make_launch_image.py
 ```
 
-`GITHUB_TOKEN` needs no special scopes for public repository search.
+`GITHUB_TOKEN` needs access to public repositories; GraphQL batching is used to fetch stars for every catalog app efficiently.
 
 ## Rules
 

@@ -4,9 +4,9 @@ Ready-to-post drafts. Attach [`docs/launch.png`](docs/launch.png) to each post. 
 
 ## X / Twitter
 
-> Built droidpulse — a daily leaderboard of trending open-source Android apps, ranked by momentum and grouped by category.
+> Built droidpulse — a daily leaderboard of trending open-source Android apps from F-Droid, IzzyOnDroid and Open Shelf TV, ranked by momentum.
 >
-> 450 apps. Zero APKs hosted. One click takes you to the developer's official release page.
+> 5,000+ apps. Zero APKs hosted. One click to the official release.
 >
 > Live site: https://br8ny.github.io/droidpulse/
 > Source: https://github.com/Br8ny/droidpulse
@@ -21,8 +21,8 @@ Ready-to-post drafts. Attach [`docs/launch.png`](docs/launch.png) to each post. 
 
 > I wanted an easy way to see what open-source Android apps are actually gaining traction right now, so I made droidpulse.
 >
-> - Pulls metadata from the F-Droid index and star counts from GitHub
-> - Ranks 450 apps with an activity-weighted pulse score and groups them by category
+> - Merges three catalogs — F-Droid, IzzyOnDroid and Open Shelf TV — with GitHub stars
+> - Ranks 5,000+ apps with an activity-weighted pulse score and groups them by category
 > - Refreshes daily with GitHub Actions
 > - **Hosts no APKs** — every entry links straight to the developer's latest release page
 >
@@ -38,7 +38,7 @@ Ready-to-post drafts. Attach [`docs/launch.png`](docs/launch.png) to each post. 
 
 > droidpulse is a daily-generated leaderboard of open-source Android apps.
 >
-> It joins F-Droid's public index (categories, versions, source URLs) with GitHub star counts, scores apps with an activity-weighted momentum formula, and publishes both a browsable site and a markdown leaderboard.
+> It merges three public catalogs — F-Droid, IzzyOnDroid and Open Shelf TV — with GitHub stars, scores apps with an activity-weighted momentum formula, and publishes both a browsable site and a markdown leaderboard.
 >
 > No APKs are redistributed — each app links to its official GitHub release page.
 >
