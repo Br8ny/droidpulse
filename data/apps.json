@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T14:42:57Z",
+  "generated_at": "2026-11-28T14:51:59Z",
   "methodology": "Pulse score = 10*log2(stars+1) + GitHub push recency bonus + catalog update recency bonus. It is an activity-weighted popularity proxy, not an exact star-delta count.",
   "sources": [
     {
       "name": "F-Droid",
       "url": "https://f-droid.org/",
-      "apps": 3134
+      "apps": 3135
     },
     {
       "name": "IzzyOnDroid",
@@ -34,7 +34,7 @@
       "slug": "rustdesk/rustdesk",
       "repo_url": "https://github.com/rustdesk/rustdesk",
       "release_url": "https://github.com/rustdesk/rustdesk/releases/latest",
-      "stars": 131911,
+      "stars": 131910,
       "pushed_at": "2026-11-28T13:29:56Z",
       "last_updated": "2026-11-13",
       "license": "GPL-3.0-only",
@@ -55,7 +55,7 @@
       "slug": "immich-app/immich",
       "repo_url": "https://github.com/immich-app/immich",
       "release_url": "https://github.com/immich-app/immich/releases/latest",
-      "stars": 120323,
+      "stars": 120322,
       "pushed_at": "2026-11-28T12:33:10Z",
       "last_updated": "2026-11-23",
       "license": "AGPL-3.0-only",
@@ -97,7 +97,7 @@
       "slug": "2dust/v2rayng",
       "repo_url": "https://github.com/2dust/v2rayNG",
       "release_url": "https://github.com/2dust/v2rayng/releases/latest",
-      "stars": 66714,
+      "stars": 66715,
       "pushed_at": "2026-11-28T06:29:20Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -118,7 +118,7 @@
       "slug": "chen08209/flclash",
       "repo_url": "https://github.com/Vialibrex/FlClash",
       "release_url": "https://github.com/chen08209/flclash/releases/latest",
-      "stars": 66049,
+      "stars": 66051,
       "pushed_at": "2026-11-26T07:58:26Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -160,7 +160,7 @@
       "slug": "topjohnwu/magisk",
       "repo_url": "https://github.com/topjohnwu/Magisk",
       "release_url": "https://github.com/topjohnwu/magisk/releases/latest",
-      "stars": 64374,
+      "stars": 64375,
       "pushed_at": "2026-11-24T06:21:30Z",
       "last_updated": "2026-11-13",
       "license": "GPL-3.0-or-later",
@@ -204,7 +204,7 @@
       "slug": "metacubex/clashmetaforandroid",
       "repo_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "release_url": "https://github.com/metacubex/clashmetaforandroid/releases/latest",
-      "stars": 50410,
+      "stars": 50411,
       "pushed_at": "2026-11-27T15:22:53Z",
       "last_updated": "2026-11-17",
       "license": "GPL-3.0-only",
@@ -225,7 +225,7 @@
       "slug": "teamnewpipe/newpipe",
       "repo_url": "https://github.com/TeamNewPipe/NewPipe",
       "release_url": "https://github.com/teamnewpipe/newpipe/releases/latest",
-      "stars": 40999,
+      "stars": 41000,
       "pushed_at": "2026-11-27T19:37:11Z",
       "last_updated": "2026-11-13",
       "license": "GPL-3.0-or-later",
@@ -312,7 +312,7 @@
       "slug": "readest/readest",
       "repo_url": "https://github.com/readest/readest",
       "release_url": "https://github.com/readest/readest/releases/latest",
-      "stars": 26755,
+      "stars": 26756,
       "pushed_at": "2026-11-28T14:30:15Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -354,7 +354,7 @@
       "slug": "ente-io/ente",
       "repo_url": "https://github.com/ente/ente",
       "release_url": "https://github.com/ente-io/ente/releases/latest",
-      "stars": 30594,
+      "stars": 30595,
       "pushed_at": "2026-11-28T14:26:53Z",
       "last_updated": "2026-10-25",
       "license": "AGPL-3.0-only",
@@ -417,7 +417,7 @@
       "slug": "slint-ui/slint",
       "repo_url": "https://github.com/slint-ui/slint",
       "release_url": "https://github.com/slint-ui/slint/releases/latest",
-      "stars": 24757,
+      "stars": 24758,
       "pushed_at": "2026-11-27T21:41:56Z",
       "last_updated": "2026-11-20",
       "license": "GPL-3.0-only",
@@ -459,7 +459,7 @@
       "slug": "predidit/kazumi",
       "repo_url": "https://github.com/Predidit/Kazumi",
       "release_url": "https://github.com/predidit/kazumi/releases/latest",
-      "stars": 44427,
+      "stars": 44428,
       "pushed_at": "2026-11-26T04:38:30Z",
       "last_updated": "2026-05-11",
       "license": "GPL-3.0-only",
@@ -501,7 +501,7 @@
       "slug": "termux/termux-app",
       "repo_url": "https://github.com/termux/termux-app",
       "release_url": "https://github.com/termux/termux-app/releases/latest",
-      "stars": 65909,
+      "stars": 65910,
       "pushed_at": "2026-11-05T09:38:22Z",
       "last_updated": "2025-05-29",
       "license": "GPL-3.0-only",
@@ -543,7 +543,7 @@
       "slug": "imranr98/obtainium",
       "repo_url": "https://github.com/ImranR98/Obtainium",
       "release_url": "https://github.com/imranr98/obtainium/releases/latest",
-      "stars": 22007,
+      "stars": 22008,
       "pushed_at": "2026-11-23T20:00:26Z",
       "last_updated": "2026-11-04",
       "license": "GPL-3.0-only",
@@ -608,7 +608,7 @@
       "slug": "koreader/koreader",
       "repo_url": "https://github.com/koreader/koreader",
       "release_url": "https://github.com/koreader/koreader/releases/latest",
-      "stars": 31391,
+      "stars": 31390,
       "pushed_at": "2026-11-28T10:18:43Z",
       "last_updated": "2026-08-03",
       "license": "AGPL-3.0-only",
@@ -756,7 +756,7 @@
       "slug": "pengchujin/aerial-tv",
       "repo_url": "https://github.com/pengchujin/aerial-tv",
       "release_url": "https://github.com/pengchujin/aerial-tv/releases/latest",
-      "stars": 13514,
+      "stars": 13516,
       "pushed_at": "2026-11-27T02:09:28Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -926,7 +926,7 @@
       "slug": "komi-store/komi-store",
       "repo_url": "https://github.com/komi-store/komi-store",
       "release_url": "https://github.com/komi-store/komi-store/releases/latest",
-      "stars": 22675,
+      "stars": 22676,
       "pushed_at": "2026-11-25T20:42:46Z",
       "last_updated": "2026-06-27",
       "license": "Apache-2.0",
@@ -989,7 +989,7 @@
       "slug": "karingx/clashmi",
       "repo_url": "https://github.com/KaringX/clashmi",
       "release_url": "https://github.com/karingx/clashmi/releases/latest",
-      "stars": 10819,
+      "stars": 10820,
       "pushed_at": "2026-11-27T05:16:35Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -1582,7 +1582,7 @@
       "slug": "romanvht/byebyedpi",
       "repo_url": "https://github.com/romanvht/ByeByeDPI",
       "release_url": "https://github.com/romanvht/byebyedpi/releases/latest",
-      "stars": 7385,
+      "stars": 7386,
       "pushed_at": "2026-11-26T13:46:22Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -1929,7 +1929,7 @@
       "repo_url": "https://github.com/TNTcraftHIM/Piik",
       "release_url": "https://github.com/tntcrafthim/piik/releases/latest",
       "stars": 4946,
-      "pushed_at": "2026-11-28T14:44:42Z",
+      "pushed_at": "2026-11-28T14:49:11Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -2102,7 +2102,7 @@
       "repo_url": "https://github.com/anilbeesetti/nextplayer",
       "release_url": "https://github.com/anilbeesetti/nextplayer/releases/latest",
       "stars": 4819,
-      "pushed_at": "2026-11-28T14:37:13Z",
+      "pushed_at": "2026-11-28T14:48:48Z",
       "last_updated": "2026-11-20",
       "license": "GPL-3.0-only",
       "website": "",
@@ -2425,7 +2425,7 @@
       "slug": "osfans/trime",
       "repo_url": "https://github.com/osfans/trime",
       "release_url": "https://github.com/osfans/trime/releases/latest",
-      "stars": 4844,
+      "stars": 4843,
       "pushed_at": "2026-11-27T16:24:45Z",
       "last_updated": "2026-11-04",
       "license": "GPL-3.0-or-later",
@@ -2522,27 +2522,6 @@
       "score": 149.4
     },
     {
-      "name": "Snapcast - multi-room audio in perfect sync",
-      "summary": "Snapcast client for Android",
-      "category": "Internet & Network",
-      "raw_category": "Internet",
-      "owner": "badaix",
-      "repo": "snapcast",
-      "slug": "badaix/snapcast",
-      "repo_url": "https://github.com/snapcast/snapcast",
-      "release_url": "https://github.com/badaix/snapcast/releases/latest",
-      "stars": 8117,
-      "pushed_at": "2026-11-25T14:44:27Z",
-      "last_updated": "2025-04-09",
-      "license": "GPL-3.0-or-later",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 149.2
-    },
-    {
       "name": "Hail",
       "summary": "Freeze Android apps",
       "category": "Tools & System",
@@ -2552,7 +2531,7 @@
       "slug": "aistra0528/hail",
       "repo_url": "https://github.com/aistra0528/Hail",
       "release_url": "https://github.com/aistra0528/hail/releases/latest",
-      "stars": 7521,
+      "stars": 7522,
       "pushed_at": "2026-11-26T23:51:28Z",
       "last_updated": "2026-08-27",
       "license": "GPL-3.0-or-later",
@@ -2585,6 +2564,27 @@
       "score": 149.1
     },
     {
+      "name": "Snapcast - multi-room audio in perfect sync",
+      "summary": "Snapcast client for Android",
+      "category": "Internet & Network",
+      "raw_category": "Internet",
+      "owner": "badaix",
+      "repo": "snapcast",
+      "slug": "badaix/snapcast",
+      "repo_url": "https://github.com/snapcast/snapcast",
+      "release_url": "https://github.com/badaix/snapcast/releases/latest",
+      "stars": 8117,
+      "pushed_at": "2026-11-25T14:44:27Z",
+      "last_updated": "2025-04-09",
+      "license": "GPL-3.0-or-later",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 148.9
+    },
+    {
       "name": "Canta",
       "summary": "Canta Debloater lets you uninstall any(*) app without root (updated version).",
       "category": "Tools & System",
@@ -2594,7 +2594,7 @@
       "slug": "samolego/canta",
       "repo_url": "https://github.com/samolego/Canta",
       "release_url": "https://github.com/samolego/canta/releases/latest",
-      "stars": 7887,
+      "stars": 7888,
       "pushed_at": "2026-11-26T12:10:56Z",
       "last_updated": "2026-03-02",
       "license": "LGPL-3.0-or-later",
@@ -2638,7 +2638,7 @@
       "slug": "nuviomedia/nuviotv",
       "repo_url": "https://github.com/NuvioMedia/NuvioTV",
       "release_url": "https://github.com/nuviomedia/nuviotv/releases/latest",
-      "stars": 3720,
+      "stars": 3721,
       "pushed_at": "2026-11-27T23:41:09Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -3219,7 +3219,7 @@
       "slug": "jxlarrea/kiosk-satellite",
       "repo_url": "https://github.com/jxlarrea/kiosk-satellite",
       "release_url": "https://github.com/jxlarrea/kiosk-satellite/releases/latest",
-      "stars": 3077,
+      "stars": 3078,
       "pushed_at": "2026-11-28T09:41:55Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -3263,7 +3263,7 @@
       "repo_url": "https://github.com/fcitx5-android/fcitx5-android",
       "release_url": "https://github.com/fcitx5-android/fcitx5-android/releases/latest",
       "stars": 5959,
-      "pushed_at": "2026-11-28T11:36:46Z",
+      "pushed_at": "2026-11-28T14:46:53Z",
       "last_updated": "2026-07-29",
       "license": "LGPL-2.1-only",
       "website": "https://fcitx5-android.github.io",
@@ -3326,7 +3326,7 @@
       "slug": "poco-ai/agentero",
       "repo_url": "https://github.com/poco-ai/Agentero",
       "release_url": "https://github.com/poco-ai/agentero/releases/latest",
-      "stars": 2958,
+      "stars": 2959,
       "pushed_at": "2026-11-27T18:11:35Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -3562,7 +3562,7 @@
       "slug": "realidkroo/mochy-music",
       "repo_url": "https://github.com/realidkroo/Mochy-Music",
       "release_url": "https://github.com/realidkroo/mochy-music/releases/latest",
-      "stars": 2792,
+      "stars": 2797,
       "pushed_at": "2026-11-27T07:40:58Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -3571,7 +3571,7 @@
         "OpenShelf TV"
       ],
       "tv": true,
-      "score": 143.9
+      "score": 144.0
     },
     {
       "name": "OpenVPN for Android",
@@ -3818,7 +3818,7 @@
       "repo_url": "https://github.com/dkrivoruchko/ScreenStream",
       "release_url": "https://github.com/dkrivoruchko/screenstream/releases/latest",
       "stars": 2597,
-      "pushed_at": "2026-11-28T12:43:27Z",
+      "pushed_at": "2026-11-28T14:51:03Z",
       "last_updated": "2026-11-25",
       "license": "MIT",
       "website": "",
@@ -4222,7 +4222,7 @@
       "slug": "xanerix/guoapp",
       "repo_url": "https://github.com/Xanerix/guoapp",
       "release_url": "https://github.com/xanerix/guoapp/releases/latest",
-      "stars": 2389,
+      "stars": 2390,
       "pushed_at": "2026-11-27T16:40:14Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -4608,7 +4608,7 @@
       "repo_url": "https://github.com/LinwoodDev/Butterfly",
       "release_url": "https://github.com/linwooddev/butterfly/releases/latest",
       "stars": 2126,
-      "pushed_at": "2026-11-28T14:35:21Z",
+      "pushed_at": "2026-11-28T14:47:26Z",
       "last_updated": "2026-11-23",
       "license": "AGPL-3.0-only",
       "website": "",
@@ -4992,7 +4992,7 @@
       "slug": "n3urda/hongguotv",
       "repo_url": "https://github.com/N3urda/hongguoTV",
       "release_url": "https://github.com/n3urda/hongguotv/releases/latest",
-      "stars": 1914,
+      "stars": 1915,
       "pushed_at": "2026-11-28T13:28:27Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -5036,7 +5036,7 @@
       "repo_url": "https://github.com/chadyi/StudyOnTV",
       "release_url": "https://github.com/chadyi/studyontv/releases/latest",
       "stars": 1869,
-      "pushed_at": "2026-11-28T12:56:04Z",
+      "pushed_at": "2026-11-28T14:51:27Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -5377,7 +5377,7 @@
       "repo_url": "https://github.com/zhitongblog/solomd",
       "release_url": "https://github.com/zhitongblog/solomd/releases/latest",
       "stars": 1768,
-      "pushed_at": "2026-11-28T14:34:11Z",
+      "pushed_at": "2026-11-28T14:52:56Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -5801,7 +5801,7 @@
       "slug": "aj3423/spamblocker",
       "repo_url": "https://github.com/aj3423/SpamBlocker",
       "release_url": "https://github.com/aj3423/spamblocker/releases/latest",
-      "stars": 2022,
+      "stars": 2023,
       "pushed_at": "2026-11-18T17:01:20Z",
       "last_updated": "2026-11-23",
       "license": "MIT",
@@ -6377,7 +6377,7 @@
       "repo_url": "https://github.com/Pilipala9919/MarcoMovie",
       "release_url": "https://github.com/pilipala9919/marcomovie/releases/latest",
       "stars": 1421,
-      "pushed_at": "2026-11-28T14:42:37Z",
+      "pushed_at": "2026-11-28T14:47:18Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -7187,7 +7187,7 @@
       "repo_url": "https://github.com/LeanBitLab/LeanType",
       "release_url": "https://github.com/leanbitlab/leantype/releases/latest",
       "stars": 1240,
-      "pushed_at": "2026-11-28T14:32:18Z",
+      "pushed_at": "2026-11-28T14:51:14Z",
       "last_updated": "2026-11-23",
       "license": "GPL-3.0-only",
       "website": "",
@@ -7382,7 +7382,7 @@
       "repo_url": "https://github.com/Moonfin-Client/Moonfin-Core",
       "release_url": "https://github.com/moonfin-client/moonfin-core/releases/latest",
       "stars": 1195,
-      "pushed_at": "2026-11-28T14:02:24Z",
+      "pushed_at": "2026-11-28T14:48:09Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -7977,7 +7977,7 @@
       "repo_url": "https://github.com/commons-app/apps-android-commons",
       "release_url": "https://github.com/commons-app/apps-android-commons/releases/latest",
       "stars": 1218,
-      "pushed_at": "2026-11-28T14:29:00Z",
+      "pushed_at": "2026-11-28T14:51:34Z",
       "last_updated": "2026-11-04",
       "license": "Apache-2.0",
       "website": "https://commons-app.github.io/",
@@ -7997,7 +7997,7 @@
       "slug": "fafre/weblibre",
       "repo_url": "https://github.com/FaFre/WebLibre",
       "release_url": "https://github.com/fafre/weblibre/releases/latest",
-      "stars": 1138,
+      "stars": 1139,
       "pushed_at": "2026-11-26T21:47:02Z",
       "last_updated": "2026-11-17",
       "license": "AGPL-3.0-or-later",
@@ -9113,27 +9113,6 @@
       "score": 127.0
     },
     {
-      "name": "Habo",
-      "summary": "Habo is a simple, open-source habit tracker for everyone.",
-      "category": "Health & Fitness",
-      "raw_category": "Sports & Health",
-      "owner": "xpavle00",
-      "repo": "habo",
-      "slug": "xpavle00/habo",
-      "repo_url": "https://github.com/xpavle00/Habo",
-      "release_url": "https://github.com/xpavle00/habo/releases/latest",
-      "stars": 1580,
-      "pushed_at": "2026-11-16T14:50:46Z",
-      "last_updated": "2026-10-02",
-      "license": "GPL-3.0-only",
-      "website": "",
-      "sources": [
-        "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 126.9
-    },
-    {
       "name": "HTV",
       "summary": "📺 免费无广告的电视直播 App｜央视/卫视/地方台｜手机与电视盒子通用｜Free IPTV live TV player for Android & Android TV",
       "category": "Media & Music",
@@ -9168,6 +9147,27 @@
       "pushed_at": "2026-10-24T14:14:31Z",
       "last_updated": "2026-09-25",
       "license": "Apache-2.0",
+      "website": "",
+      "sources": [
+        "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 126.6
+    },
+    {
+      "name": "Habo",
+      "summary": "Habo is a simple, open-source habit tracker for everyone.",
+      "category": "Health & Fitness",
+      "raw_category": "Sports & Health",
+      "owner": "xpavle00",
+      "repo": "habo",
+      "slug": "xpavle00/habo",
+      "repo_url": "https://github.com/xpavle00/Habo",
+      "release_url": "https://github.com/xpavle00/habo/releases/latest",
+      "stars": 1580,
+      "pushed_at": "2026-11-16T14:50:46Z",
+      "last_updated": "2026-10-02",
+      "license": "GPL-3.0-only",
       "website": "",
       "sources": [
         "IzzyOnDroid"
@@ -9672,7 +9672,7 @@
       "slug": "mbm110/msn-guard",
       "repo_url": "https://github.com/mbm110/MSN-GUARD",
       "release_url": "https://github.com/mbm110/msn-guard/releases/latest",
-      "stars": 764,
+      "stars": 763,
       "pushed_at": "2026-11-27T23:53:25Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -9904,7 +9904,7 @@
       "slug": "satdump/satdump",
       "repo_url": "https://github.com/SatDump/SatDump",
       "release_url": "https://github.com/satdump/satdump/releases/latest",
-      "stars": 2601,
+      "stars": 2602,
       "pushed_at": "2026-11-03T10:18:41Z",
       "last_updated": "2024-12-04",
       "license": "GPL-3.0-or-later",
@@ -10000,6 +10000,27 @@
       "score": 125.0
     },
     {
+      "name": "PrivacyNotes.",
+      "summary": "End-to-end encrypted notes, tasks, files, passwords, journal and bookmarks. Keyed by a 12-word BIP-39 phrase: no email, no password, no account to leak. The full client source for web, desktop and mobile is published, along with the encryption (XChaCha20-Poly1305, HKDF-SHA256, Ed25519) and the threat model, so the privacy claims are falsifiable.",
+      "category": "Internet & Network",
+      "raw_category": "Browsers",
+      "owner": "lifetimelabshq",
+      "repo": "privacynotes.app",
+      "slug": "lifetimelabshq/privacynotes.app",
+      "repo_url": "https://github.com/LifetimeLabsHQ/PrivacyNotes.app",
+      "release_url": "https://github.com/lifetimelabshq/privacynotes.app/releases/latest",
+      "stars": 731,
+      "pushed_at": "2026-11-28T14:12:36Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 125.0
+    },
+    {
       "name": "Bilibilitv1.6.6 repair",
       "summary": "尝试修复经典的 bilibili tv 1.6.6 版本",
       "category": "Media & Music",
@@ -10011,27 +10032,6 @@
       "release_url": "https://github.com/qidian55/bilibilitv1.6.6-repair/releases/latest",
       "stars": 2649,
       "pushed_at": "2026-10-03T11:33:33Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 124.9
-    },
-    {
-      "name": "PrivacyNotes.",
-      "summary": "End-to-end encrypted notes, tasks, files, passwords, journal and bookmarks. Keyed by a 12-word BIP-39 phrase: no email, no password, no account to leak. The full client source for web, desktop and mobile is published, along with the encryption (XChaCha20-Poly1305, HKDF-SHA256, Ed25519) and the threat model, so the privacy claims are falsifiable.",
-      "category": "Internet & Network",
-      "raw_category": "Browsers",
-      "owner": "lifetimelabshq",
-      "repo": "privacynotes.app",
-      "slug": "lifetimelabshq/privacynotes.app",
-      "repo_url": "https://github.com/LifetimeLabsHQ/PrivacyNotes.app",
-      "release_url": "https://github.com/lifetimelabshq/privacynotes.app/releases/latest",
-      "stars": 730,
-      "pushed_at": "2026-11-28T14:12:36Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -10776,7 +10776,7 @@
       "repo_url": "https://github.com/meddouribadis/arclauncher",
       "release_url": "https://github.com/meddouribadis/arclauncher/releases/latest",
       "stars": 641,
-      "pushed_at": "2026-11-28T14:38:55Z",
+      "pushed_at": "2026-11-28T14:48:01Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -11324,7 +11324,7 @@
       "repo_url": "https://github.com/martinkoutecky/tine",
       "release_url": "https://github.com/martinkoutecky/tine/releases/latest",
       "stars": 605,
-      "pushed_at": "2026-11-28T13:44:09Z",
+      "pushed_at": "2026-11-28T14:45:47Z",
       "last_updated": "2026-11-25",
       "license": "AGPL-3.0-only",
       "website": "https://tine.page",
@@ -11863,27 +11863,6 @@
       "score": 121.2
     },
     {
-      "name": "FreeTube Android",
-      "summary": "An open source YouTube player built with privacy in mind",
-      "category": "Media & Music",
-      "raw_category": "Multimedia",
-      "owner": "marmadilemanteater",
-      "repo": "freetubeandroid",
-      "slug": "marmadilemanteater/freetubeandroid",
-      "repo_url": "https://github.com/MarmadileManteater/FreeTubeAndroid",
-      "release_url": "https://github.com/marmadilemanteater/freetubeandroid/releases/latest",
-      "stars": 798,
-      "pushed_at": "2026-11-15T14:50:27Z",
-      "last_updated": "2026-11-15",
-      "license": "AGPL-3.0-or-later",
-      "website": "https://freetubeapp.io/",
-      "sources": [
-        "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 121.1
-    },
-    {
       "name": "Ares - formerly Hermes Android",
       "summary": "Chat with your Hermes AI agent from your phone",
       "category": "Other",
@@ -11919,27 +11898,6 @@
       "last_updated": "2021-04-23",
       "license": "GPL-3.0-only",
       "website": "https://thirtydegreesray.github.io/OpenHub/",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 121.0
-    },
-    {
-      "name": "Mercurygram",
-      "summary": "Telegram is a messaging app with a focus on speed and security.",
-      "category": "Internet & Network",
-      "raw_category": "Internet",
-      "owner": "mercurygram",
-      "repo": "mercurygram",
-      "slug": "mercurygram/mercurygram",
-      "repo_url": "https://github.com/Mercurygram/Mercurygram",
-      "release_url": "https://github.com/mercurygram/mercurygram/releases/latest",
-      "stars": 666,
-      "pushed_at": "2026-11-20T14:49:54Z",
-      "last_updated": "2026-11-23",
-      "license": "GPL-2.0-or-later",
-      "website": "",
       "sources": [
         "F-Droid"
       ],
@@ -12005,6 +11963,27 @@
       "website": "",
       "sources": [
         "F-Droid"
+      ],
+      "tv": false,
+      "score": 120.8
+    },
+    {
+      "name": "FreeTube Android",
+      "summary": "An open source YouTube player built with privacy in mind",
+      "category": "Media & Music",
+      "raw_category": "Multimedia",
+      "owner": "marmadilemanteater",
+      "repo": "freetubeandroid",
+      "slug": "marmadilemanteater/freetubeandroid",
+      "repo_url": "https://github.com/MarmadileManteater/FreeTubeAndroid",
+      "release_url": "https://github.com/marmadilemanteater/freetubeandroid/releases/latest",
+      "stars": 798,
+      "pushed_at": "2026-11-15T14:50:27Z",
+      "last_updated": "2026-11-15",
+      "license": "AGPL-3.0-or-later",
+      "website": "https://freetubeapp.io/",
+      "sources": [
+        "IzzyOnDroid"
       ],
       "tv": false,
       "score": 120.8
@@ -12128,6 +12107,27 @@
       "pushed_at": "2026-11-12T12:21:20Z",
       "last_updated": "2026-11-17",
       "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 120.6
+    },
+    {
+      "name": "Mercurygram",
+      "summary": "Telegram is a messaging app with a focus on speed and security.",
+      "category": "Internet & Network",
+      "raw_category": "Internet",
+      "owner": "mercurygram",
+      "repo": "mercurygram",
+      "slug": "mercurygram/mercurygram",
+      "repo_url": "https://github.com/Mercurygram/Mercurygram",
+      "release_url": "https://github.com/mercurygram/mercurygram/releases/latest",
+      "stars": 666,
+      "pushed_at": "2026-11-20T14:49:54Z",
+      "last_updated": "2026-11-23",
+      "license": "GPL-2.0-or-later",
       "website": "",
       "sources": [
         "F-Droid"
@@ -13833,27 +13833,6 @@
       "score": 117.7
     },
     {
-      "name": "Prune debloater",
-      "summary": "An opensource tool for Android devices to debloat and optimize them. Enhancing speed and privacy.",
-      "category": "Tools & System",
-      "raw_category": "Tools",
-      "owner": "cyb3rl00m",
-      "repo": "prune-debloater",
-      "slug": "cyb3rl00m/prune-debloater",
-      "repo_url": "https://github.com/cyb3rl00m/prune-debloater",
-      "release_url": "https://github.com/cyb3rl00m/prune-debloater/releases/latest",
-      "stars": 438,
-      "pushed_at": "2026-11-27T17:57:30Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 117.6
-    },
-    {
       "name": "Book's Story",
       "summary": "Dive into the world of adventure as you discover your favorite book's story!",
       "category": "Reading & Writing",
@@ -13915,6 +13894,27 @@
         "F-Droid"
       ],
       "tv": false,
+      "score": 117.5
+    },
+    {
+      "name": "Prune debloater",
+      "summary": "An opensource tool for Android devices to debloat and optimize them. Enhancing speed and privacy.",
+      "category": "Tools & System",
+      "raw_category": "Tools",
+      "owner": "cyb3rl00m",
+      "repo": "prune-debloater",
+      "slug": "cyb3rl00m/prune-debloater",
+      "repo_url": "https://github.com/cyb3rl00m/prune-debloater",
+      "release_url": "https://github.com/cyb3rl00m/prune-debloater/releases/latest",
+      "stars": 437,
+      "pushed_at": "2026-11-27T17:57:30Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
       "score": 117.5
     },
     {
@@ -14324,27 +14324,6 @@
       "score": 116.8
     },
     {
-      "name": "Switch Frame Tap",
-      "summary": "Play your Nintendo Switch or Switch Lite on your PC: stream games at up to 1080p60 with sound over USB-C or the network, no dock or capture card. Record MP4, take native-resolution screenshots, or use it as a webcam. Atmosphère sysmodule + viewers for Windows, Linux, macOS and Android/Android Tv",
-      "category": "Media & Music",
-      "raw_category": "Streaming",
-      "owner": "tomasuribe",
-      "repo": "switch-frame-tap",
-      "slug": "tomasuribe/switch-frame-tap",
-      "repo_url": "https://github.com/TomasUribe/switch-frame-tap",
-      "release_url": "https://github.com/tomasuribe/switch-frame-tap/releases/latest",
-      "stars": 434,
-      "pushed_at": "2026-11-25T14:43:19Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 116.8
-    },
-    {
       "name": "De1984",
       "summary": "Privacy-focused Firewall and Package Manager for Android devices",
       "category": "Tools & System",
@@ -14408,6 +14387,27 @@
       ],
       "tv": false,
       "score": 116.6
+    },
+    {
+      "name": "Switch Frame Tap",
+      "summary": "Play your Nintendo Switch or Switch Lite on your PC: stream games at up to 1080p60 with sound over USB-C or the network, no dock or capture card. Record MP4, take native-resolution screenshots, or use it as a webcam. Atmosphère sysmodule + viewers for Windows, Linux, macOS and Android/Android Tv",
+      "category": "Media & Music",
+      "raw_category": "Streaming",
+      "owner": "tomasuribe",
+      "repo": "switch-frame-tap",
+      "slug": "tomasuribe/switch-frame-tap",
+      "repo_url": "https://github.com/TomasUribe/switch-frame-tap",
+      "release_url": "https://github.com/tomasuribe/switch-frame-tap/releases/latest",
+      "stars": 434,
+      "pushed_at": "2026-11-25T14:43:19Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 116.4
     },
     {
       "name": "WhiteVPN",
@@ -14885,7 +14885,7 @@
       "slug": "galaxy-rio/gracelauncher",
       "repo_url": "https://github.com/Galaxy-rio/GraceLauncher",
       "release_url": "https://github.com/galaxy-rio/gracelauncher/releases/latest",
-      "stars": 410,
+      "stars": 411,
       "pushed_at": "2026-11-27T06:14:00Z",
       "last_updated": "2026-11-17",
       "license": "GPL-3.0-only",
@@ -15729,7 +15729,7 @@
       "slug": "igawa6/eden-duo",
       "repo_url": "https://github.com/igawa6/eden-duo",
       "release_url": "https://github.com/igawa6/eden-duo/releases/latest",
-      "stars": 343,
+      "stars": 344,
       "pushed_at": "2026-11-27T18:38:42Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -15751,7 +15751,7 @@
       "repo_url": "https://github.com/shreyas-bangera/streamtube",
       "release_url": "https://github.com/shreyas-bangera/smarttube-phone/releases/latest",
       "stars": 343,
-      "pushed_at": "2026-11-28T13:43:59Z",
+      "pushed_at": "2026-11-28T14:52:51Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -16276,7 +16276,7 @@
       "slug": "tanujnotes/supernova",
       "repo_url": "https://github.com/tanujnotes/Supernova",
       "release_url": "https://github.com/tanujnotes/supernova/releases/latest",
-      "stars": 318,
+      "stars": 319,
       "pushed_at": "2026-11-28T12:07:43Z",
       "last_updated": "2026-11-25",
       "license": "AGPL-3.0-or-later",
@@ -17544,6 +17544,27 @@
       "score": 111.5
     },
     {
+      "name": "Mona - HRT journal",
+      "summary": "Your trans health companion",
+      "category": "Health & Fitness",
+      "raw_category": "Sports & Health",
+      "owner": "mona-hrt",
+      "repo": "mona",
+      "slug": "mona-hrt/mona",
+      "repo_url": "https://github.com/mona-hrt/mona",
+      "release_url": "https://github.com/mona-hrt/mona/releases/latest",
+      "stars": 296,
+      "pushed_at": "2026-11-28T14:52:31Z",
+      "last_updated": "2026-11-22",
+      "license": "AGPL-3.0-only",
+      "website": "",
+      "sources": [
+        "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 111.5
+    },
+    {
       "name": "Vault Explorer",
       "summary": "Encrypted container explorer: VeraCrypt, LUKS, BitLocker, Cryptomator, gocryptfs",
       "category": "Privacy & Security",
@@ -17660,7 +17681,7 @@
       "repo_url": "https://github.com/yorulmazsinan/couchsubs",
       "release_url": "https://github.com/yorulmazsinan/couchsubs/releases/latest",
       "stars": 286,
-      "pushed_at": "2026-11-28T12:10:33Z",
+      "pushed_at": "2026-11-28T14:50:16Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -17894,7 +17915,7 @@
       "repo_url": "https://github.com/outlmd/outl",
       "release_url": "https://github.com/outlmd/outl/releases/latest",
       "stars": 280,
-      "pushed_at": "2026-11-28T14:33:26Z",
+      "pushed_at": "2026-11-28T14:54:57Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -18026,27 +18047,6 @@
       "website": "",
       "sources": [
         "F-Droid",
-        "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 110.9
-    },
-    {
-      "name": "Mona - HRT journal",
-      "summary": "Your trans health companion",
-      "category": "Health & Fitness",
-      "raw_category": "Sports & Health",
-      "owner": "mona-hrt",
-      "repo": "mona",
-      "slug": "mona-hrt/mona",
-      "repo_url": "https://github.com/mona-hrt/mona",
-      "release_url": "https://github.com/mona-hrt/mona/releases/latest",
-      "stars": 296,
-      "pushed_at": "2026-11-26T14:12:45Z",
-      "last_updated": "2026-11-22",
-      "license": "AGPL-3.0-only",
-      "website": "",
-      "sources": [
         "IzzyOnDroid"
       ],
       "tv": false,
@@ -18316,7 +18316,7 @@
       "repo_url": "https://github.com/tshi-dev/UrTV",
       "release_url": "https://github.com/tshi-dev/urtv/releases/latest",
       "stars": 266,
-      "pushed_at": "2026-11-28T14:38:02Z",
+      "pushed_at": "2026-11-28T14:52:57Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -18887,7 +18887,7 @@
       "repo_url": "https://github.com/zmz125000/LocalViewer",
       "release_url": "https://github.com/zmz125000/localviewer/releases/latest",
       "stars": 250,
-      "pushed_at": "2026-11-28T14:40:31Z",
+      "pushed_at": "2026-11-28T14:49:09Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -18908,7 +18908,7 @@
       "repo_url": "https://github.com/wobuhui666/TV",
       "release_url": "https://github.com/wobuhui666/tv/releases/latest",
       "stars": 249,
-      "pushed_at": "2026-11-28T14:45:06Z",
+      "pushed_at": "2026-11-28T14:54:47Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -21318,6 +21318,27 @@
       "score": 106.7
     },
     {
+      "name": "keqdroid",
+      "summary": "Cross-platform vpn/proxy client based on flutter, xray and mihomo core",
+      "category": "Internet & Network",
+      "raw_category": "VPN & network",
+      "owner": "lemonochka",
+      "repo": "keqdroid",
+      "slug": "lemonochka/keqdroid",
+      "repo_url": "https://github.com/Lemonochka/keqdroid",
+      "release_url": "https://github.com/lemonochka/keqdroid/releases/latest",
+      "stars": 205,
+      "pushed_at": "2026-11-28T11:44:53Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 106.7
+    },
+    {
       "name": "Metro - A music player for Android",
       "summary": "Best material design music player for Android",
       "category": "Media & Music",
@@ -21455,27 +21476,6 @@
       "release_url": "https://github.com/salmanbappi/anizen/releases/latest",
       "stars": 204,
       "pushed_at": "2026-11-28T14:23:51Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 106.6
-    },
-    {
-      "name": "keqdroid",
-      "summary": "Cross-platform vpn/proxy client based on flutter, xray and mihomo core",
-      "category": "Internet & Network",
-      "raw_category": "VPN & network",
-      "owner": "lemonochka",
-      "repo": "keqdroid",
-      "slug": "lemonochka/keqdroid",
-      "repo_url": "https://github.com/Lemonochka/keqdroid",
-      "release_url": "https://github.com/lemonochka/keqdroid/releases/latest",
-      "stars": 204,
-      "pushed_at": "2026-11-28T11:44:53Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -23786,6 +23786,27 @@
       "score": 103.6
     },
     {
+      "name": "MarcoTV",
+      "summary": "Marco TV · Pilipala 开发的免费开源 Android 电视桌面 | 卡片定制、时钟屏保、系统最近任务、本地备份与诊断",
+      "category": "Tools & System",
+      "raw_category": "Launchers",
+      "owner": "pilipala9919",
+      "repo": "marcotv",
+      "slug": "pilipala9919/marcotv",
+      "repo_url": "https://github.com/Pilipala9919/MarcoTV",
+      "release_url": "https://github.com/pilipala9919/marcotv/releases/latest",
+      "stars": 165,
+      "pushed_at": "2026-11-28T13:19:10Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 103.6
+    },
+    {
       "name": "SongSync",
       "summary": "Android app to download lyrics for songs in your music library.",
       "category": "Media & Music",
@@ -23932,27 +23953,6 @@
         "F-Droid"
       ],
       "tv": false,
-      "score": 103.5
-    },
-    {
-      "name": "MarcoTV",
-      "summary": "Marco TV · Pilipala 开发的免费开源 Android 电视桌面 | 卡片定制、时钟屏保、系统最近任务、本地备份与诊断",
-      "category": "Tools & System",
-      "raw_category": "Launchers",
-      "owner": "pilipala9919",
-      "repo": "marcotv",
-      "slug": "pilipala9919/marcotv",
-      "repo_url": "https://github.com/Pilipala9919/MarcoTV",
-      "release_url": "https://github.com/pilipala9919/marcotv/releases/latest",
-      "stars": 164,
-      "pushed_at": "2026-11-28T13:19:10Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
       "score": 103.5
     },
     {
@@ -24808,7 +24808,7 @@
       "repo_url": "https://github.com/Chiu-xaH/HFUT-Schedule",
       "release_url": "https://github.com/chiu-xah/hfut-schedule/releases/latest",
       "stars": 177,
-      "pushed_at": "2026-11-28T13:21:24Z",
+      "pushed_at": "2026-11-28T14:50:21Z",
       "last_updated": "2026-11-04",
       "license": "Apache-2.0",
       "website": "",
@@ -25881,27 +25881,6 @@
       "score": 101.0
     },
     {
-      "name": "CoinTrend: Private Crypto Tracker",
-      "summary": "Lightweight, fast and private cryptocurrencies monitor",
-      "category": "Other",
-      "raw_category": "Market & Price",
-      "owner": "cointrend",
-      "repo": "cointrend",
-      "slug": "cointrend/cointrend",
-      "repo_url": "https://github.com/CoinTrend/CoinTrend",
-      "release_url": "https://github.com/cointrend/cointrend/releases/latest",
-      "stars": 274,
-      "pushed_at": "2026-11-27T14:43:22Z",
-      "last_updated": "2026-04-27",
-      "license": "GPL-3.0-or-later",
-      "website": "https://cointrend.flycricket.io/",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 101.0
-    },
-    {
       "name": "Phosphor Cam",
       "summary": "Turn your camera and photos into live ASCII art",
       "category": "Media & Music",
@@ -26300,6 +26279,27 @@
       "sources": [
         "F-Droid",
         "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 100.7
+    },
+    {
+      "name": "CoinTrend: Private Crypto Tracker",
+      "summary": "Lightweight, fast and private cryptocurrencies monitor",
+      "category": "Other",
+      "raw_category": "Market & Price",
+      "owner": "cointrend",
+      "repo": "cointrend",
+      "slug": "cointrend/cointrend",
+      "repo_url": "https://github.com/CoinTrend/CoinTrend",
+      "release_url": "https://github.com/cointrend/cointrend/releases/latest",
+      "stars": 274,
+      "pushed_at": "2026-11-27T14:43:22Z",
+      "last_updated": "2026-04-27",
+      "license": "GPL-3.0-or-later",
+      "website": "https://cointrend.flycricket.io/",
+      "sources": [
+        "F-Droid"
       ],
       "tv": false,
       "score": 100.7
@@ -27086,6 +27086,27 @@
       "score": 99.7
     },
     {
+      "name": "PairFree",
+      "summary": "One light app for earbuds of many brands. No account, no internet, no tracking",
+      "category": "Other",
+      "raw_category": "Remote Controller",
+      "owner": "omega-destroyer",
+      "repo": "pairfree",
+      "slug": "omega-destroyer/pairfree",
+      "repo_url": "https://github.com/Omega-Destroyer/PairFree",
+      "release_url": "https://github.com/omega-destroyer/pairfree/releases/latest",
+      "stars": 127,
+      "pushed_at": "2026-11-28T05:05:45Z",
+      "last_updated": "2026-11-25",
+      "license": "GPL-3.0-or-later",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 99.7
+    },
+    {
       "name": "Matinee",
       "summary": "A calm, ad-free home screen for Google TV and Android TV",
       "category": "Tools & System",
@@ -27146,27 +27167,6 @@
         "OpenShelf TV"
       ],
       "tv": true,
-      "score": 99.6
-    },
-    {
-      "name": "PairFree",
-      "summary": "One light app for earbuds of many brands. No account, no internet, no tracking",
-      "category": "Other",
-      "raw_category": "Remote Controller",
-      "owner": "omega-destroyer",
-      "repo": "pairfree",
-      "slug": "omega-destroyer/pairfree",
-      "repo_url": "https://github.com/Omega-Destroyer/PairFree",
-      "release_url": "https://github.com/omega-destroyer/pairfree/releases/latest",
-      "stars": 126,
-      "pushed_at": "2026-11-28T05:05:45Z",
-      "last_updated": "2026-11-25",
-      "license": "GPL-3.0-or-later",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
       "score": 99.6
     },
     {
@@ -27383,27 +27383,6 @@
       "score": 99.4
     },
     {
-      "name": "Aura Music",
-      "summary": "YouTube Music client for Android",
-      "category": "Media & Music",
-      "raw_category": "Streaming",
-      "owner": "teamauramusic",
-      "repo": "auramusic",
-      "slug": "teamauramusic/auramusic",
-      "repo_url": "https://github.com/TeamAuraMusic/AuraMusic",
-      "release_url": "https://github.com/teamauramusic/auramusic/releases/latest",
-      "stars": 136,
-      "pushed_at": "2026-11-24T11:58:15Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 99.4
-    },
-    {
       "name": "Meshenger",
       "summary": "Voice- and video phone App for off-the-grid scenarios.",
       "category": "Media & Music",
@@ -27443,6 +27422,27 @@
         "IzzyOnDroid"
       ],
       "tv": false,
+      "score": 99.3
+    },
+    {
+      "name": "Aura Music",
+      "summary": "YouTube Music client for Android",
+      "category": "Media & Music",
+      "raw_category": "Streaming",
+      "owner": "teamauramusic",
+      "repo": "auramusic",
+      "slug": "teamauramusic/auramusic",
+      "repo_url": "https://github.com/TeamAuraMusic/AuraMusic",
+      "release_url": "https://github.com/teamauramusic/auramusic/releases/latest",
+      "stars": 135,
+      "pushed_at": "2026-11-24T11:58:15Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
       "score": 99.3
     },
     {
@@ -28609,6 +28609,27 @@
       "score": 98.1
     },
     {
+      "name": "InstaDownload",
+      "summary": "Download Instagram media to your device",
+      "category": "Internet & Network",
+      "raw_category": "Download",
+      "owner": "orang-studio",
+      "repo": "instadownload",
+      "slug": "orang-studio/instadownload",
+      "repo_url": "https://github.com/Orang-Studio/InstaDownload",
+      "release_url": "https://github.com/orang-studio/instadownload/releases/latest",
+      "stars": 138,
+      "pushed_at": "2026-11-25T20:59:11Z",
+      "last_updated": "2026-11-04",
+      "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 98.1
+    },
+    {
       "name": "Life Dashboard",
       "summary": "Health Connect and screen time to Home Assistant, MQTT or webhooks. No account.",
       "category": "Health & Fitness",
@@ -28665,27 +28686,6 @@
       "last_updated": "2022-11-24",
       "license": "Apache-2.0",
       "website": "https://timecop.app/",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 98.0
-    },
-    {
-      "name": "InstaDownload",
-      "summary": "Download Instagram media to your device",
-      "category": "Internet & Network",
-      "raw_category": "Download",
-      "owner": "orang-studio",
-      "repo": "instadownload",
-      "slug": "orang-studio/instadownload",
-      "repo_url": "https://github.com/Orang-Studio/InstaDownload",
-      "release_url": "https://github.com/orang-studio/instadownload/releases/latest",
-      "stars": 137,
-      "pushed_at": "2026-11-25T20:59:11Z",
-      "last_updated": "2026-11-04",
-      "license": "GPL-3.0-only",
-      "website": "",
       "sources": [
         "F-Droid"
       ],
@@ -29625,27 +29625,6 @@
       "score": 97.1
     },
     {
-      "name": "Bugaoshan",
-      "summary": "A campus assistant app for Sichuan University students",
-      "category": "Education",
-      "raw_category": "Science & Education",
-      "owner": "the-brotherhood-of-scu",
-      "repo": "bugaoshan",
-      "slug": "the-brotherhood-of-scu/bugaoshan",
-      "repo_url": "https://github.com/The-Brotherhood-of-SCU/Bugaoshan",
-      "release_url": "https://github.com/the-brotherhood-of-scu/bugaoshan/releases/latest",
-      "stars": 112,
-      "pushed_at": "2026-11-26T14:50:49Z",
-      "last_updated": "2026-11-20",
-      "license": "AGPL-3.0-only",
-      "website": "https://bugaoshan.scubro.dev/",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 97.1
-    },
-    {
       "name": "魔蚁TV",
       "summary": "moyi / 魔蚁box Flutter app with GitHub Actions build",
       "category": "Other",
@@ -30044,6 +30023,27 @@
         "OpenShelf TV"
       ],
       "tv": true,
+      "score": 96.7
+    },
+    {
+      "name": "Bugaoshan",
+      "summary": "A campus assistant app for Sichuan University students",
+      "category": "Education",
+      "raw_category": "Science & Education",
+      "owner": "the-brotherhood-of-scu",
+      "repo": "bugaoshan",
+      "slug": "the-brotherhood-of-scu/bugaoshan",
+      "repo_url": "https://github.com/The-Brotherhood-of-SCU/Bugaoshan",
+      "release_url": "https://github.com/the-brotherhood-of-scu/bugaoshan/releases/latest",
+      "stars": 112,
+      "pushed_at": "2026-11-26T14:50:49Z",
+      "last_updated": "2026-11-20",
+      "license": "AGPL-3.0-only",
+      "website": "https://bugaoshan.scubro.dev/",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
       "score": 96.7
     },
     {
@@ -31386,7 +31386,7 @@
       "repo_url": "https://github.com/Shahdullah/NomaTune",
       "release_url": "https://github.com/shahdullah/nomatune/releases/latest",
       "stars": 94,
-      "pushed_at": "2026-11-28T14:37:09Z",
+      "pushed_at": "2026-11-28T14:50:14Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -32372,27 +32372,6 @@
       "score": 94.5
     },
     {
-      "name": "Did I Take My Meds?",
-      "summary": "An app to manage and track medication doses",
-      "category": "Tools & System",
-      "raw_category": "Calendar & Agenda",
-      "owner": "corruptedark",
-      "repo": "did-i-take-my-meds",
-      "slug": "corruptedark/did-i-take-my-meds",
-      "repo_url": "https://github.com/CorruptedArk/did-i-take-my-meds",
-      "release_url": "https://github.com/corruptedark/did-i-take-my-meds/releases/latest",
-      "stars": 205,
-      "pushed_at": "2026-11-20T14:51:39Z",
-      "last_updated": "2023-01-10",
-      "license": "GPL-3.0-or-later",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 94.5
-    },
-    {
       "name": "Passy - cross-platform password manager",
       "summary": "Offline password manager with cross-platform synchronization",
       "category": "Internet & Network",
@@ -32520,27 +32499,6 @@
       "score": 94.4
     },
     {
-      "name": "RPClient",
-      "summary": "AI roleplay chat and story writing client",
-      "category": "Other",
-      "raw_category": "AI Chat",
-      "owner": "kafuuneko",
-      "repo": "rpclient",
-      "slug": "kafuuneko/rpclient",
-      "repo_url": "https://github.com/KafuuNeko/RPClient",
-      "release_url": "https://github.com/kafuuneko/rpclient/releases/latest",
-      "stars": 89,
-      "pushed_at": "2026-11-27T14:43:35Z",
-      "last_updated": "2026-11-23",
-      "license": "MIT",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 94.4
-    },
-    {
       "name": "Mauth",
       "summary": "A Beautiful Two-factor Authentication app.",
       "category": "Privacy & Security",
@@ -32605,6 +32563,27 @@
       "score": 94.3
     },
     {
+      "name": "Did I Take My Meds?",
+      "summary": "An app to manage and track medication doses",
+      "category": "Tools & System",
+      "raw_category": "Calendar & Agenda",
+      "owner": "corruptedark",
+      "repo": "did-i-take-my-meds",
+      "slug": "corruptedark/did-i-take-my-meds",
+      "repo_url": "https://github.com/CorruptedArk/did-i-take-my-meds",
+      "release_url": "https://github.com/corruptedark/did-i-take-my-meds/releases/latest",
+      "stars": 205,
+      "pushed_at": "2026-11-20T14:51:39Z",
+      "last_updated": "2023-01-10",
+      "license": "GPL-3.0-or-later",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 94.2
+    },
+    {
       "name": "Root Checker - Modern & Open Source!",
       "summary": "A Modern Open-Source Root Checker App for Android 7+!",
       "category": "Tools & System",
@@ -32636,7 +32615,7 @@
       "repo_url": "https://github.com/wansui976/CoursePilot",
       "release_url": "https://github.com/wansui976/coursepilot/releases/latest",
       "stars": 86,
-      "pushed_at": "2026-11-28T14:39:41Z",
+      "pushed_at": "2026-11-28T14:49:13Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -32875,6 +32854,27 @@
       "website": "",
       "sources": [
         "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 94.1
+    },
+    {
+      "name": "RPClient",
+      "summary": "AI roleplay chat and story writing client",
+      "category": "Other",
+      "raw_category": "AI Chat",
+      "owner": "kafuuneko",
+      "repo": "rpclient",
+      "slug": "kafuuneko/rpclient",
+      "repo_url": "https://github.com/KafuuNeko/RPClient",
+      "release_url": "https://github.com/kafuuneko/rpclient/releases/latest",
+      "stars": 89,
+      "pushed_at": "2026-11-27T14:43:35Z",
+      "last_updated": "2026-11-23",
+      "license": "MIT",
+      "website": "",
+      "sources": [
+        "F-Droid"
       ],
       "tv": false,
       "score": 94.1
@@ -33155,27 +33155,6 @@
       "score": 93.8
     },
     {
-      "name": "Aura tv",
-      "summary": "A fast, glass-clear home screen for Android TV: frosted glass over living photographs, 60 fps on a 1.5 GB TV.",
-      "category": "Tools & System",
-      "raw_category": "Launchers",
-      "owner": "cookedzera",
-      "repo": "aura-tv",
-      "slug": "cookedzera/aura-tv",
-      "repo_url": "https://github.com/cookedzera/aura-tv",
-      "release_url": "https://github.com/cookedzera/aura-tv/releases/latest",
-      "stars": 108,
-      "pushed_at": "2026-11-16T14:43:17Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 93.8
-    },
-    {
       "name": "Linthra: Offline Music Player",
       "summary": "Linthra: Open-source offline music player for local and self-hosted music.",
       "category": "Media & Music",
@@ -33408,28 +33387,6 @@
       "score": 93.6
     },
     {
-      "name": "Frigoligo",
-      "summary": "Your articles with you",
-      "category": "Reading & Writing",
-      "raw_category": "Bookmark",
-      "owner": "casimir",
-      "repo": "frigoligo",
-      "slug": "casimir/frigoligo",
-      "repo_url": "https://github.com/casimir/frigoligo",
-      "release_url": "https://github.com/casimir/frigoligo/releases/latest",
-      "stars": 162,
-      "pushed_at": "2026-11-27T14:48:06Z",
-      "last_updated": "2025-03-20",
-      "license": "MIT",
-      "website": "",
-      "sources": [
-        "F-Droid",
-        "IzzyOnDroid"
-      ],
-      "tv": false,
-      "score": 93.5
-    },
-    {
       "name": "Poet Assistant",
       "summary": "Dictionary and TTS tools for editing poems",
       "category": "Other",
@@ -33448,6 +33405,27 @@
         "F-Droid"
       ],
       "tv": false,
+      "score": 93.5
+    },
+    {
+      "name": "Aura tv",
+      "summary": "A fast, glass-clear home screen for Android TV: frosted glass over living photographs, 60 fps on a 1.5 GB TV.",
+      "category": "Tools & System",
+      "raw_category": "Launchers",
+      "owner": "cookedzera",
+      "repo": "aura-tv",
+      "slug": "cookedzera/aura-tv",
+      "repo_url": "https://github.com/cookedzera/aura-tv",
+      "release_url": "https://github.com/cookedzera/aura-tv/releases/latest",
+      "stars": 108,
+      "pushed_at": "2026-11-16T14:43:17Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
       "score": 93.5
     },
     {
@@ -33548,27 +33526,6 @@
       "pushed_at": "2026-10-13T09:20:45Z",
       "last_updated": "2026-10-15",
       "license": "GPL-3.0-or-later",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 93.4
-    },
-    {
-      "name": "VRChat Android Assistant",
-      "summary": "VRChat Friend Management Application for Android devices.",
-      "category": "Games",
-      "raw_category": "Game Helper",
-      "owner": "nyabsi",
-      "repo": "vrcaa",
-      "slug": "nyabsi/vrcaa",
-      "repo_url": "https://github.com/Nyabsi/VRCAA",
-      "release_url": "https://github.com/nyabsi/vrcaa/releases/latest",
-      "stars": 162,
-      "pushed_at": "2026-11-15T14:45:27Z",
-      "last_updated": "2026-09-28",
-      "license": "Apache-2.0",
       "website": "",
       "sources": [
         "F-Droid"
@@ -33746,6 +33703,28 @@
       "score": 93.2
     },
     {
+      "name": "Frigoligo",
+      "summary": "Your articles with you",
+      "category": "Reading & Writing",
+      "raw_category": "Bookmark",
+      "owner": "casimir",
+      "repo": "frigoligo",
+      "slug": "casimir/frigoligo",
+      "repo_url": "https://github.com/casimir/frigoligo",
+      "release_url": "https://github.com/casimir/frigoligo/releases/latest",
+      "stars": 162,
+      "pushed_at": "2026-11-27T14:48:06Z",
+      "last_updated": "2025-03-20",
+      "license": "MIT",
+      "website": "",
+      "sources": [
+        "F-Droid",
+        "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 93.2
+    },
+    {
       "name": "CClauncher",
       "summary": "Minimal home launcher that hides apps by default to reduce distractions",
       "category": "Tools & System",
@@ -33832,24 +33811,24 @@
       "score": 93.1
     },
     {
-      "name": "Tatap",
-      "summary": "Pemutar & agregator anime mandiri (Web, Windows, Linux, Android). Ringan, tanpa iklan, tanpa akun & subtitle Indonesia.",
-      "category": "Media & Music",
-      "raw_category": "Video players",
-      "owner": "asfaraguest",
-      "repo": "tatap",
-      "slug": "asfaraguest/tatap",
-      "repo_url": "https://github.com/asfaraguest/tatap",
-      "release_url": "https://github.com/asfaraguest/tatap/releases/latest",
-      "stars": 113,
-      "pushed_at": "2026-11-12T14:49:55Z",
-      "last_updated": "2026-11-26",
-      "license": "",
+      "name": "VRChat Android Assistant",
+      "summary": "VRChat Friend Management Application for Android devices.",
+      "category": "Games",
+      "raw_category": "Game Helper",
+      "owner": "nyabsi",
+      "repo": "vrcaa",
+      "slug": "nyabsi/vrcaa",
+      "repo_url": "https://github.com/Nyabsi/VRCAA",
+      "release_url": "https://github.com/nyabsi/vrcaa/releases/latest",
+      "stars": 162,
+      "pushed_at": "2026-11-15T14:45:27Z",
+      "last_updated": "2026-09-28",
+      "license": "Apache-2.0",
       "website": "",
       "sources": [
-        "OpenShelf TV"
+        "F-Droid"
       ],
-      "tv": true,
+      "tv": false,
       "score": 93.1
     },
     {
@@ -34399,6 +34378,27 @@
         "IzzyOnDroid"
       ],
       "tv": false,
+      "score": 92.8
+    },
+    {
+      "name": "Tatap",
+      "summary": "Pemutar & agregator anime mandiri (Web, Windows, Linux, Android). Ringan, tanpa iklan, tanpa akun & subtitle Indonesia.",
+      "category": "Media & Music",
+      "raw_category": "Video players",
+      "owner": "asfaraguest",
+      "repo": "tatap",
+      "slug": "asfaraguest/tatap",
+      "repo_url": "https://github.com/asfaraguest/tatap",
+      "release_url": "https://github.com/asfaraguest/tatap/releases/latest",
+      "stars": 113,
+      "pushed_at": "2026-11-12T14:49:55Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
       "score": 92.8
     },
     {
@@ -35999,7 +35999,7 @@
       "repo_url": "https://github.com/MiguelMedeiros/ghostly",
       "release_url": "https://github.com/miguelmedeiros/ghostly/releases/latest",
       "stars": 70,
-      "pushed_at": "2026-11-28T14:43:41Z",
+      "pushed_at": "2026-11-28T14:52:11Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -36705,27 +36705,6 @@
       "score": 90.6
     },
     {
-      "name": "Alpha GPS",
-      "summary": "Transmit your phone's location to Sony cameras over Bluetooth for geotagging",
-      "category": "Internet & Network",
-      "raw_category": "Connectivity",
-      "owner": "saschl",
-      "repo": "alpha-gps",
-      "slug": "saschl/alpha-gps",
-      "repo_url": "https://github.com/Saschl/alpha-gps",
-      "release_url": "https://github.com/saschl/alpha-gps/releases/latest",
-      "stars": 89,
-      "pushed_at": "2026-11-25T17:00:55Z",
-      "last_updated": "2026-10-22",
-      "license": "GPL-3.0-only",
-      "website": "https://alphagps.app",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 90.6
-    },
-    {
       "name": "evcc - smart charging",
       "summary": "charge your EV when the sun is shining or electricity is cheap and clean",
       "category": "Internet & Network",
@@ -36950,6 +36929,27 @@
       "last_updated": "2026-11-17",
       "license": "MIT",
       "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 90.4
+    },
+    {
+      "name": "Alpha GPS",
+      "summary": "Transmit your phone's location to Sony cameras over Bluetooth for geotagging",
+      "category": "Internet & Network",
+      "raw_category": "Connectivity",
+      "owner": "saschl",
+      "repo": "alpha-gps",
+      "slug": "saschl/alpha-gps",
+      "repo_url": "https://github.com/Saschl/alpha-gps",
+      "release_url": "https://github.com/saschl/alpha-gps/releases/latest",
+      "stars": 88,
+      "pushed_at": "2026-11-25T17:00:55Z",
+      "last_updated": "2026-10-22",
+      "license": "GPL-3.0-only",
+      "website": "https://alphagps.app",
       "sources": [
         "F-Droid"
       ],
@@ -37747,7 +37747,7 @@
       "slug": "hyper-beast/bilitvnative",
       "repo_url": "https://github.com/Hyper-Beast/BiliTVNative",
       "release_url": "https://github.com/hyper-beast/bilitvnative/releases/latest",
-      "stars": 253,
+      "stars": 254,
       "pushed_at": "2026-07-22T02:17:49Z",
       "last_updated": "2026-11-26",
       "license": "",
@@ -38604,27 +38604,6 @@
       "score": 89.0
     },
     {
-      "name": "Easytv",
-      "summary": "Open-source Android TV app.",
-      "category": "Other",
-      "raw_category": "Other",
-      "owner": "hjdhnx",
-      "repo": "easytv",
-      "slug": "hjdhnx/easytv",
-      "repo_url": "https://github.com/hjdhnx/easytv",
-      "release_url": "https://github.com/hjdhnx/easytv/releases/latest",
-      "stars": 61,
-      "pushed_at": "2026-11-26T14:48:33Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 89.0
-    },
-    {
       "name": "Perfice",
       "summary": "Track anything, find the patterns that shape your life",
       "category": "Health & Fitness",
@@ -38784,7 +38763,7 @@
       "repo_url": "https://github.com/xueshi86/RadioDroid",
       "release_url": "https://github.com/xueshi86/radiodroid/releases/latest",
       "stars": 59,
-      "pushed_at": "2026-11-28T14:36:37Z",
+      "pushed_at": "2026-11-28T14:54:42Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -38890,6 +38869,27 @@
       "release_url": "https://github.com/gree1d/reappzuku/releases/latest",
       "stars": 236,
       "pushed_at": "2026-09-20T17:34:06Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 88.7
+    },
+    {
+      "name": "Easytv",
+      "summary": "Open-source Android TV app.",
+      "category": "Other",
+      "raw_category": "Other",
+      "owner": "hjdhnx",
+      "repo": "easytv",
+      "slug": "hjdhnx/easytv",
+      "repo_url": "https://github.com/hjdhnx/easytv",
+      "release_url": "https://github.com/hjdhnx/easytv/releases/latest",
+      "stars": 61,
+      "pushed_at": "2026-11-26T14:48:33Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -39124,7 +39124,7 @@
       "repo_url": "https://github.com/junkerderprovinz/arrowloop",
       "release_url": "https://github.com/junkerderprovinz/arrowloop/releases/latest",
       "stars": 58,
-      "pushed_at": "2026-11-28T04:27:36Z",
+      "pushed_at": "2026-11-28T14:46:00Z",
       "last_updated": "2026-11-25",
       "license": "AGPL-3.0-only",
       "website": "",
@@ -40201,7 +40201,7 @@
       "repo_url": "https://github.com/crspytopgn/opensgolf",
       "release_url": "https://github.com/crspytopgn/opensgolf/releases/latest",
       "stars": 56,
-      "pushed_at": "2026-11-28T14:39:37Z",
+      "pushed_at": "2026-11-28T14:49:29Z",
       "last_updated": "2026-11-23",
       "license": "GPL-2.0-or-later",
       "website": "",
@@ -46167,7 +46167,7 @@
       "repo_url": "https://github.com/q541810/Marcel_ssh",
       "release_url": "https://github.com/q541810/marcel_ssh/releases/latest",
       "stars": 39,
-      "pushed_at": "2026-11-28T08:32:29Z",
+      "pushed_at": "2026-11-28T14:54:27Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -49258,6 +49258,27 @@
       "score": 80.6
     },
     {
+      "name": "Quire",
+      "summary": "Self-hosted EPUB reader for calibre-web. No telemetry, no cloud, your data.",
+      "category": "Reading & Writing",
+      "raw_category": "Ebook Reader",
+      "owner": "vitofico",
+      "repo": "quire",
+      "slug": "vitofico/quire",
+      "repo_url": "https://github.com/vitofico/quire",
+      "release_url": "https://github.com/vitofico/quire/releases/latest",
+      "stars": 33,
+      "pushed_at": "2026-11-27T18:24:25Z",
+      "last_updated": "2026-11-25",
+      "license": "Apache-2.0",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 80.6
+    },
+    {
       "name": "CUPS Printing",
       "summary": "Print directly from your handset",
       "category": "Internet & Network",
@@ -49840,27 +49861,6 @@
       "pushed_at": "2026-11-26T15:39:32Z",
       "last_updated": "2026-11-11",
       "license": "MIT",
-      "website": "",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 80.1
-    },
-    {
-      "name": "Quire",
-      "summary": "Self-hosted EPUB reader for calibre-web. No telemetry, no cloud, your data.",
-      "category": "Reading & Writing",
-      "raw_category": "Ebook Reader",
-      "owner": "vitofico",
-      "repo": "quire",
-      "slug": "vitofico/quire",
-      "repo_url": "https://github.com/vitofico/quire",
-      "release_url": "https://github.com/vitofico/quire/releases/latest",
-      "stars": 32,
-      "pushed_at": "2026-11-27T18:24:25Z",
-      "last_updated": "2026-11-25",
-      "license": "Apache-2.0",
       "website": "",
       "sources": [
         "F-Droid"
@@ -52167,27 +52167,6 @@
       "score": 78.8
     },
     {
-      "name": "Veto",
-      "summary": "Open source, native VirusTotal client. Scan files, links and apps in style.",
-      "category": "Privacy & Security",
-      "raw_category": "Security",
-      "owner": "professorquantumuniverse",
-      "repo": "veto",
-      "slug": "professorquantumuniverse/veto",
-      "repo_url": "https://github.com/ProfessorQuantumUniverse/Veto",
-      "release_url": "https://github.com/professorquantumuniverse/veto/releases/latest",
-      "stars": 32,
-      "pushed_at": "2026-11-23T14:50:53Z",
-      "last_updated": "2026-11-25",
-      "license": "GPL-3.0-only",
-      "website": "https://quantumuniverse.github.io/Veto",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 78.8
-    },
-    {
       "name": "Molla",
       "summary": "Launcher for Remotes and Controllers",
       "category": "Tools & System",
@@ -52563,6 +52542,27 @@
       "website": "",
       "sources": [
         "IzzyOnDroid"
+      ],
+      "tv": false,
+      "score": 78.5
+    },
+    {
+      "name": "Veto",
+      "summary": "Open source, native VirusTotal client. Scan files, links and apps in style.",
+      "category": "Privacy & Security",
+      "raw_category": "Security",
+      "owner": "professorquantumuniverse",
+      "repo": "veto",
+      "slug": "professorquantumuniverse/veto",
+      "repo_url": "https://github.com/ProfessorQuantumUniverse/Veto",
+      "release_url": "https://github.com/professorquantumuniverse/veto/releases/latest",
+      "stars": 32,
+      "pushed_at": "2026-11-23T14:50:53Z",
+      "last_updated": "2026-11-25",
+      "license": "GPL-3.0-only",
+      "website": "https://quantumuniverse.github.io/Veto",
+      "sources": [
+        "F-Droid"
       ],
       "tv": false,
       "score": 78.5
@@ -53210,7 +53210,7 @@
       "repo_url": "https://github.com/tv-viewer-app/tv_viewer",
       "release_url": "https://github.com/tv-viewer-app/tv_viewer/releases/latest",
       "stars": 37,
-      "pushed_at": "2026-11-27T15:52:53Z",
+      "pushed_at": "2026-11-28T14:47:47Z",
       "last_updated": "2026-10-15",
       "license": "MIT",
       "website": "",
@@ -54813,7 +54813,7 @@
       "repo_url": "https://github.com/snooptiger9/bkey-keyboard",
       "release_url": "https://github.com/snooptiger9/bkey-keyboard/releases/latest",
       "stars": 25,
-      "pushed_at": "2026-11-28T13:51:03Z",
+      "pushed_at": "2026-11-28T14:48:17Z",
       "last_updated": "2026-11-27",
       "license": "GPL-3.0-only",
       "website": "",
@@ -55836,27 +55836,6 @@
       "score": 76.1
     },
     {
-      "name": "VertX",
-      "summary": "VertX is a free, open-source Android music player that streams from YouTube Music — reimagined with an iOS-inspired \"Liquid Glass\" interface. Every surface uses real backdrop blur and refraction, paired with bouncy, spring-based animations for a smooth, premium feel.",
-      "category": "Media & Music",
-      "raw_category": "Streaming",
-      "owner": "primearijit",
-      "repo": "vertx",
-      "slug": "primearijit/vertx",
-      "repo_url": "https://github.com/primearijit/VertX",
-      "release_url": "https://github.com/primearijit/vertx/releases/latest",
-      "stars": 25,
-      "pushed_at": "2026-11-25T14:47:34Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 76.1
-    },
-    {
       "name": "Orientation Lock",
       "summary": "lock the screen orientation",
       "category": "Tools & System",
@@ -56065,6 +56044,27 @@
         "F-Droid"
       ],
       "tv": false,
+      "score": 75.8
+    },
+    {
+      "name": "VertX",
+      "summary": "VertX is a free, open-source Android music player that streams from YouTube Music — reimagined with an iOS-inspired \"Liquid Glass\" interface. Every surface uses real backdrop blur and refraction, paired with bouncy, spring-based animations for a smooth, premium feel.",
+      "category": "Media & Music",
+      "raw_category": "Streaming",
+      "owner": "primearijit",
+      "repo": "vertx",
+      "slug": "primearijit/vertx",
+      "repo_url": "https://github.com/primearijit/VertX",
+      "release_url": "https://github.com/primearijit/vertx/releases/latest",
+      "stars": 25,
+      "pushed_at": "2026-11-25T14:47:34Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
       "score": 75.8
     },
     {
@@ -56310,7 +56310,7 @@
       "repo_url": "https://github.com/OpenH1/goath1",
       "release_url": "https://github.com/openh1/goath1/releases/latest",
       "stars": 23,
-      "pushed_at": "2026-11-28T14:39:33Z",
+      "pushed_at": "2026-11-28T14:53:18Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -56352,7 +56352,7 @@
       "repo_url": "https://github.com/n2ray/xdesk",
       "release_url": "https://github.com/n2ray/xdesk/releases/latest",
       "stars": 23,
-      "pushed_at": "2026-11-28T14:23:36Z",
+      "pushed_at": "2026-11-28T14:50:59Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -56373,7 +56373,7 @@
       "repo_url": "https://github.com/tibor1234567895/Xtra-Kick",
       "release_url": "https://github.com/tibor1234567895/xtra-kick/releases/latest",
       "stars": 23,
-      "pushed_at": "2026-11-28T14:40:26Z",
+      "pushed_at": "2026-11-28T14:52:01Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -58585,7 +58585,7 @@
       "repo_url": "https://github.com/tn3w/Shelf",
       "release_url": "https://github.com/tn3w/shelf/releases/latest",
       "stars": 21,
-      "pushed_at": "2026-11-27T16:15:32Z",
+      "pushed_at": "2026-11-28T14:53:06Z",
       "last_updated": "2026-11-23",
       "license": "MIT",
       "website": "https://shelf.tn3w.dev",
@@ -62570,6 +62570,27 @@
       "score": 71.5
     },
     {
+      "name": "Vela",
+      "summary": "A cinematic, fully skinnable media client for Ether, Jellyfin, Emby and Plex. Plays original MKV/HEVC/4K files in the browser with in-tab TrueHD, DTS and E-AC-3 decoding, ASS and PGS subtitles, and a Live TV guide built for 10,000+ channels.",
+      "category": "Media & Music",
+      "raw_category": "Streaming",
+      "owner": "braedonsaunders",
+      "repo": "vela",
+      "slug": "braedonsaunders/vela",
+      "repo_url": "https://github.com/braedonsaunders/vela",
+      "release_url": "https://github.com/braedonsaunders/vela/releases/latest",
+      "stars": 17,
+      "pushed_at": "2026-11-28T08:18:11Z",
+      "last_updated": "2026-11-26",
+      "license": "",
+      "website": "",
+      "sources": [
+        "OpenShelf TV"
+      ],
+      "tv": true,
+      "score": 71.5
+    },
+    {
       "name": "Signal Generator",
       "summary": "Audio Signal Generator",
       "category": "Media & Music",
@@ -62792,7 +62813,7 @@
       "repo_url": "https://github.com/lihongxi-g/osmium-authenticator",
       "release_url": "https://github.com/lihongxi-g/osmium-authenticator/releases/latest",
       "stars": 17,
-      "pushed_at": "2026-11-28T13:37:12Z",
+      "pushed_at": "2026-11-28T14:52:07Z",
       "last_updated": "2026-11-25",
       "license": "GPL-3.0-or-later",
       "website": "https://osmium.im/",
@@ -64100,27 +64121,6 @@
       "release_url": "https://github.com/bernhardberger/tvheadend-player/releases/latest",
       "stars": 16,
       "pushed_at": "2026-11-28T11:21:29Z",
-      "last_updated": "2026-11-26",
-      "license": "",
-      "website": "",
-      "sources": [
-        "OpenShelf TV"
-      ],
-      "tv": true,
-      "score": 70.7
-    },
-    {
-      "name": "Vela",
-      "summary": "A cinematic, fully skinnable media client for Ether, Jellyfin, Emby and Plex. Plays original MKV/HEVC/4K files in the browser with in-tab TrueHD, DTS and E-AC-3 decoding, ASS and PGS subtitles, and a Live TV guide built for 10,000+ channels.",
-      "category": "Media & Music",
-      "raw_category": "Streaming",
-      "owner": "braedonsaunders",
-      "repo": "vela",
-      "slug": "braedonsaunders/vela",
-      "repo_url": "https://github.com/braedonsaunders/vela",
-      "release_url": "https://github.com/braedonsaunders/vela/releases/latest",
-      "stars": 16,
-      "pushed_at": "2026-11-28T08:18:11Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -65576,7 +65576,7 @@
       "repo_url": "https://github.com/aqiyoung/Skyward",
       "release_url": "https://github.com/aqiyoung/skyward/releases/latest",
       "stars": 15,
-      "pushed_at": "2026-11-28T13:48:30Z",
+      "pushed_at": "2026-11-28T14:49:20Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -67356,27 +67356,6 @@
       "score": 68.8
     },
     {
-      "name": "Shopping List for Nextcloud",
-      "summary": "Companion to the Shopping List app on your Nextcloud server. Works offline.",
-      "category": "Other",
-      "raw_category": "Shopping List",
-      "owner": "otherworld-dev",
-      "repo": "shopping-list-android",
-      "slug": "otherworld-dev/shopping-list-android",
-      "repo_url": "https://github.com/otherworld-dev/Shopping-List-Android",
-      "release_url": "https://github.com/otherworld-dev/shopping-list-android/releases/latest",
-      "stars": 20,
-      "pushed_at": "2026-11-13T14:50:13Z",
-      "last_updated": "2026-11-23",
-      "license": "AGPL-3.0-or-later",
-      "website": "https://shoppinglist.otherworld.dev",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 68.8
-    },
-    {
       "name": "BLACKBOX",
       "summary": "File Encryption & Vault",
       "category": "Privacy & Security",
@@ -68265,6 +68244,27 @@
       "score": 68.4
     },
     {
+      "name": "Shopping List for Nextcloud",
+      "summary": "Companion to the Shopping List app on your Nextcloud server. Works offline.",
+      "category": "Other",
+      "raw_category": "Shopping List",
+      "owner": "otherworld-dev",
+      "repo": "shopping-list-android",
+      "slug": "otherworld-dev/shopping-list-android",
+      "repo_url": "https://github.com/otherworld-dev/Shopping-List-Android",
+      "release_url": "https://github.com/otherworld-dev/shopping-list-android/releases/latest",
+      "stars": 20,
+      "pushed_at": "2026-11-13T14:50:13Z",
+      "last_updated": "2026-11-23",
+      "license": "AGPL-3.0-or-later",
+      "website": "https://shoppinglist.otherworld.dev",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 68.4
+    },
+    {
       "name": "JxlViewer",
       "summary": "View your jpeg-xl files.",
       "category": "Other",
@@ -68990,7 +68990,7 @@
       "repo_url": "https://github.com/dukangalex/AngelaMihomo",
       "release_url": "https://github.com/dukangalex/angelamihomo/releases/latest",
       "stars": 13,
-      "pushed_at": "2026-11-28T14:38:47Z",
+      "pushed_at": "2026-11-28T14:54:59Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -69116,7 +69116,7 @@
       "repo_url": "https://github.com/lxorb/orden",
       "release_url": "https://github.com/lxorb/orden/releases/latest",
       "stars": 13,
-      "pushed_at": "2026-11-28T14:36:00Z",
+      "pushed_at": "2026-11-28T14:55:20Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -71286,7 +71286,7 @@
       "repo_url": "https://github.com/Supermagnum/Navi",
       "release_url": "https://github.com/supermagnum/navi/releases/latest",
       "stars": 12,
-      "pushed_at": "2026-11-28T14:26:05Z",
+      "pushed_at": "2026-11-28T14:49:55Z",
       "last_updated": "2026-11-25",
       "license": "GPL-3.0-or-later",
       "website": "https://github.com/Supermagnum/Navi",
@@ -72074,27 +72074,6 @@
       "score": 66.3
     },
     {
-      "name": "Rowtine",
-      "summary": "Knitting and crochet app: patterns, stash, counters. Offline and free.",
-      "category": "Other",
-      "raw_category": "Habit Tracker",
-      "owner": "alxia0",
-      "repo": "rowtine",
-      "slug": "alxia0/rowtine",
-      "repo_url": "https://github.com/alxia0/rowtine",
-      "release_url": "https://github.com/alxia0/rowtine/releases/latest",
-      "stars": 13,
-      "pushed_at": "2026-11-24T14:49:15Z",
-      "last_updated": "2026-11-20",
-      "license": "Apache-2.0",
-      "website": "https://rowtine.app",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 66.3
-    },
-    {
       "name": "WakeUpScreen",
       "summary": "Wake your screen gently the moment a notification arrives",
       "category": "Other",
@@ -72550,6 +72529,27 @@
       "last_updated": "2026-11-06",
       "license": "GPL-3.0-only",
       "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 65.9
+    },
+    {
+      "name": "Rowtine",
+      "summary": "Knitting and crochet app: patterns, stash, counters. Offline and free.",
+      "category": "Other",
+      "raw_category": "Habit Tracker",
+      "owner": "alxia0",
+      "repo": "rowtine",
+      "slug": "alxia0/rowtine",
+      "repo_url": "https://github.com/alxia0/rowtine",
+      "release_url": "https://github.com/alxia0/rowtine/releases/latest",
+      "stars": 13,
+      "pushed_at": "2026-11-24T14:49:15Z",
+      "last_updated": "2026-11-20",
+      "license": "Apache-2.0",
+      "website": "https://rowtine.app",
       "sources": [
         "F-Droid"
       ],
@@ -73168,27 +73168,6 @@
       "score": 65.5
     },
     {
-      "name": "Monostr",
-      "summary": "Nostr with Monero tips. No Lightning, no custodian, no wallet inside.",
-      "category": "Internet & Network",
-      "raw_category": "Social Network",
-      "owner": "schmidt1024",
-      "repo": "monostr",
-      "slug": "schmidt1024/monostr",
-      "repo_url": "https://github.com/schmidt1024/monostr",
-      "release_url": "https://github.com/schmidt1024/monostr/releases/latest",
-      "stars": 11,
-      "pushed_at": "2026-11-27T14:46:38Z",
-      "last_updated": "2026-11-25",
-      "license": "AGPL-3.0-or-later",
-      "website": "https://monostr.com",
-      "sources": [
-        "F-Droid"
-      ],
-      "tv": false,
-      "score": 65.5
-    },
-    {
       "name": "Battery Tile",
       "summary": "Quick Settings tile to show current battery state",
       "category": "Tools & System",
@@ -73623,6 +73602,27 @@
       "last_updated": "2026-11-13",
       "license": "GPL-3.0-or-later",
       "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 65.2
+    },
+    {
+      "name": "Monostr",
+      "summary": "Nostr with Monero tips. No Lightning, no custodian, no wallet inside.",
+      "category": "Internet & Network",
+      "raw_category": "Social Network",
+      "owner": "schmidt1024",
+      "repo": "monostr",
+      "slug": "schmidt1024/monostr",
+      "repo_url": "https://github.com/schmidt1024/monostr",
+      "release_url": "https://github.com/schmidt1024/monostr/releases/latest",
+      "stars": 11,
+      "pushed_at": "2026-11-27T14:46:38Z",
+      "last_updated": "2026-11-25",
+      "license": "AGPL-3.0-or-later",
+      "website": "https://monostr.com",
       "sources": [
         "F-Droid"
       ],
@@ -74883,7 +74883,7 @@
       "repo_url": "https://github.com/carlosglcn/OwnTV-Fanart",
       "release_url": "https://github.com/carlosglcn/owntv-fanart/releases/latest",
       "stars": 10,
-      "pushed_at": "2026-11-28T14:33:43Z",
+      "pushed_at": "2026-11-28T14:52:59Z",
       "last_updated": "2026-11-26",
       "license": "",
       "website": "",
@@ -104070,6 +104070,27 @@
       ],
       "tv": false,
       "score": 38.0
+    },
+    {
+      "name": "Bubble Shooter",
+      "summary": "A modern 2D bubble shooter puzzle game",
+      "category": "Games",
+      "raw_category": "Casual Game",
+      "owner": "sidhant947",
+      "repo": "bubbleshooter",
+      "slug": "sidhant947/bubbleshooter",
+      "repo_url": "https://github.com/sidhant947/BubbleShooter",
+      "release_url": "https://github.com/sidhant947/bubbleshooter/releases/latest",
+      "stars": 10,
+      "pushed_at": "2026-09-12T14:21:47Z",
+      "last_updated": "2026-09-15",
+      "license": "GPL-3.0-only",
+      "website": "",
+      "sources": [
+        "F-Droid"
+      ],
+      "tv": false,
+      "score": 37.2
     },
     {
       "name": "AnDraw",
