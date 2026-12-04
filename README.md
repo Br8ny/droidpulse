@@ -6,13 +6,13 @@
 
 Auto-generated daily by merging three open app catalogs with GitHub metadata. No APKs are hosted here: every entry redirects to the project's own latest release page.
 
-_Last updated 2026-12-03 07:06 UTC · 5080 ranked apps_
+_Last updated 2026-12-04 14:44 UTC · 5087 ranked apps_
 
 ## Sources
 
 | Code | Catalog | Ranked apps |
 |---|---|---:|
-| **FD** | [F-Droid](https://f-droid.org/) | 3,162 || **IZ** | [IzzyOnDroid](https://apt.izzysoft.de/fdroid/) | 1,168 || **OS** | [OpenShelf TV](https://wingedpanther.github.io/openshelf/) | 1,313 |
+| **FD** | [F-Droid](https://f-droid.org/) | 3,163 || **IZ** | [IzzyOnDroid](https://apt.izzysoft.de/fdroid/) | 1,168 || **OS** | [OpenShelf TV](https://wingedpanther.github.io/openshelf/) | 1,319 |
 
 FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more than one catalog carries multiple codes and keeps its highest-signal metadata.
 
@@ -20,31 +20,31 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 
 | # | App | Category | Stars | Pulse | Stores | Release |
 |---:|---|---|---:|---:|---|---|
-| 1 | [RustDesk](https://github.com/rustdesk/rustdesk) | Other | 132,896 | 198.2 | FD | [Download](https://github.com/rustdesk/rustdesk/releases/latest) |
-| 2 | [Immich](https://github.com/immich-app/immich) | Internet &amp; Network | 120,748 | 197.8 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
-| 3 | [LocalSend](https://github.com/localsend/localsend) | Internet &amp; Network | 102,005 | 196.3 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
-| 4 | [Godot Editor 3](https://github.com/godotengine/godot) | Tools &amp; System | 121,375 | 191.1 | FD | [Download](https://github.com/godotengine/godot/releases/latest) |
-| 5 | [v2rayNG](https://github.com/2dust/v2rayNG) | Internet &amp; Network | 67,030 | 189.3 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
-| 6 | [FlClash](https://github.com/concord-net/FlClash) | Internet &amp; Network | 67,107 | 187.6 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
-| 7 | [Joplin](https://github.com/laurent22/joplin) | Reading &amp; Writing | 57,459 | 187.1 | FD | [Download](https://github.com/laurent22/joplin/releases/latest) |
-| 8 | [Magisk](https://github.com/topjohnwu/Magisk) | Tools &amp; System | 64,491 | 184.8 | FD/IZ | [Download](https://github.com/topjohnwu/magisk/releases/latest) |
-| 9 | [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | Internet &amp; Network | 50,689 | 184.0 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
-| 10 | [sing-box](https://github.com/SagerNet/sing-box) | Internet &amp; Network | 40,539 | 182.4 | FD | [Download](https://github.com/sagernet/sing-box/releases/latest) |
-| 11 | [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Internet &amp; Network | 41,090 | 181.3 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
-| 12 | [SmartTube F-Droid](https://github.com/yuliskov/SmartTube) | Media &amp; Music | 36,875 | 180.4 | FD/OS | [Download](https://github.com/yuliskov/smarttube/releases/latest) |
-| 13 | [Hiddify](https://github.com/hiddify/hiddify-app) | Internet &amp; Network | 34,731 | 178.1 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
-| 14 | [Readest](https://github.com/readest/readest) | Reading &amp; Writing | 26,925 | 176.5 | OS | [Download](https://github.com/readest/readest/releases/latest) |
-| 15 | [Spotube](https://github.com/team-spotube/spotube) | Internet &amp; Network | 51,111 | 176.1 | FD | [Download](https://github.com/krtirtho/spotube/releases/latest) |
-| 16 | [Super Productivity](https://github.com/super-productivity/super-productivity) | Reading &amp; Writing | 24,302 | 175.6 | FD | [Download](https://github.com/johannesjo/super-productivity/releases/latest) |
-| 17 | [Slint Viewer](https://github.com/slint-ui/slint) | Tools &amp; System | 24,807 | 175.5 | FD | [Download](https://github.com/slint-ui/slint/releases/latest) |
-| 18 | [Ente Auth - 2FA Authenticator](https://github.com/ente/ente) | Privacy &amp; Security | 30,752 | 175.2 | FD | [Download](https://github.com/ente-io/ente/releases/latest) |
-| 19 | [Logseq](https://github.com/logseq/logseq) | Reading &amp; Writing | 45,784 | 174.8 | FD | [Download](https://github.com/logseq/logseq/releases/latest) |
-| 20 | [Kazumi](https://github.com/Predidit/Kazumi) | Media &amp; Music | 45,050 | 173.6 | FD | [Download](https://github.com/predidit/kazumi/releases/latest) |
-| 21 | [Mindustry](https://github.com/Anuken/Mindustry) | Games | 30,044 | 173.1 | FD | [Download](https://github.com/anuken/mindustry/releases/latest) |
-| 22 | [Animeko](https://github.com/open-ani/animeko) | Media &amp; Music | 22,299 | 172.4 | OS | [Download](https://github.com/open-ani/animeko/releases/latest) |
-| 23 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | Internet &amp; Network | 19,831 | 172.3 | FD | [Download](https://github.com/simplex-chat/simplex-chat/releases/latest) |
-| 24 | [Termux](https://github.com/termux/termux-app) | Tools &amp; System | 66,218 | 171.1 | FD | [Download](https://github.com/termux/termux-app/releases/latest) |
-| 25 | [Lantern](https://github.com/getlantern/lantern) | Internet &amp; Network | 17,014 | 169.8 | OS | [Download](https://github.com/getlantern/lantern/releases/latest) |
+| 1 | [RustDesk](https://github.com/rustdesk/rustdesk) | Other | 133,184 | 198.1 | FD | [Download](https://github.com/rustdesk/rustdesk/releases/latest) |
+| 2 | [Immich](https://github.com/immich-app/immich) | Internet &amp; Network | 120,865 | 197.7 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
+| 3 | [LocalSend](https://github.com/localsend/localsend) | Internet &amp; Network | 102,195 | 195.5 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
+| 4 | [Godot Editor 3](https://github.com/godotengine/godot) | Tools &amp; System | 121,455 | 191.0 | FD | [Download](https://github.com/godotengine/godot/releases/latest) |
+| 5 | [v2rayNG](https://github.com/2dust/v2rayNG) | Internet &amp; Network | 67,104 | 189.5 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
+| 6 | [Joplin](https://github.com/laurent22/joplin) | Reading &amp; Writing | 57,466 | 187.0 | FD | [Download](https://github.com/laurent22/joplin/releases/latest) |
+| 7 | [FlClash](https://github.com/concord-net/FlClash) | Internet &amp; Network | 67,371 | 186.9 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
+| 8 | [Magisk](https://github.com/topjohnwu/Magisk) | Tools &amp; System | 64,534 | 184.3 | FD/IZ | [Download](https://github.com/topjohnwu/magisk/releases/latest) |
+| 9 | [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | Internet &amp; Network | 50,796 | 183.3 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
+| 10 | [sing-box](https://github.com/SagerNet/sing-box) | Internet &amp; Network | 40,584 | 182.7 | FD | [Download](https://github.com/sagernet/sing-box/releases/latest) |
+| 11 | [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Internet &amp; Network | 41,126 | 181.2 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
+| 12 | [SmartTube F-Droid](https://github.com/yuliskov/SmartTube) | Media &amp; Music | 36,912 | 180.0 | FD/OS | [Download](https://github.com/yuliskov/smarttube/releases/latest) |
+| 13 | [Hiddify](https://github.com/hiddify/hiddify-app) | Internet &amp; Network | 34,782 | 179.7 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
+| 14 | [Spotube](https://github.com/team-spotube/spotube) | Internet &amp; Network | 51,160 | 176.4 | FD | [Download](https://github.com/krtirtho/spotube/releases/latest) |
+| 15 | [Readest](https://github.com/readest/readest) | Reading &amp; Writing | 26,974 | 176.4 | OS | [Download](https://github.com/readest/readest/releases/latest) |
+| 16 | [Super Productivity](https://github.com/super-productivity/super-productivity) | Reading &amp; Writing | 24,343 | 175.5 | FD | [Download](https://github.com/johannesjo/super-productivity/releases/latest) |
+| 17 | [Slint Viewer](https://github.com/slint-ui/slint) | Tools &amp; System | 24,816 | 175.4 | FD | [Download](https://github.com/slint-ui/slint/releases/latest) |
+| 18 | [Ente Auth - 2FA Authenticator](https://github.com/ente/ente) | Privacy &amp; Security | 30,795 | 175.1 | FD | [Download](https://github.com/ente-io/ente/releases/latest) |
+| 19 | [Logseq](https://github.com/logseq/logseq) | Reading &amp; Writing | 45,786 | 174.8 | FD | [Download](https://github.com/logseq/logseq/releases/latest) |
+| 20 | [Kazumi](https://github.com/Predidit/Kazumi) | Media &amp; Music | 45,141 | 173.0 | FD | [Download](https://github.com/predidit/kazumi/releases/latest) |
+| 21 | [Mindustry](https://github.com/Anuken/Mindustry) | Games | 30,051 | 172.7 | FD | [Download](https://github.com/anuken/mindustry/releases/latest) |
+| 22 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | Internet &amp; Network | 19,839 | 172.2 | FD | [Download](https://github.com/simplex-chat/simplex-chat/releases/latest) |
+| 23 | [Animeko](https://github.com/open-ani/animeko) | Media &amp; Music | 22,315 | 172.0 | OS | [Download](https://github.com/open-ani/animeko/releases/latest) |
+| 24 | [Termux](https://github.com/termux/termux-app) | Tools &amp; System | 66,302 | 170.5 | FD | [Download](https://github.com/termux/termux-app/releases/latest) |
+| 25 | [Lantern](https://github.com/getlantern/lantern) | Internet &amp; Network | 17,032 | 169.8 | OS | [Download](https://github.com/getlantern/lantern/releases/latest) |
 
 ## By category
 
@@ -52,166 +52,166 @@ FD = F-Droid · IZ = IzzyOnDroid · OS = Open Shelf TV. An app found in more tha
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Mindustry](https://github.com/Anuken/Mindustry) | 30,044 | 173.1 | FD | [Download](https://github.com/anuken/mindustry/releases/latest) |
-| [Luanti](https://github.com/luanti-org/luanti) | 13,927 | 165.3 | FD | [Download](https://github.com/luanti-org/luanti/releases/latest) |
-| [Unciv](https://github.com/yairm210/Unciv) | 11,693 | 164.6 | FD/OS | [Download](https://github.com/yairm210/unciv/releases/latest) |
-| [DevilutionX](https://github.com/diasurgical/DevilutionX) | 10,075 | 161.6 | OS | [Download](https://github.com/diasurgical/devilutionx/releases/latest) |
-| [Azahar](https://github.com/azahar-emu/azahar) | 8,885 | 160.5 | OS | [Download](https://github.com/azahar-emu/azahar/releases/latest) |
-| [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) | 15,926 | 159.6 | FD | [Download](https://github.com/dolphin-emu/dolphin/releases/latest) |
-| [PPSSPP](https://github.com/hrydgard/ppsspp) | 15,036 | 158.8 | FD | [Download](https://github.com/hrydgard/ppsspp/releases/latest) |
-| [RetroArch](https://github.com/libretro/RetroArch) | 14,769 | 158.5 | FD | [Download](https://github.com/libretro/retroarch/releases/latest) |
-| [Moonlight Game Streaming](https://github.com/moonlight-stream/moonlight-android) | 7,695 | 157.1 | FD/OS | [Download](https://github.com/moonlight-stream/moonlight-android/releases/latest) |
-| [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) | 6,915 | 154.7 | FD | [Download](https://github.com/00-evan/shattered-pixel-dungeon/releases/latest) |
+| [Mindustry](https://github.com/Anuken/Mindustry) | 30,051 | 172.7 | FD | [Download](https://github.com/anuken/mindustry/releases/latest) |
+| [Luanti](https://github.com/luanti-org/luanti) | 13,929 | 164.9 | FD | [Download](https://github.com/luanti-org/luanti/releases/latest) |
+| [Unciv](https://github.com/yairm210/Unciv) | 11,697 | 164.5 | FD/OS | [Download](https://github.com/yairm210/unciv/releases/latest) |
+| [DevilutionX](https://github.com/diasurgical/DevilutionX) | 10,077 | 161.9 | OS | [Download](https://github.com/diasurgical/devilutionx/releases/latest) |
+| [Azahar](https://github.com/azahar-emu/azahar) | 8,894 | 160.4 | OS | [Download](https://github.com/azahar-emu/azahar/releases/latest) |
+| [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) | 15,928 | 159.6 | FD | [Download](https://github.com/dolphin-emu/dolphin/releases/latest) |
+| [PPSSPP](https://github.com/hrydgard/ppsspp) | 15,040 | 158.8 | FD | [Download](https://github.com/hrydgard/ppsspp/releases/latest) |
+| [RetroArch](https://github.com/libretro/RetroArch) | 14,781 | 158.5 | FD | [Download](https://github.com/libretro/retroarch/releases/latest) |
+| [Moonlight Game Streaming](https://github.com/moonlight-stream/moonlight-android) | 7,713 | 156.7 | FD/OS | [Download](https://github.com/moonlight-stream/moonlight-android/releases/latest) |
+| [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) | 6,919 | 154.3 | FD | [Download](https://github.com/00-evan/shattered-pixel-dungeon/releases/latest) |
 
 ### Tools & System
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Godot Editor 3](https://github.com/godotengine/godot) | 121,375 | 191.1 | FD | [Download](https://github.com/godotengine/godot/releases/latest) |
-| [Magisk](https://github.com/topjohnwu/Magisk) | 64,491 | 184.8 | FD/IZ | [Download](https://github.com/topjohnwu/magisk/releases/latest) |
-| [Slint Viewer](https://github.com/slint-ui/slint) | 24,807 | 175.5 | FD | [Download](https://github.com/slint-ui/slint/releases/latest) |
-| [Termux](https://github.com/termux/termux-app) | 66,218 | 171.1 | FD | [Download](https://github.com/termux/termux-app/releases/latest) |
-| [KernelSU](https://github.com/tiann/KernelSU) | 21,331 | 168.7 | IZ | [Download](https://github.com/tiann/kernelsu/releases/latest) |
-| [Obtainium](https://github.com/ImranR98/Obtainium) | 22,211 | 168.5 | FD/IZ/OS | [Download](https://github.com/imranr98/obtainium/releases/latest) |
-| [Aerial tv](https://github.com/pengchujin/aerial-tv) | 13,905 | 166.9 | OS | [Download](https://github.com/pengchujin/aerial-tv/releases/latest) |
-| [Komi Store](https://github.com/komi-store/komi-store) | 23,245 | 164.4 | FD | [Download](https://github.com/komi-store/komi-store/releases/latest) |
-| [Tuta Calendar](https://github.com/tutao/tutanota) | 8,234 | 159.1 | FD | [Download](https://github.com/tutao/tutanota/releases/latest) |
-| [SD Maid 2/SE - System Cleaner](https://github.com/d4rken-org/sdmaid-se) | 8,353 | 158.9 | FD/IZ/OS | [Download](https://github.com/d4rken-org/sdmaid-se/releases/latest) |
+| [Godot Editor 3](https://github.com/godotengine/godot) | 121,455 | 191.0 | FD | [Download](https://github.com/godotengine/godot/releases/latest) |
+| [Magisk](https://github.com/topjohnwu/Magisk) | 64,534 | 184.3 | FD/IZ | [Download](https://github.com/topjohnwu/magisk/releases/latest) |
+| [Slint Viewer](https://github.com/slint-ui/slint) | 24,816 | 175.4 | FD | [Download](https://github.com/slint-ui/slint/releases/latest) |
+| [Termux](https://github.com/termux/termux-app) | 66,302 | 170.5 | FD | [Download](https://github.com/termux/termux-app/releases/latest) |
+| [KernelSU](https://github.com/tiann/KernelSU) | 21,378 | 168.6 | IZ | [Download](https://github.com/tiann/kernelsu/releases/latest) |
+| [Obtainium](https://github.com/ImranR98/Obtainium) | 22,258 | 168.1 | FD/IZ/OS | [Download](https://github.com/imranr98/obtainium/releases/latest) |
+| [Aerial tv](https://github.com/pengchujin/aerial-tv) | 14,002 | 166.9 | OS | [Download](https://github.com/pengchujin/aerial-tv/releases/latest) |
+| [Komi Store](https://github.com/komi-store/komi-store) | 23,387 | 165.1 | FD | [Download](https://github.com/komi-store/komi-store/releases/latest) |
+| [SD Maid 2/SE - System Cleaner](https://github.com/d4rken-org/sdmaid-se) | 8,368 | 159.2 | FD/IZ/OS | [Download](https://github.com/d4rken-org/sdmaid-se/releases/latest) |
+| [Tuta Calendar](https://github.com/tutao/tutanota) | 8,238 | 159.0 | FD | [Download](https://github.com/tutao/tutanota/releases/latest) |
 
 ### Privacy & Security
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Ente Auth - 2FA Authenticator](https://github.com/ente/ente) | 30,752 | 175.2 | FD | [Download](https://github.com/ente-io/ente/releases/latest) |
-| [KeePassDX Passkey Vault](https://github.com/Kunzisoft/KeePassDX) | 7,810 | 158.1 | FD/IZ | [Download](https://github.com/kunzisoft/keepassdx/releases/latest) |
-| [Aegis Authenticator](https://github.com/beemdevelopment/Aegis) | 13,694 | 157.2 | FD/IZ | [Download](https://github.com/beemdevelopment/aegis/releases/latest) |
-| [AliasVault](https://github.com/aliasvault/aliasvault) | 3,613 | 146.6 | FD | [Download](https://github.com/aliasvault/aliasvault/releases/latest) |
-| [BlockAds: Clean Internet](https://github.com/pass-with-high-score/blockads-android) | 2,921 | 145.0 | FD/IZ/OS | [Download](https://github.com/pass-with-high-score/blockads-android/releases/latest) |
-| [LessPass](https://github.com/lesspass/lesspass) | 6,095 | 143.1 | FD | [Download](https://github.com/lesspass/lesspass/releases/latest) |
-| [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) | 2,620 | 142.8 | FD | [Download](https://github.com/ahmetcanarslan/shizuwall/releases/latest) |
-| [AFWall+](https://github.com/ukanth/afwall) | 3,558 | 142.6 | FD | [Download](https://github.com/ukanth/afwall/releases/latest) |
-| [TrackerControl](https://github.com/TrackerControl/tracker-control-android) | 2,776 | 140.8 | FD/IZ | [Download](https://github.com/trackercontrol/tracker-control-android/releases/latest) |
-| [Stratum](https://github.com/stratumauth/app) | 4,655 | 138.3 | IZ | [Download](https://github.com/stratumauth/app/releases/latest) |
+| [Ente Auth - 2FA Authenticator](https://github.com/ente/ente) | 30,795 | 175.1 | FD | [Download](https://github.com/ente-io/ente/releases/latest) |
+| [KeePassDX Passkey Vault](https://github.com/Kunzisoft/KeePassDX) | 7,820 | 158.7 | FD/IZ | [Download](https://github.com/kunzisoft/keepassdx/releases/latest) |
+| [Aegis Authenticator](https://github.com/beemdevelopment/Aegis) | 13,697 | 156.5 | FD/IZ | [Download](https://github.com/beemdevelopment/aegis/releases/latest) |
+| [AliasVault](https://github.com/aliasvault/aliasvault) | 3,627 | 146.5 | FD | [Download](https://github.com/aliasvault/aliasvault/releases/latest) |
+| [BlockAds: Clean Internet](https://github.com/pass-with-high-score/blockads-android) | 2,930 | 145.0 | FD/IZ/OS | [Download](https://github.com/pass-with-high-score/blockads-android/releases/latest) |
+| [LessPass](https://github.com/lesspass/lesspass) | 6,097 | 142.7 | FD | [Download](https://github.com/lesspass/lesspass/releases/latest) |
+| [AFWall+](https://github.com/ukanth/afwall) | 3,559 | 142.5 | FD | [Download](https://github.com/ukanth/afwall/releases/latest) |
+| [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) | 2,621 | 142.3 | FD | [Download](https://github.com/ahmetcanarslan/shizuwall/releases/latest) |
+| [TrackerControl](https://github.com/TrackerControl/tracker-control-android) | 2,780 | 140.4 | FD/IZ | [Download](https://github.com/trackercontrol/tracker-control-android/releases/latest) |
+| [Stratum](https://github.com/stratumauth/app) | 4,657 | 137.6 | IZ | [Download](https://github.com/stratumauth/app/releases/latest) |
 
 ### Internet & Network
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Immich](https://github.com/immich-app/immich) | 120,748 | 197.8 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
-| [LocalSend](https://github.com/localsend/localsend) | 102,005 | 196.3 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
-| [v2rayNG](https://github.com/2dust/v2rayNG) | 67,030 | 189.3 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
-| [FlClash](https://github.com/concord-net/FlClash) | 67,107 | 187.6 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
-| [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | 50,689 | 184.0 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
-| [sing-box](https://github.com/SagerNet/sing-box) | 40,539 | 182.4 | FD | [Download](https://github.com/sagernet/sing-box/releases/latest) |
-| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,090 | 181.3 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
-| [Hiddify](https://github.com/hiddify/hiddify-app) | 34,731 | 178.1 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
-| [Spotube](https://github.com/team-spotube/spotube) | 51,111 | 176.1 | FD | [Download](https://github.com/krtirtho/spotube/releases/latest) |
-| [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | 19,831 | 172.3 | FD | [Download](https://github.com/simplex-chat/simplex-chat/releases/latest) |
+| [Immich](https://github.com/immich-app/immich) | 120,865 | 197.7 | FD | [Download](https://github.com/immich-app/immich/releases/latest) |
+| [LocalSend](https://github.com/localsend/localsend) | 102,195 | 195.5 | FD/OS | [Download](https://github.com/localsend/localsend/releases/latest) |
+| [v2rayNG](https://github.com/2dust/v2rayNG) | 67,104 | 189.5 | OS | [Download](https://github.com/2dust/v2rayng/releases/latest) |
+| [FlClash](https://github.com/concord-net/FlClash) | 67,371 | 186.9 | OS | [Download](https://github.com/chen08209/flclash/releases/latest) |
+| [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid) | 50,796 | 183.3 | FD | [Download](https://github.com/metacubex/clashmetaforandroid/releases/latest) |
+| [sing-box](https://github.com/SagerNet/sing-box) | 40,584 | 182.7 | FD | [Download](https://github.com/sagernet/sing-box/releases/latest) |
+| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,126 | 181.2 | FD/IZ/OS | [Download](https://github.com/teamnewpipe/newpipe/releases/latest) |
+| [Hiddify](https://github.com/hiddify/hiddify-app) | 34,782 | 179.7 | OS | [Download](https://github.com/hiddify/hiddify-app/releases/latest) |
+| [Spotube](https://github.com/team-spotube/spotube) | 51,160 | 176.4 | FD | [Download](https://github.com/krtirtho/spotube/releases/latest) |
+| [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | 19,839 | 172.2 | FD | [Download](https://github.com/simplex-chat/simplex-chat/releases/latest) |
 
 ### Media & Music
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [SmartTube F-Droid](https://github.com/yuliskov/SmartTube) | 36,875 | 180.4 | FD/OS | [Download](https://github.com/yuliskov/smarttube/releases/latest) |
-| [Kazumi](https://github.com/Predidit/Kazumi) | 45,050 | 173.6 | FD | [Download](https://github.com/predidit/kazumi/releases/latest) |
-| [Animeko](https://github.com/open-ani/animeko) | 22,299 | 172.4 | OS | [Download](https://github.com/open-ani/animeko/releases/latest) |
-| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | 15,633 | 167.9 | IZ/OS | [Download](https://github.com/metrolistgroup/metrolist/releases/latest) |
-| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | 14,176 | 167.6 | FD/IZ | [Download](https://github.com/maxrave-dev/simpmusic/releases/latest) |
-| [CloudStream](https://github.com/recloudstream/cloudstream) | 11,489 | 164.2 | OS | [Download](https://github.com/recloudstream/cloudstream/releases/latest) |
-| [Kodi](https://github.com/xbmc/xbmc) | 21,588 | 164.0 | FD | [Download](https://github.com/xbmc/xbmc/releases/latest) |
-| [RapidRAW](https://github.com/CyberTimon/RapidRAW) | 11,377 | 163.7 | OS | [Download](https://github.com/cybertimon/rapidraw/releases/latest) |
-| [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | 15,900 | 160.5 | FD | [Download](https://github.com/t8rin/imageresizer/releases/latest) |
-| [Mornye](https://github.com/mornyeapp/Mornye) | 8,373 | 159.3 | OS | [Download](https://github.com/mornyeapp/mornye/releases/latest) |
+| [SmartTube F-Droid](https://github.com/yuliskov/SmartTube) | 36,912 | 180.0 | FD/OS | [Download](https://github.com/yuliskov/smarttube/releases/latest) |
+| [Kazumi](https://github.com/Predidit/Kazumi) | 45,141 | 173.0 | FD | [Download](https://github.com/predidit/kazumi/releases/latest) |
+| [Animeko](https://github.com/open-ani/animeko) | 22,315 | 172.0 | OS | [Download](https://github.com/open-ani/animeko/releases/latest) |
+| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | 15,722 | 167.9 | IZ/OS | [Download](https://github.com/metrolistgroup/metrolist/releases/latest) |
+| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | 14,256 | 167.6 | FD/IZ | [Download](https://github.com/maxrave-dev/simpmusic/releases/latest) |
+| [CloudStream](https://github.com/recloudstream/cloudstream) | 11,502 | 164.1 | OS | [Download](https://github.com/recloudstream/cloudstream/releases/latest) |
+| [Kodi](https://github.com/xbmc/xbmc) | 21,592 | 164.0 | FD | [Download](https://github.com/xbmc/xbmc/releases/latest) |
+| [RapidRAW](https://github.com/CyberTimon/RapidRAW) | 11,397 | 163.3 | OS | [Download](https://github.com/cybertimon/rapidraw/releases/latest) |
+| [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | 15,920 | 160.4 | FD | [Download](https://github.com/t8rin/imageresizer/releases/latest) |
+| [My tv](https://github.com/lizongying/my-tv) | 31,959 | 158.8 | OS | [Download](https://github.com/lizongying/my-tv/releases/latest) |
 
 ### Reading & Writing
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Joplin](https://github.com/laurent22/joplin) | 57,459 | 187.1 | FD | [Download](https://github.com/laurent22/joplin/releases/latest) |
-| [Readest](https://github.com/readest/readest) | 26,925 | 176.5 | OS | [Download](https://github.com/readest/readest/releases/latest) |
-| [Super Productivity](https://github.com/super-productivity/super-productivity) | 24,302 | 175.6 | FD | [Download](https://github.com/johannesjo/super-productivity/releases/latest) |
-| [Logseq](https://github.com/logseq/logseq) | 45,784 | 174.8 | FD | [Download](https://github.com/logseq/logseq/releases/latest) |
-| [KOReader](https://github.com/koreader/koreader) | 31,530 | 169.4 | FD | [Download](https://github.com/koreader/koreader/releases/latest) |
-| [Blinko](https://github.com/blinkospace/blinko) | 11,276 | 161.9 | OS | [Download](https://github.com/blinkospace/blinko/releases/latest) |
-| [floccus bookmark sync](https://github.com/floccusaddon/floccus) | 8,757 | 160.2 | FD/IZ | [Download](https://github.com/floccusaddon/floccus/releases/latest) |
-| [Standard Notes](https://github.com/standardnotes/app) | 6,747 | 156.0 | FD | [Download](https://github.com/standardnotes/app/releases/latest) |
-| [Librera Reader](https://github.com/foobnix/LibreraReader) | 5,117 | 153.1 | FD | [Download](https://github.com/foobnix/librerareader/releases/latest) |
-| [Saber](https://github.com/saber-notes/saber) | 5,114 | 149.2 | FD | [Download](https://github.com/saber-notes/saber/releases/latest) |
+| [Joplin](https://github.com/laurent22/joplin) | 57,466 | 187.0 | FD | [Download](https://github.com/laurent22/joplin/releases/latest) |
+| [Readest](https://github.com/readest/readest) | 26,974 | 176.4 | OS | [Download](https://github.com/readest/readest/releases/latest) |
+| [Super Productivity](https://github.com/super-productivity/super-productivity) | 24,343 | 175.5 | FD | [Download](https://github.com/johannesjo/super-productivity/releases/latest) |
+| [Logseq](https://github.com/logseq/logseq) | 45,786 | 174.8 | FD | [Download](https://github.com/logseq/logseq/releases/latest) |
+| [KOReader](https://github.com/koreader/koreader) | 31,567 | 169.5 | FD | [Download](https://github.com/koreader/koreader/releases/latest) |
+| [Blinko](https://github.com/blinkospace/blinko) | 11,278 | 161.1 | OS | [Download](https://github.com/blinkospace/blinko/releases/latest) |
+| [floccus bookmark sync](https://github.com/floccusaddon/floccus) | 8,760 | 160.1 | FD/IZ | [Download](https://github.com/floccusaddon/floccus/releases/latest) |
+| [Standard Notes](https://github.com/standardnotes/app) | 6,746 | 156.6 | FD | [Download](https://github.com/standardnotes/app/releases/latest) |
+| [Librera Reader](https://github.com/foobnix/LibreraReader) | 5,121 | 153.0 | FD | [Download](https://github.com/foobnix/librerareader/releases/latest) |
+| [Saber](https://github.com/saber-notes/saber) | 5,119 | 149.8 | FD | [Download](https://github.com/saber-notes/saber/releases/latest) |
 
 ### Health & Fitness
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [openScale](https://github.com/oliexdev/openScale) | 2,702 | 140.1 | FD | [Download](https://github.com/oliexdev/openscale/releases/latest) |
-| [GymMane](https://github.com/InlitX/GymMane) | 2,058 | 138.9 | FD | [Download](https://github.com/inlitx/gymmane/releases/latest) |
-| [Table Habit](https://github.com/FriesI23/mhabit) | 1,733 | 136.6 | FD/IZ | [Download](https://github.com/friesi23/mhabit/releases/latest) |
-| [App Blocker: Curbox Detox](https://github.com/curbox-app/curbox-android) | 1,629 | 135.4 | FD | [Download](https://github.com/nethical6/curbox/releases/latest) |
-| [Daily You](https://github.com/Demizo/Daily_You) | 1,450 | 133.3 | FD/IZ | [Download](https://github.com/demizo/daily_you/releases/latest) |
-| [wger Workout Manager](https://github.com/wger-project/flutter) | 1,004 | 126.5 | FD | [Download](https://github.com/wger-project/flutter/releases/latest) |
-| [OpenFoodFacts](https://github.com/openfoodfacts/smooth-app) | 1,468 | 125.2 | FD | [Download](https://github.com/openfoodfacts/smooth-app/releases/latest) |
-| [Habo](https://github.com/xpavle00/Habo) | 1,584 | 124.8 | IZ | [Download](https://github.com/xpavle00/habo/releases/latest) |
-| [MedTimer: Med &amp; Pill Reminder](https://github.com/Futsch1/medTimer) | 677 | 122.8 | FD/IZ | [Download](https://github.com/futsch1/medtimer/releases/latest) |
-| [Zenith](https://github.com/1372Slash/Zenith) | 560 | 119.3 | IZ | [Download](https://github.com/1372slash/zenith/releases/latest) |
+| [openScale](https://github.com/oliexdev/openScale) | 2,705 | 139.4 | FD | [Download](https://github.com/oliexdev/openscale/releases/latest) |
+| [GymMane](https://github.com/InlitX/GymMane) | 2,070 | 138.6 | FD | [Download](https://github.com/inlitx/gymmane/releases/latest) |
+| [Table Habit](https://github.com/FriesI23/mhabit) | 1,733 | 136.2 | FD/IZ | [Download](https://github.com/friesi23/mhabit/releases/latest) |
+| [App Blocker: Curbox Detox](https://github.com/curbox-app/curbox-android) | 1,637 | 135.4 | FD | [Download](https://github.com/nethical6/curbox/releases/latest) |
+| [Daily You](https://github.com/Demizo/Daily_You) | 1,452 | 132.8 | FD/IZ | [Download](https://github.com/demizo/daily_you/releases/latest) |
+| [wger Workout Manager](https://github.com/wger-project/flutter) | 1,005 | 126.7 | FD | [Download](https://github.com/wger-project/flutter/releases/latest) |
+| [OpenFoodFacts](https://github.com/openfoodfacts/smooth-app) | 1,469 | 125.2 | FD | [Download](https://github.com/openfoodfacts/smooth-app/releases/latest) |
+| [Habo](https://github.com/xpavle00/Habo) | 1,585 | 124.3 | IZ | [Download](https://github.com/xpavle00/habo/releases/latest) |
+| [MedTimer: Med &amp; Pill Reminder](https://github.com/Futsch1/medTimer) | 679 | 122.7 | FD/IZ | [Download](https://github.com/futsch1/medtimer/releases/latest) |
+| [Zenith](https://github.com/1372Slash/Zenith) | 561 | 119.2 | IZ | [Download](https://github.com/1372slash/zenith/releases/latest) |
 
 ### Finance
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [KitchenOwl](https://github.com/TomBursch/kitchenowl) | 3,911 | 146.1 | FD | [Download](https://github.com/tombursch/kitchenowl/releases/latest) |
-| [Catima — Loyalty Card Wallet](https://github.com/CatimaLoyalty/Android) | 1,761 | 137.3 | FD/IZ | [Download](https://github.com/catimaloyalty/android/releases/latest) |
-| [My Expenses](https://github.com/mtotschnig/MyExpenses) | 1,207 | 131.9 | FD | [Download](https://github.com/mtotschnig/myexpenses/releases/latest) |
-| [Robosats](https://github.com/RoboSats/robosats) | 1,054 | 127.2 | IZ | [Download](https://github.com/robosats/robosats/releases/latest) |
-| [Sossoldi](https://github.com/RIP-Comm/sossoldi) | 1,419 | 123.8 | FD | [Download](https://github.com/rip-comm/sossoldi/releases/latest) |
-| [Money Manager Ex](https://github.com/moneymanagerex/android-money-manager-ex) | 727 | 122.2 | FD | [Download](https://github.com/moneymanagerex/android-money-manager-ex/releases/latest) |
-| [Waterfly III](https://github.com/dreautall/waterfly-iii) | 744 | 121.2 | FD/IZ | [Download](https://github.com/dreautall/waterfly-iii/releases/latest) |
-| [Oinkoin](https://github.com/emavgl/oinkoin) | 492 | 118.6 | FD | [Download](https://github.com/emavgl/oinkoin/releases/latest) |
-| [Recurring Expense Tracker](https://github.com/DennisBauer/RecurringExpenseTracker) | 408 | 115.5 | FD/IZ | [Download](https://github.com/dennisbauer/recurringexpensetracker/releases/latest) |
-| [Minus](https://github.com/isaacsa51/Minus) | 328 | 112.6 | IZ | [Download](https://github.com/isaacsa51/minus/releases/latest) |
+| [KitchenOwl](https://github.com/TomBursch/kitchenowl) | 3,913 | 145.7 | FD | [Download](https://github.com/tombursch/kitchenowl/releases/latest) |
+| [Catima — Loyalty Card Wallet](https://github.com/CatimaLoyalty/Android) | 1,761 | 137.2 | FD/IZ | [Download](https://github.com/catimaloyalty/android/releases/latest) |
+| [My Expenses](https://github.com/mtotschnig/MyExpenses) | 1,207 | 131.8 | FD | [Download](https://github.com/mtotschnig/myexpenses/releases/latest) |
+| [Robosats](https://github.com/RoboSats/robosats) | 1,054 | 126.5 | IZ | [Download](https://github.com/robosats/robosats/releases/latest) |
+| [Sossoldi](https://github.com/RIP-Comm/sossoldi) | 1,420 | 123.4 | FD | [Download](https://github.com/rip-comm/sossoldi/releases/latest) |
+| [Money Manager Ex](https://github.com/moneymanagerex/android-money-manager-ex) | 727 | 122.1 | FD | [Download](https://github.com/moneymanagerex/android-money-manager-ex/releases/latest) |
+| [Waterfly III](https://github.com/dreautall/waterfly-iii) | 744 | 120.8 | FD/IZ | [Download](https://github.com/dreautall/waterfly-iii/releases/latest) |
+| [Oinkoin](https://github.com/emavgl/oinkoin) | 492 | 118.9 | FD | [Download](https://github.com/emavgl/oinkoin/releases/latest) |
+| [Recurring Expense Tracker](https://github.com/DennisBauer/RecurringExpenseTracker) | 408 | 115.0 | FD/IZ | [Download](https://github.com/dennisbauer/recurringexpensetracker/releases/latest) |
+| [Minus](https://github.com/isaacsa51/Minus) | 331 | 112.3 | IZ | [Download](https://github.com/isaacsa51/minus/releases/latest) |
 
 ### Education
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [AnkiDroid: Flashcards](https://github.com/ankidroid/Anki-Android) | 12,375 | 162.1 | FD | [Download](https://github.com/ankidroid/anki-android/releases/latest) |
-| [Gptme](https://github.com/gptme/gptme) | 4,502 | 150.7 | OS | [Download](https://github.com/gptme/gptme/releases/latest) |
-| [Agentero](https://github.com/poco-ai/Agentero) | 3,079 | 145.2 | OS | [Download](https://github.com/poco-ai/agentero/releases/latest) |
-| [TauriTavern](https://github.com/Darkatse/TauriTavern) | 2,524 | 142.3 | OS | [Download](https://github.com/darkatse/tauritavern/releases/latest) |
-| [StudyOnTV](https://github.com/chadyi/StudyOnTV) | 1,906 | 137.6 | OS | [Download](https://github.com/chadyi/studyontv/releases/latest) |
-| [BOINC](https://github.com/BOINC/boinc) | 2,528 | 133.0 | FD | [Download](https://github.com/boinc/boinc/releases/latest) |
+| [AnkiDroid: Flashcards](https://github.com/ankidroid/Anki-Android) | 12,384 | 162.4 | FD | [Download](https://github.com/ankidroid/anki-android/releases/latest) |
+| [Gptme](https://github.com/gptme/gptme) | 4,503 | 150.6 | OS | [Download](https://github.com/gptme/gptme/releases/latest) |
+| [Agentero](https://github.com/poco-ai/Agentero) | 3,108 | 145.2 | OS | [Download](https://github.com/poco-ai/agentero/releases/latest) |
+| [TauriTavern](https://github.com/Darkatse/TauriTavern) | 2,530 | 142.3 | OS | [Download](https://github.com/darkatse/tauritavern/releases/latest) |
+| [StudyOnTV](https://github.com/chadyi/StudyOnTV) | 1,911 | 137.2 | OS | [Download](https://github.com/chadyi/studyontv/releases/latest) |
+| [BOINC](https://github.com/BOINC/boinc) | 2,529 | 133.0 | FD | [Download](https://github.com/boinc/boinc/releases/latest) |
 | [PSLab](https://github.com/fossasia/pslab-app) | 2,139 | 130.6 | FD | [Download](https://github.com/fossasia/pslab-app/releases/latest) |
-| [whoBIRD](https://github.com/woheller69/whoBIRD) | 935 | 128.6 | FD | [Download](https://github.com/woheller69/whobird/releases/latest) |
-| [Translate You](https://github.com/you-apps/TranslateYou) | 1,596 | 125.8 | FD/IZ | [Download](https://github.com/you-apps/translateyou/releases/latest) |
-| [RF Analyzer (FOSS)](https://github.com/demantz/RFAnalyzer) | 1,122 | 125.7 | FD | [Download](https://github.com/demantz/rfanalyzer/releases/latest) |
+| [whoBIRD](https://github.com/woheller69/whoBIRD) | 936 | 128.2 | FD | [Download](https://github.com/woheller69/whobird/releases/latest) |
+| [PaperPilot](https://github.com/KrushnaVardhanReddy/PaperPilot) | 801 | 125.7 | OS | [Download](https://github.com/krushnavardhanreddy/paperpilot/releases/latest) |
+| [Translate You](https://github.com/you-apps/TranslateYou) | 1,596 | 125.4 | FD/IZ | [Download](https://github.com/you-apps/translateyou/releases/latest) |
 
 ### Navigation & Travel
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [Organic Maps・Offline Map &amp; GPS](https://github.com/organicmaps/organicmaps) | 16,235 | 168.3 | FD | [Download](https://github.com/organicmaps/organicmaps/releases/latest) |
-| [OsmAnd~](https://github.com/osmandapp/OsmAnd) | 6,173 | 152.0 | FD | [Download](https://github.com/osmandapp/osmand/releases/latest) |
-| [Street­Complete](https://github.com/streetcomplete/StreetComplete) | 5,174 | 149.1 | FD | [Download](https://github.com/streetcomplete/streetcomplete/releases/latest) |
-| [Trail Sense](https://github.com/kylecorry31/Trail-Sense) | 3,071 | 145.0 | FD | [Download](https://github.com/kylecorry31/trail-sense/releases/latest) |
-| [GPSTest](https://github.com/barbeau/gpstest) | 2,481 | 141.5 | FD/IZ | [Download](https://github.com/barbeau/gpstest/releases/latest) |
-| [OwnTracks](https://github.com/owntracks/android) | 1,794 | 137.6 | FD/IZ | [Download](https://github.com/owntracks/android/releases/latest) |
-| [Sky Map](https://github.com/sky-map-team/stardroid) | 1,926 | 137.5 | FD | [Download](https://github.com/sky-map-team/stardroid/releases/latest) |
-| [c:geo](https://github.com/cgeo/cgeo) | 1,554 | 125.7 | IZ | [Download](https://github.com/cgeo/cgeo/releases/latest) |
-| [Colota - GPS Location Tracker](https://github.com/dietrichmax/colota) | 732 | 124.2 | FD/IZ | [Download](https://github.com/dietrichmax/colota/releases/latest) |
-| [SatDump](https://github.com/SatDump/SatDump) | 2,616 | 123.9 | FD | [Download](https://github.com/satdump/satdump/releases/latest) |
+| [Organic Maps・Offline Map &amp; GPS](https://github.com/organicmaps/organicmaps) | 16,246 | 168.2 | FD | [Download](https://github.com/organicmaps/organicmaps/releases/latest) |
+| [OsmAnd~](https://github.com/osmandapp/OsmAnd) | 6,179 | 151.9 | FD | [Download](https://github.com/osmandapp/osmand/releases/latest) |
+| [Street­Complete](https://github.com/streetcomplete/StreetComplete) | 5,178 | 148.7 | FD | [Download](https://github.com/streetcomplete/streetcomplete/releases/latest) |
+| [Trail Sense](https://github.com/kylecorry31/Trail-Sense) | 3,074 | 145.3 | FD | [Download](https://github.com/kylecorry31/trail-sense/releases/latest) |
+| [GPSTest](https://github.com/barbeau/gpstest) | 2,484 | 141.1 | FD/IZ | [Download](https://github.com/barbeau/gpstest/releases/latest) |
+| [Sky Map](https://github.com/sky-map-team/stardroid) | 1,927 | 137.4 | FD | [Download](https://github.com/sky-map-team/stardroid/releases/latest) |
+| [OwnTracks](https://github.com/owntracks/android) | 1,795 | 137.2 | FD/IZ | [Download](https://github.com/owntracks/android/releases/latest) |
+| [c:geo](https://github.com/cgeo/cgeo) | 1,554 | 126.0 | IZ | [Download](https://github.com/cgeo/cgeo/releases/latest) |
+| [Colota - GPS Location Tracker](https://github.com/dietrichmax/colota) | 733 | 124.1 | FD/IZ | [Download](https://github.com/dietrichmax/colota/releases/latest) |
+| [SatDump](https://github.com/SatDump/SatDump) | 2,617 | 123.2 | FD | [Download](https://github.com/satdump/satdump/releases/latest) |
 
 ### Other
 
 | App | Stars | Pulse | Stores | Release |
 |---|---:|---:|---|---|
-| [RustDesk](https://github.com/rustdesk/rustdesk) | 132,896 | 198.2 | FD | [Download](https://github.com/rustdesk/rustdesk/releases/latest) |
-| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | 30,343 | 168.9 | FD | [Download](https://github.com/jitsi/jitsi-meet/releases/latest) |
-| [PixEz](https://github.com/Notsfsssf/pixez-flutter) | 13,532 | 164.1 | IZ | [Download](https://github.com/notsfsssf/pixez-flutter/releases/latest) |
-| [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | 15,900 | 159.6 | IZ | [Download](https://github.com/t8rin/imagetoolbox/releases/latest) |
-| [Electrum Bitcoin Wallet](https://github.com/spesmilo/electrum) | 8,693 | 158.9 | FD | [Download](https://github.com/spesmilo/electrum/releases/latest) |
-| [NewsBlur - News reader](https://github.com/samuelclay/NewsBlur) | 7,709 | 158.6 | FD | [Download](https://github.com/samuelclay/newsblur/releases/latest) |
-| [Tasks.org: Open-source To-Do Lists &amp; Reminders](https://github.com/tasks/tasks) | 5,836 | 154.1 | FD | [Download](https://github.com/tasks/tasks/releases/latest) |
-| [DuckDuckGo Privacy Browser](https://github.com/duckduckgo/Android) | 4,937 | 152.6 | FD | [Download](https://github.com/duckduckgo/android/releases/latest) |
-| [TagSpaces – Your versatile file organizer](https://github.com/tagspaces/tagspaces) | 5,406 | 152.0 | IZ | [Download](https://github.com/tagspaces/tagspaces/releases/latest) |
-| [Bangumi](https://github.com/czy0729/Bangumi) | 6,302 | 146.2 | FD | [Download](https://github.com/czy0729/bangumi/releases/latest) |
+| [RustDesk](https://github.com/rustdesk/rustdesk) | 133,184 | 198.1 | FD | [Download](https://github.com/rustdesk/rustdesk/releases/latest) |
+| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | 30,351 | 168.9 | FD | [Download](https://github.com/jitsi/jitsi-meet/releases/latest) |
+| [PixEz](https://github.com/Notsfsssf/pixez-flutter) | 13,548 | 163.7 | IZ | [Download](https://github.com/notsfsssf/pixez-flutter/releases/latest) |
+| [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | 15,920 | 159.6 | IZ | [Download](https://github.com/t8rin/imagetoolbox/releases/latest) |
+| [Electrum Bitcoin Wallet](https://github.com/spesmilo/electrum) | 8,693 | 158.8 | FD | [Download](https://github.com/spesmilo/electrum/releases/latest) |
+| [NewsBlur - News reader](https://github.com/samuelclay/NewsBlur) | 7,711 | 158.5 | FD | [Download](https://github.com/samuelclay/newsblur/releases/latest) |
+| [Tasks.org: Open-source To-Do Lists &amp; Reminders](https://github.com/tasks/tasks) | 5,839 | 154.0 | FD | [Download](https://github.com/tasks/tasks/releases/latest) |
+| [DuckDuckGo Privacy Browser](https://github.com/duckduckgo/Android) | 4,940 | 152.5 | FD | [Download](https://github.com/duckduckgo/android/releases/latest) |
+| [TagSpaces – Your versatile file organizer](https://github.com/tagspaces/tagspaces) | 5,410 | 151.2 | IZ | [Download](https://github.com/tagspaces/tagspaces/releases/latest) |
+| [Bangumi](https://github.com/czy0729/Bangumi) | 6,307 | 145.9 | FD | [Download](https://github.com/czy0729/bangumi/releases/latest) |
 
 ## How ranking works
 
